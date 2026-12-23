@@ -1,0 +1,308 @@
+const $=s=>document.querySelector(s), main=$('main'), menu=$('#menu'), nav=$('nav')
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const permalink=c=>'#portfolio/'+encodeURIComponent(c)
+const img=(id,alt='')=>`<img loading="lazy" decoding="async" src="${id.startsWith('@')?'posts/'+id.slice(1):'img/'+id}.webp" alt="${esc(alt)}">`
+const external=(url,title)=>`<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>`
+const guides=[
+ ['Paris','Genta surrounded by chandeliers in a mirrored stairwell in Paris','A balcony at Le Royal Monceau, breakfast with a view of the Eiffel Tower and three dining rooms worth looking up from your plate for.'],
+ ['London','Genta looking towards the Gherkin from a window seat in London','Start in Kensington, walk through Knightsbridge and head east to Westminster. These are the rooms and tables I filmed on the way.'],
+ ['Bangkok','A bath above the park with a view of the Bangkok skyline','Start by the river at The Siam, step inside the Authors’ Lounge at Mandarin Oriental and finish the day above the city at Spire.'],
+ ['Bali','Genta in a sun hat looking out from an infinity pool towards the sea in Bali','Sleep in a tent above the forest in Ubud, linger over lunch in the valley and finish by the water in Jimbaran.']
+]
+// Keep each story linked to its own property record, even when multiple venues share a building.
+const stories=[
+ ["demeure","Hotels","Paris","@DhLjpWVn-DN","Breakfast at La Demeure Montaigne","Hôtel Demeure Montaigne","","07"],
+ ["train","Dining","Paris","train-2","Beneath the frescoes of Le Train Bleu","Le Train Bleu","Le_Train"],
+ ["louvre","Hotels","Paris","@DhH6DdNn--S","A corner suite at Grand Hôtel du Louvre","Grand Hôtel du Louvre","","louvre"],
+ ["monceau","Hotels","Paris","@DhGnsgepZ1X","A balcony at Le Royal Monceau","Raffles Le Royal Monceau Paris","","raffles-20"],
+ ["clarence","Dining","Paris","lcfood-2","A table at Le Clarence","Le Clarence","","lcroom-0"],
+ ["plaza","Dining","Paris","dining","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
+ ["royal","Hotels","London","cafe1","Inside Hotel Café Royal","Hotel Café Royal","","cafe2"],
+ ["milestone","Hotels","London","@Df9sC9MCDre","The Milestone in Kensington","The Milestone Hotel"],
+ ["hyde","Hotels","London","@DenXiaAiO3a","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London","","london"],
+ ["conrad","Hotels","London","@DgR_aw-CJKE","Inside the Conrad Suite","Conrad London St. James"],
+ ["carlton","Hotels","London","@Df2BXkzCNao","Above Cadogan Gardens","Jumeirah Carlton Tower"],
+ ["capella","Hotels","Bali","capella","Among the trees at Capella Ubud","Capella Ubud","","tent"],
+ ["mandapa","Hotels","Bali","toast","A terrace at Mandapa","Mandapa, a Ritz-Carlton Reserve","","suite"],
+ ["raffles","Hotels","Bali","bali","Last light at Raffles Bali","Raffles Bali"],
+ ["siam","Hotels","Bangkok","siam-phone","Inside The Siam","The Siam","","siam"],
+ ["oriental","Hotels","Bangkok","bangkok-lounge","The Authors’ Lounge at Mandarin Oriental","Mandarin Oriental, Bangkok","","bangkok-wicker"],
+ ["spire","Dining","Bangkok","bangkok-spire","Cocktails above Bangkok at Spire","Spire Rooftop Bar - Dusit Thani Bangkok","","bangkok-dusit"],
+ ["rissai","Hotels","Jiuzhaigou","valley","A window on Rissai Valley","Rissai Valley, a Ritz-Carlton Reserve","","terrace"],
+ ["nikko","Hotels","Nikko","kimono","A slower morning in Nikko","The Ritz-Carlton, Nikko","","lake"],
+ ["oxford","Hotels","Oxford","@DgiydqoCGCR","A weekend in Oxford","Old Bank Hotel"],
+ ["edinburgh","Hotels","Edinburgh","@DgyE4jXH1sX","The Caledonian at Christmas","The Caledonian Edinburgh"]
+]
+let data=[],editions=[],slide=0,filter='Paris'
+const cities=()=>[...new Set(data.map(a=>a.city))].sort()
+const cityURL=c=>guides.some(g=>g[0]===c)?'#'+c:permalink(c)
+const editionCity=e=>e.title.split(' Part')[0]
+const highlights=['London','Hong Kong','Bali','Kansai','Shanghai Part II','Bangkok Part II']
+const editionURL=c=>'#elite/'+encodeURIComponent(c)
+const card=([id,type,city,image,title])=>`<a href="#${id}"><figure>${img(image)}</figure><span class="tag">${type} &nbsp; / &nbsp; ${city}</span><h3>${title}</h3></a>`
+const photoURL=city=>'img/covers/'+city.toLowerCase()+'.jpg'
+function cover(){
+ const [city,alt]=guides[slide], box=$('.hero')
+ box.classList.toggle('long',city==='Bangkok'||city==='London')
+ box.dataset.place=city
+ box.innerHTML=`<picture><img fetchpriority="high" src="${photoURL(city)}" alt="${esc(alt)}"></picture><div class="tag">Destination Series</div>
+ <h1 aria-live="polite">The <i>${city}</i> Edit</h1><a class="btn" href="#${city}">Explore ${city}</a>
+ <div class="control">0${slide+1}<span style="--width:${(slide+1)*100/guides.length}%"></span>0${guides.length}
+ <button aria-label="Previous destination"></button><button aria-label="Next destination"></button></div>`
+ // Warm the next photograph only after the visible one has loaded.
+ const photo=box.querySelector('img')
+ const next=guides[(slide+1)%guides.length][0]
+ photo.onload=()=>{
+  if(!photo.isConnected || navigator.connection?.saveData)return
+  const upcoming=new Image()
+  upcoming.fetchPriority='low'
+  upcoming.src=photoURL(next)
+ }
+ const change=n=>{slide=(slide+n+guides.length)%guides.length;filter=guides[slide][0];cover();drawPicks()}
+ box.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{change(i?1:-1);box.querySelectorAll('button')[i].focus({preventScroll:true})})
+ let x,y
+ box.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY}
+ box.ontouchend=e=>{let dx=x-e.changedTouches[0].clientX;if(Math.abs(dx)>Math.max(55,Math.abs(y-e.changedTouches[0].clientY)))change(Math.sign(dx))}
+}
+function drawPicks(){
+ const area=$('#picks'),list=stories.filter(s=>s[2]===filter)
+ const picks=filter==='Bangkok'?[
+  list.find(story=>story[0]==='siam'),
+  ['elite/Bangkok','Guide','Bangkok','@DeQyb53CPSj','The Elite Luxury Guide'],
+  ['portfolio/Bangkok','Portfolio','Bangkok','bangkok-spire','Hotels & dining in Bangkok']
+ ]:list.slice(0,3)
+ area.innerHTML=`<div class="bar"><h2>In <i>${filter}</i></h2><a class="link" href="#${filter}">Explore the edit</a></div><div class="grid">${picks.map(card).join('')}</div>`
+
+}
+function covers(titles){
+ return titles.map(title=>{let e=editions.find(i=>i.title===title)
+ return `<a class="issue" href="${editionURL(editionCity(e))}"><figure>${img('@'+e.url.split('/')[4])}</figure><h3>${title}</h3></a>`}).join('')
+}
+function home(){
+ main.innerHTML=`<div class="hero"></div><section id="picks"></section>
+ <section class="shelf"><div class="bar"><h2>The <i>Elite Luxury</i> Guide</h2><a class="link" href="#elite">All ${editions.length} editions</a></div><div class="grid">${covers(highlights.slice(0,3))}</div></section>
+ <section class="split dark">${img('18_Bar_lifestyle','Genta in Paris')}<div><div class="tag">Behind Sourmimosa</div><h2>Genta Mansyur</h2><p>I’m an Indonesian travel creator based in London. My camera takes me inside hotels and restaurants around the world, from the first glimpse of a suite to the last course at dinner.</p><div class="row"><a class="link" href="#about">More about me</a><a class="link" href="#work">Work with Genta</a></div></div></section>`
+ cover();drawPicks()
+}
+const areas={Kansai:['Kyoto','Osaka','Nara'],Sichuan:['Chengdu','Jiuzhaigou']}
+const regions=()=>[...new Set(editions.map(editionCity))]
+const storyFor=r=>stories.find(s=>s[5]===r.name&&s[2]===r.city)
+function linksFor(a){
+ let counts={},out=[]
+ for(let l of a.links){
+  const type=l.includes('/reel')?'Reel':l.includes('/stories')?'Story highlight':'Instagram post'
+  const label=a.linkLabels?.[l]
+  if(label){out.push(external(l,label));continue}
+  const n=counts[type]=(counts[type]||0)+1
+  out.push(external(l,type+(n>1?' '+n:'')))
+ }
+ if(a.maps)out.push(external(a.maps,a.mapsReview?'Read my Google Maps review':'Google Maps'))
+ return out.join('')
+}
+function listing(a){
+ const url=storyURL(a)
+ return `<details><summary>${esc(displayName(a))}<span>${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
+}
+const explore=(c)=>`<a class="link" href="${permalink(c)}">All places in ${esc(c)}</a>`
+function elite(city){
+ const issue=editions.filter(i=>editionCity(i)===city)
+ if(!issue.length){
+  main.innerHTML=`<section class="intro"><div class="tag">By Genta Mansyur</div>
+  <h1>The <i>Elite Luxury</i> Guide</h1><p>My shortlists for where to stay, eat and spend a day, collected in ${editions.length} editions across ${regions().length} destinations.</p>
+  <div class="edition-index">${regions().map(c=>`<a href="${editionURL(c)}">${c}</a>`).join('')}</div>
+  <div class="grid issues">${covers(highlights)}</div></section>`
+  return
+ }
+ const locations=areas[city]||[city],local=data.filter(a=>locations.includes(a.city))
+ const cover=highlights.find(t=>issue.some(i=>i.title===t))
+ const photo=cover?'@'+issue.find(i=>i.title===cover).url.split('/')[4]:city==='Sichuan'?'valley':'guide-'+city
+ const featured=city==='London'?['Hotel Café Royal','Mandarin Oriental Hyde Park, London','Alex Dilling - Hotel Café Royal','The Berkeley'].map(n=>local.find(a=>a.name===n)).filter(Boolean):locations.flatMap(place=>['Hotels','Dining'].flatMap(type=>local.filter(r=>r.city===place&&r.category===type).slice(0,locations.length>1?1:2)))
+ main.innerHTML=`<section class="edition"><div class="book">${img(photo,city+' by Genta Mansyur')}</div><div>
+ <a href="#elite" class="tag link">The Elite Luxury Guide</a><h1>${city}</h1>
+ ${city==='London'?'<p>Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home.</p>':''}
+ <div class="row">${issue.map(i=>external(i.url,issue.length>1?i.title+' on Instagram':'Read the guide on Instagram')).join('')}</div>
+ <aside><h3>More from my portfolio</h3>${featured.map(listing).join('')}</aside>
+ <aside class="row">${locations.map(explore).join('')}</aside>
+ </div></section><section class="shelf"><div class="bar"><h2>Other editions</h2><a class="link" href="#elite">All guides</a></div><div class="grid">${covers(highlights.filter(i=>!i.startsWith(city)).slice(0,3))}</div></section>`
+}
+function destinations(){
+ main.innerHTML=`<section class="intro"><h1>Destinations</h1><p>Choose a destination for its hotels, restaurants and experiences.</p>
+ <div class="grid four">${guides.map(([c])=>card([c,'Destination',c,({Paris:'breakfast',London:'london',Bali:'capella',Bangkok:'bangkok-window'})[c],'The '+c+' Edit'])).join('')}</div>
+ <aside><h2>All destinations</h2><div class="cities">${cities().map(c=>`<a href="${cityURL(c)}">${esc(c)}</a>`).join('')}</div></aside></section>`
+}
+function guide([city,,lead]){
+ const places=data.filter(a=>a.city===city)
+ main.innerHTML=`<section class="intro"><a class="tag link" href="#destinations">Destinations</a><h1>The <i>${city}</i> Edit</h1><p>${lead}</p>
+ <div class="row guide-nav">${regions().includes(city)?`<a href="${editionURL(city)}" class="link">The Elite Luxury Guide</a>`:''}${['Hotels','Dining','Experiences'].filter(type=>places.some(a=>a.category===type)).map(type=>`<a href="#${type}/${city}" class="link">${type} in ${city}</a>`).join('')}</div>
+ <div class="grid">${stories.filter(a=>a[2]===city).map(card).join('')}</div>
+ <aside><h2>Explore ${city}</h2>${places.filter(a=>!storyFor(a)).slice(0,5).map(listing).join('')}<a class="btn" href="${permalink(city)}">All ${places.length} places</a></aside></section>`
+}
+// Preserve the portfolio names as stable keys, including legacy spellings.
+const displayName=({name})=>name
+ .replace('Jade Dragon - Morpheus City of Dreams','Jade Dragon - City of Dreams')
+ .replace('Shezhen','Shenzhen').replace('West Holywood','West Hollywood')
+ .replace('Aloft Balli','Aloft Bali').replace('David Tautain','David Toutain')
+ .replace('Ho Lee Fuk','Ho Lee Fook').replace('Victor Long','Victor Liong')
+ .replace('by SingleThreads','by SingleThread').replace('Seryu Kyot Kiyomizu','Seiryu Kyoto Kiyomizu')
+ .replace('Paradise Dysnasty','Paradise Dynasty').replace('KOKO Steakbouse','KoKo Steakhouse')
+ .replace('RItz-Carlton','Ritz-Carlton').replace('Sami - Sami','Sami Sami')
+ .replace('Sofitel Saigon Opera','Sofitel Saigon Plaza').replace('Kowloon, Shangri-La Hong Kong','Kowloon Shangri-La, Hong Kong')
+ .replace('Hoshinoya Tokyo - Hoshinoya Tokyo','Dining at HOSHINOYA Tokyo')
+ .replace("Uncle Ming's Whiskey","Uncle Ming’s Whisky")
+const storyKey=entry=>(entry.city+'-'+entry.name).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
+const byStory=new Map(), books=new Map()
+const storyURL=entry=>{
+ const key=storyKey(entry),feature=storyFor(entry)
+ return feature?'#'+feature[0]:byStory.get(key)===entry?'#story/'+key:''
+}
+const pairs=[
+ ['Mandarin Oriental Hyde Park, London','Dinner by Heston Blumenthal - MO Hyde Park, London'],
+ ['Raffles at Galaxy Macau','Teppanyaki Shou - Raffles Macau','Raffles Lounge - Raffles Macau','Long Bar - Raffles Macau','Sushi Kissho - Raffles at Galaxy Macau'],
+ ['Shisui','Suiyō - Shisui, A Luxury Collection Hotel, Nara'],
+ ['The Apurva Kempinski','Koral - Apurva Kempinski Bali','Izakaya by Oku - Apurva Kempinski Bali'],
+ ['The Ritz-Carlton, Half Moon Bay','Navio - The Ritz Carlton, Half Moon Bay','Ritz-Carlton Club - The Ritz-Carlton, Half Moon Bay'],
+ ['Sofitel Saigon Plaza','Le 17 Bistro - Sofitel Saigon Opera'],
+ ['Raffles Shenzhen','Yun Jing - Raffles Shezhen','Long Bar - Raffles Shezhen'],
+ ['Hotel Café Royal','Alex Dilling - Hotel Café Royal'],
+ ['Island Shangri-La, Hong Kong','Petrus - Island Shangri-La, Hong Kong','Summer Palace Island Shangri-La, Hong Kong'],
+ ['Plaza Athénée','La Grande Table - Plaza Athénée'],
+ ['Raffles Le Royal Monceau Paris','Il Carpaccio - Raffles Le Royal Monceau Paris'],
+ ['Pavillon de la Reine','Anne - Le Pavillon de la Reine'],
+ ['Old Bank Hotel','Old Parsonage Hotel - 36 St Giles'],
+ ['The Caledonian Edinburgh','The Balmoral']
+]
+function companions(entry){
+ const choices=new Set(pairs.find(group=>group.includes(entry.name)))
+ return data.filter(other=>other!==entry&&other.city===entry.city&&(
+  choices.has(other.name)||
+  (entry.category==='Dining'&&other.category==='Hotels'&&displayName(entry).endsWith(' - '+displayName(other)))||
+  (other.category==='Dining'&&entry.category==='Hotels'&&displayName(other).endsWith(' - '+displayName(entry)))
+ )).filter(storyURL).slice(0,4)
+}
+function readBook(category){
+ if(!books.has(category)){
+  const request=fetch('stories-'+category.toLowerCase()+'.json').then(r=>{
+   if(!r.ok)throw Error('Story collection unavailable')
+   return r.json()
+  }).catch(err=>{books.delete(category);throw err})
+  books.set(category,request)
+ }
+ return books.get(category)
+}
+async function story(entry,feature){
+ const {city,name,category:type}=entry
+ const [id,,,image,title=displayName(entry),,film,second]=feature||[]
+ const key=storyKey(entry),here=location.hash
+ const photo=image?`<div class="plate">${film?`<video src="${film}.mp4" poster="img/${image}.webp" controls muted playsinline preload="none" aria-label="${esc(name)} short film"></video>`:img(image,name)}</div>`:''
+ const related=stories.filter(s=>s[2]===city&&s[0]!==id)
+ const companionsHere=companions(entry)
+ const more=related.filter(s=>!companionsHere.some(e=>e.name===s[5])).slice(0,3)
+ const [venue,property]=type==='Dining'&&!feature?title.split(' - '):[title]
+ const heading=esc(venue)+(property?` <i class="property">${esc(property)}</i>`:'')
+ const intro=`<div class="tag"><a class="link" href="#${type}">${type}</a> &nbsp; / &nbsp; <a class="link" href="${cityURL(city)}">${esc(city)}</a></div><h1>${heading}</h1>`
+ main.innerHTML=`<section class="journal"><div role="status">Opening the story…</div></section>`
+ try{
+  const articles=await readBook(type)
+  if(location.hash!==here)return
+  const copy=articles[key]
+  if(!Array.isArray(copy)||!copy.length)throw Error('Missing story')
+  main.innerHTML=`<section class="${photo?'split story':'journal'}">${photo}<article>
+  ${intro}<div class="prose">${copy.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+  <div class="row story-links">${linksFor(entry)}</div>
+  ${companionsHere.length?`<aside class="also"><div class="tag">Read next</div>${companionsHere.map(other=>`<a class="link" href="${storyURL(other)}">${esc(displayName(other))}</a>`).join('')}</aside>`:''}
+  <aside class="row"><a class="btn" href="${permalink(city)}">All places in ${esc(city)}</a>${regions().includes(city)?`<a class="link" href="${editionURL(city)}">${esc(city)} guide</a>`:''}</aside></article></section>
+  ${second?`<section class="split dark detail"><h2>${esc(name)}</h2>${img(second,name+' detail')}</section>`:''}
+  ${more.length?`<section><div class="bar"><h2>More in ${esc(city)}</h2></div><div class="grid">${more.map(card).join('')}</div></section>`:''}`
+ }catch(error){
+  if(location.hash!==here)return
+  main.innerHTML=`<section class="journal">${intro}<p role="alert">This story couldn’t load. Please try again.</p><button class="btn" id="retry">Try again</button><div class="row">${linksFor(entry)}</div></section>`
+  $('#retry').onclick=()=>{books.delete(type);story(entry,feature)}
+ }
+}
+// Match each brand to a single published piece of work.
+const partners=[
+ ['mandarin-oriental','Mandarin Oriental','Mandarin Oriental, Bangkok','DeFMszxoRi1'],
+ ['raffles','Raffles','Raffles Le Royal Monceau Paris','DhGn1XRyYmo'],
+ ['four-seasons','Four Seasons','Four Seasons Bangkok','DTz3fF4gYs-'],
+ ['capella','Capella','Capella at Galaxy Macau','DYCY3cgpxgX'],
+ ['odette','Odette','Odette','DLLKgCezd91'],
+ ['potong','POTONG','POTONG','DAT1VF-h8YR'],
+ ['la-baie','La Baie','La Baie - The Ritz-Carlton Osaka','DHL-WsOSZKY'],
+ ['maison-dunand','Maison Dunand','Maison Dunand','DAd8WPVyL-l']
+]
+function pastPartners(){
+ const marks=partners.map(([file,brand,name,id])=>{
+  const entry=data.find(r=>r.name===name)
+  const url=entry?.links.find(l=>l.endsWith('/'+id+'/'))
+  if(!url)return ''
+  return `<a class="partner" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(brand)} in ${esc(entry.city)} on Instagram"><img loading="lazy" src="partners/${file}.webp" alt="${esc(brand)}"><span>${esc(entry.city)} <span aria-hidden="true">↗</span></span></a>`
+ }).join('')
+ return `<section class="partners" aria-labelledby="partner-heading"><div class="bar"><h2 id="partner-heading">Selected past <i>partners</i></h2><a href="#portfolio" class="link">Full portfolio</a></div><div class="marks">${marks}</div></section>`
+}
+function info(work){
+ main.innerHTML=`<section class="split">${img(work?'london':'18_Bar_lifestyle',work?'Mandarin Oriental Hyde Park, London':'Genta Mansyur in Paris')}
+ <div><div class="tag">${work?'Partnerships':'About Sourmimosa'}</div><h1>${work?'Work with <i>Genta</i>':'Genta Mansyur'}</h1>
+ ${work?`<p>I create short films and photography for hotels, restaurants and destinations. Commission a stay, a dining story or a destination series, or license existing footage for your own channels.</p><p>For a proposal, include your location, dates, intended channels and budget.</p>
+ <a class="btn" href="mailto:genta@sourmimosa.com?subject=Sourmimosa%20partnership&amp;body=Brand%20and%20location%3A%0ADates%3A%0ADeliverables%3A%0AUsage%20and%20channels%3A%0ABudget%3A">Start an enquiry</a> <a class="link" href="mailto:genta@sourmimosa.com?subject=Media%20kit%20request">Request media kit</a><p>genta@sourmimosa.com</p>`:`<p>I grew up in Indonesia and now call London home. I started Sourmimosa to share the details I look for when choosing a hotel, from the morning view to the way breakfast arrives.</p><p>My films follow the rhythm of a stay. Here you can explore the rooms, tables and places behind those films, one destination at a time.</p><a class="btn" href="#work">Work with Genta</a> ${external('https://www.instagram.com/sourmimosa/','@sourmimosa')}`}</div></section>
+ ${work?pastPartners():''}
+ ${work?`<section class="dark"><h2>Selected work</h2><p>Instagram results from the August 2026 portfolio.</p><div class="grid">${[['The Siam','siam','14.5M','43.2K'],['Mandapa, a Ritz-Carlton Reserve','mandapa','8.4M','39.1K']].map(([n,i,v,s])=>`<div>${img(i,n)}<p>${n}</p><h3>${v} views · ${s} saves</h3><p>${external(data.find(a=>a.name===n).links[0],'Explore on Instagram')}</p></div>`).join('')}<div><h3>Explore the portfolio</h3><p>Browse by destination, property or restaurant.</p><a class="link" href="#portfolio">Full archive</a></div></div></section>`:''}`
+}
+const saved=Object.create(null)
+function archive(route,city){
+ const types=['Hotels','Dining','Experiences']
+ const state=saved[route+city]??={q:'',place:city,type:types.includes(route)?route:'',limit:25}
+ const options=items=>items.map(c=>`<option>${esc(c)}</option>`).join('')
+ main.innerHTML=`<section><div class="tag">Sourmimosa archive</div><h1>${types.includes(route)?route:'Portfolio'}</h1><div class="row guide-nav" id="shortcut"></div><div class="search"><input type="search" aria-label="Search portfolio" placeholder="Search by name or place"><select aria-label="Destination"><option value="">All destinations</option>${options(cities())}</select><select aria-label="Category"><option value="">All categories</option>${options(types)}</select></div><div id="count" aria-live="polite"></div><div id="results"></div><button class="btn" id="more">Show more</button></section>`
+ let q=$('input'),place=$('select'),type=$('select+select'),more=$('#more')
+ q.value=state.q;place.value=state.place;type.value=state.type;$('main h1').textContent=state.type||'Portfolio'
+ const fold=str=>str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+ function draw(){
+ $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:'';if(regions().includes(place.value))$('#shortcut').innerHTML+=`<a class="link" href="${editionURL(place.value)}">The Elite Luxury Guide</a>`;let rows=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
+ $('#count').textContent=rows.length+' '+(rows.length===1?'entry':'entries')
+ $('#results').innerHTML=rows.slice(0,state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
+ more.hidden=rows.length<=state.limit
+ if($('#reset'))$('#reset').onclick=()=>{q.value=place.value='';type.value=types.includes(route)?route:'';$('main h1').textContent=type.value||'Portfolio';update()}
+ }
+ function update(){history.replaceState({filter:true},'');Object.assign(state,{q:q.value,type:type.value,place:place.value,limit:25});draw()}
+ q.oninput=place.onchange=update
+ type.onchange=()=>{update();$('main h1').textContent=type.value||'Portfolio'}
+ more.onclick=()=>{state.limit+=25;draw()};draw()
+}
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close':'Menu'}
+menu.onclick=()=>toggle(!nav.classList.contains('open'))
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)})
+document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)})
+
+// Keep the original GitHub Pages links usable after the www migration.
+const legacyRoutes=new Map([['#story/paris-hotel-du-louvre','#louvre'],['#/portfolio','#portfolio'],['#/contact','#work'],['#/work-with-genta','#work']])
+function render(){
+ const legacy=legacyRoutes.get(location.hash.split('?')[0].replace(/\/+$/,'').toLowerCase())
+ if(legacy)history.replaceState(history.state,'',legacy)
+ let [route,slug='']=location.hash.slice(1).split('/')
+ let city=[...cities(),...regions()].find(c=>encodeURIComponent(c)===slug)||''
+ toggle(false)
+ if(['Hotels','Dining','Experiences','portfolio'].includes(route)&&!history.state?.filter)delete saved[route+city];let g=guides.find(a=>a[0]===route),s=stories.find(a=>a[0]===route)
+ const entry=s?data.find(e=>storyFor(e)===s):route==='story'?byStory.get(slug):null
+ document.body.className=''
+ document.title=(g?.[0]||s?.[4]||(entry&&displayName(entry))||({work:'Partnerships',about:'About',elite:(city?city+' | ':'')+'The Elite Luxury Guide',portfolio:'Portfolio',Hotels:'Hotels',Dining:'Dining',destinations:'Destinations'})[route]||'Sourmimosa')+' | Genta Mansyur'
+ for(let a of nav.querySelectorAll('a')){if(a.hash==='#'+route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ if(g)guide(g)
+ else if(entry)story(entry,s)
+ else if(route==='destinations')destinations()
+ else if(route==='elite')elite(city)
+ else if(['Hotels','Dining','Experiences','portfolio'].includes(route))archive(route,city)
+ else if(route==='about'||route==='work')info(route==='work')
+ else{document.body.className='home';home()}
+ window.scrollTo(0,0)
+}
+if(!location.hash||location.hash==='#home'){
+ const opening=new Image()
+ opening.fetchPriority='high'
+ opening.src=photoURL(guides[0][0])
+}
+Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json').then(r=>r.json()))).then(([rows,guides])=>{
+ data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
+ for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
+ editions=guides
+ window.onhashchange=render;render()
+}).catch(e=>{console.error(e);main.innerHTML='<section><p>The archive could not load. Please refresh the page.</p></section>'})
