@@ -114,7 +114,7 @@ function linksFor(a){
 }
 function listing(a){
  const url=storyURL(a)
- return `<details><summary>${esc(displayName(a))}<span>${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
+ return `<details><summary>${esc(displayName(a))}<span>${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
 }
 const explore=(c)=>`<a class="link" href="${permalink(c)}">All places in ${esc(c)}</a>`
 function elite(city){
@@ -301,6 +301,33 @@ document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)})
 
 // Keep the original GitHub Pages links usable after the www migration.
 const legacyRoutes=new Map([['#story/paris-hotel-du-louvre','#louvre'],['#/portfolio','#portfolio'],['#/contact','#work'],['#/work-with-genta','#work']])
+// Use only resolved routes and published content, never raw URL fragments or search input.
+function measurePage(route,city,guide,entry){
+ if(!window.siteMetrics)return
+ const view=window.siteMetrics.view
+ if(entry)return view('/story/'+storyKey(entry),displayName(entry)+' | '+entry.city,entry.category)
+ if(guide)return view('/destinations/'+encodeURIComponent(guide[0]),'The '+guide[0]+' Edit','Destinations')
+ const pages={portfolio:'Portfolio',Hotels:'Hotels',Dining:'Dining',Experiences:'Experiences',
+  elite:'The Elite Luxury Guide',about:'About',work:'Work with Genta',destinations:'Destinations'}
+ if(!Object.hasOwn(pages,route))return view('/','Sourmimosa','Home')
+ const place=['elite','portfolio','Dining','Experiences','Hotels'].includes(route)?city:''
+ const group=route==='work'?'Partnerships':route==='elite'&&place?'Guide':pages[route]
+ view('/'+route+(place?'/'+encodeURIComponent(place):''),pages[route]+(place?' | '+place:''),group)
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href]'),metrics=window.siteMetrics
+ if(!a||!metrics||e.defaultPrevented)return
+ if(a.dataset.story)return metrics.event('read_story',a.dataset.story)
+ if(a.protocol==='mailto:')return metrics.event('email_click',a.classList.contains('btn')?'Partnership enquiry':a.search?'Media kit':'Contact')
+ if(a.hostname!=='www.instagram.com'&&a.hostname!=='instagram.com')return
+ const guide=editions.find(item=>item.url===a.href)
+ if(guide)return metrics.event('elite_guide_click',guide.title)
+ if(a.pathname.startsWith('/reel/')){
+  const entry=data.find(item=>item.links.includes(a.href))
+  const recap=editions.find(item=>item.recap?.url===a.href)
+  metrics.event('instagram_reel_click',entry?displayName(entry):recap?.recap.title||'Instagram Reel')
+ }
+})
 function render(){
  const legacy=legacyRoutes.get(location.hash.split('?')[0].replace(/\/+$/,'').toLowerCase())
  if(legacy)history.replaceState(history.state,'',legacy)
@@ -320,6 +347,7 @@ function render(){
  else if(route==='about'||route==='work')info(route==='work')
  else{document.body.className='home';home()}
  window.scrollTo(0,0)
+ measurePage(route,city,g,entry)
 }
 if(!location.hash||location.hash==='#home'){
  const opening=new Image()

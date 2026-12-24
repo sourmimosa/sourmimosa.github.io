@@ -177,3 +177,26 @@ select{appearance:none;padding-right:24px;background:no-repeat right 7px center/
 .story article,.journal article{min-width:0;overflow-wrap:anywhere}
 @media(min-width:901px){.story{align-items:start}.story .plate{position:sticky;top:6vh}.story article{max-width:670px}}
 .journal .property{display:block;color:#705b3a;font-size:.61em;margin-top:.18em;letter-spacing:-.024em;line-height:1.1}
+
+/* A compact, non-blocking choice with equally prominent actions. */
+#cookie-choice:not([hidden]){
+ position:sticky;bottom:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1.6rem;
+ background:var(--paper);border-top:1px solid var(--rule);padding:14px var(--pad) max(14px,env(safe-area-inset-bottom));
+ font:14px/1.45 DM,Arial,sans-serif
+}
+#privacy-settings:hover,#privacy-more,#privacy-options a,#privacy-options form button{text-decoration:underline;text-underline-offset:3px}
+#privacy-more{white-space:nowrap;margin-left:.25em}
+.privacy-actions{display:flex;gap:10px;flex-shrink:0}
+.privacy-actions button{border:1px solid #857f70;min-height:44px;min-width:110px;flex:1;font:12px DM,Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.privacy-actions button:hover,.privacy-actions button:focus-visible{background:var(--ink);color:var(--paper)}
+#privacy-options{width:min(570px,92vw);max-height:89svh;color:var(--ink);background:var(--paper);border:0;padding:clamp(20px,4vw,38px);overscroll-behavior:contain}
+#privacy-options::backdrop{background:#1d1e176b}
+#privacy-options form{float:right;font-size:14px}
+#privacy-title{margin:24px 0 18px;font-size:clamp(36px,6vw,54px)}
+#privacy-options p{font:15px/1.55 DM,Arial,sans-serif;overflow-wrap:anywhere;margin:0 0 16px}
+#privacy-options .privacy-actions{position:sticky;bottom:0;padding-block:6px;background:var(--paper)}
+@media(max-width:700px){
+ #cookie-choice:not([hidden]){display:block;font-size:13px;padding-top:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ #cookie-choice .privacy-actions{margin-top:10px}
+ .privacy-actions button{min-width:0}
+}
