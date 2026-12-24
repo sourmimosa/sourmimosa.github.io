@@ -263,7 +263,16 @@ function info(work){
  ${work?`<section class="dark"><h2>Selected work</h2><p>Instagram results from the August 2026 portfolio.</p><div class="grid">${[['The Siam','siam','14.5M','43.2K'],['Mandapa, a Ritz-Carlton Reserve','mandapa','8.4M','39.1K']].map(([n,i,v,s])=>`<div>${img(i,n)}<p>${n}</p><h3>${v} views · ${s} saves</h3><p>${external(data.find(a=>a.name===n).links[0],'Explore on Instagram')}</p></div>`).join('')}<div><h3>Explore the portfolio</h3><p>Browse by destination, property or restaurant.</p><a class="link" href="#portfolio">Full archive</a></div></div></section>`:''}`
 }
 const saved=Object.create(null)
+// Sort a copy for Full Portfolio only. The source order still drives destination picks.
+// portfolioOrder is Sourmimosa's editorial sequence within each MICHELIN Key tier.
+const hotelKeys=entry=>entry.category==='Hotels' ? entry.keys||0 : 0
+function comparePortfolio(a,b){
+ const tier=hotelKeys(b)-hotelKeys(a)
+ if(tier||!hotelKeys(a))return tier
+ return (a.portfolioOrder??Number.MAX_SAFE_INTEGER)-(b.portfolioOrder??Number.MAX_SAFE_INTEGER)
+}
 function archive(route,city){
+ const entries=route==='portfolio' ? data.slice().sort(comparePortfolio) : data
  const types=['Hotels','Dining','Experiences']
  const state=saved[route+city]??={q:'',place:city,type:types.includes(route)?route:'',limit:25}
  const options=items=>items.map(c=>`<option>${esc(c)}</option>`).join('')
@@ -274,7 +283,7 @@ function archive(route,city){
  function draw(){
  $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:''
  $('#shortcut').innerHTML+=guideLinks(place.value)
- let rows=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
+ const rows=entries.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
  $('#count').textContent=rows.length+' '+(rows.length===1?'entry':'entries')
  $('#results').innerHTML=rows.slice(0,state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
  more.hidden=rows.length<=state.limit
@@ -317,7 +326,7 @@ if(!location.hash||location.hash==='#home'){
  opening.fetchPriority='high'
  opening.src=photoURL(guides[0][0])
 }
-Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=beijing-name')).then(r=>r.json()))).then(([rows,guides])=>{
+Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=portfolio-keys')).then(r=>r.json()))).then(([rows,guides])=>{
  data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
  for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
  editions=guides
