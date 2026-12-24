@@ -164,7 +164,7 @@ const displayName=({name})=>name
  .replace('Sofitel Saigon Opera','Sofitel Saigon Plaza').replace('Kowloon, Shangri-La Hong Kong','Kowloon Shangri-La, Hong Kong')
  .replace('Hoshinoya Tokyo - Hoshinoya Tokyo','Dining at HOSHINOYA Tokyo')
  .replace("Uncle Ming's Whiskey","Uncle Ming’s Whisky")
-const storyKey=entry=>(entry.city+'-'+entry.name).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
+const storyKey=entry=>(entry.city+'-'+(entry.city==='Beijing'?entry.name.replace('Four Seasons Hotel Beijing','Four Seasons Beijing'):entry.name)).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 const byStory=new Map(), books=new Map()
 const storyURL=entry=>{
  const key=storyKey(entry),feature=storyFor(entry)
