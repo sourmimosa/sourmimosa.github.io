@@ -228,7 +228,9 @@ async function story(entry,feature){
  const related=stories.filter(s=>s[2]===city&&s[0]!==id)
  const companionsHere=companions(entry)
  const more=related.filter(s=>!companionsHere.some(e=>e.name===s[5])).slice(0,3)
- const [venue,property]=type==='Dining'&&!feature?title.split(' - '):[title]
+ // Feature headlines that name the neighbourhood, city or host hotel need the venue as a subtitle.
+ const subtitle=['hyde','nikko','plaza'].includes(id)?displayName(entry).split(' - ')[0]:''
+ const [venue,property]=type==='Dining'&&!feature?title.split(' - '):[title,subtitle]
  const heading=esc(venue)+(property?` <i class="property">${esc(property)}</i>`:'')
  const intro=`<div class="tag"><a class="link" href="#${type}">${type}</a> &nbsp; / &nbsp; <a class="link" href="${cityURL(city)}">${esc(city)}</a></div><h1>${heading}</h1>${distinction(entry,true)}`
  main.innerHTML=`<section class="journal"><div role="status">Opening the story…</div></section>`

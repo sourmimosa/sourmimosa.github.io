@@ -176,6 +176,7 @@ select{appearance:none;padding-right:24px;background:no-repeat right 7px center/
 .also .tag{color:#735b37}
 .story article,.journal article{min-width:0;overflow-wrap:anywhere}
 @media(min-width:901px){.story{align-items:start}.story .plate{position:sticky;top:6vh}.story article{max-width:670px}}
+.story h1 .property{display:block;margin-top:.55em;font-size:clamp(23px,2vw,32px);line-height:1.12;letter-spacing:-.018em;color:#705b3a}
 .journal .property{display:block;color:#705b3a;font-size:.61em;margin-top:.18em;letter-spacing:-.024em;line-height:1.1}
 
 /* A compact, non-blocking choice with equally prominent actions. */
