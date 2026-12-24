@@ -196,7 +196,7 @@ function companions(entry){
 }
 function readBook(category){
  if(!books.has(category)){
-  const request=fetch('stories-'+category.toLowerCase()+'.json').then(r=>{
+  const request=fetch('stories-'+category.toLowerCase()+'.json?v=beijing-name').then(r=>{
    if(!r.ok)throw Error('Story collection unavailable')
    return r.json()
   }).catch(err=>{books.delete(category);throw err})
@@ -317,7 +317,7 @@ if(!location.hash||location.hash==='#home'){
  opening.fetchPriority='high'
  opening.src=photoURL(guides[0][0])
 }
-Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'')).then(r=>r.json()))).then(([rows,guides])=>{
+Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=beijing-name')).then(r=>r.json()))).then(([rows,guides])=>{
  data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
  for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
  editions=guides
