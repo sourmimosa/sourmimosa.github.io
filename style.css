@@ -109,6 +109,7 @@ nav{gap:2vw}.work{margin-left:1.1vw}nav a[aria-current=page]{text-decoration:und
 .edition .book img{height:auto}
 .issue h3{margin-top:15px}
 .issue img,figure img{aspect-ratio:4/5;object-fit:cover;object-position:center}
+.grid .recap img{object-position:50% 70%}
 .grid a[href="#train"] img{object-position:50% 74%}
 .grid a[href="#capella"] img{object-position:50% 57%}
 .grid a[href="#siam"] img{object-position:50% 35%}

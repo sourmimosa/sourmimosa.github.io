@@ -37,8 +37,19 @@ let data=[],editions=[],slide=0,filter='Paris'
 const cities=()=>[...new Set(data.map(a=>a.city))].sort()
 const cityURL=c=>guides.some(g=>g[0]===c)?'#'+c:permalink(c)
 const editionCity=e=>e.title.split(' Part')[0]
-const highlights=['London','Hong Kong','Bali','Kansai','Shanghai Part II','Bangkok Part II']
+const highlights=['Paris','London','Hong Kong','Bali','Shanghai Part II','Bangkok Part II']
+const coverTitles=[...highlights,'Kansai']
+const postImage=post=>'@'+post.url.split('/')[4]
+const recapFor=city=>editions.find(e=>editionCity(e)===city&&e.recap)?.recap
+function recapLink(city){
+ const recap=recapFor(city)
+ return recap?external(recap.url,'Watch the '+city+' recap'):''
+}
+function recapCard(city,recap){
+ return `<a class="recap" href="${esc(recap.url)}" target="_blank" rel="noopener"><figure>${img(postImage(recap))}</figure><span class="tag">Instagram Reel &nbsp; / &nbsp; ${esc(city)}</span><h3>${esc(recap.title)}</h3></a>`
+}
 const editionURL=c=>'#elite/'+encodeURIComponent(c)
+const guideLinks=city=>(regions().includes(city)?`<a class="link" href="${editionURL(city)}">The Elite Luxury Guide</a>`:'')+recapLink(city)
 const card=([id,type,city,image,title])=>`<a href="#${id}"><figure>${img(image)}</figure><span class="tag">${type} &nbsp; / &nbsp; ${city}</span><h3>${title}</h3></a>`
 const photoURL=city=>'img/covers/'+city.toLowerCase()+'.jpg'
 function cover(){
@@ -71,12 +82,14 @@ function drawPicks(){
   ['elite/Bangkok','Guide','Bangkok','@DeQyb53CPSj','The Elite Luxury Guide'],
   ['portfolio/Bangkok','Portfolio','Bangkok','bangkok-spire','Hotels & dining in Bangkok']
  ]:list.slice(0,3)
- area.innerHTML=`<div class="bar"><h2>In <i>${filter}</i></h2><a class="link" href="#${filter}">Explore the edit</a></div><div class="grid">${picks.map(card).join('')}</div>`
+ const recap=recapFor(filter)
+ const cards=recap?[recapCard(filter,recap),...picks.slice(1).map(card)]:picks.map(card)
+ area.innerHTML=`<div class="bar"><h2>In <i>${filter}</i></h2><a class="link" href="#${filter}">Explore the edit</a></div><div class="grid">${cards.join('')}</div>`
 
 }
 function covers(titles){
- return titles.map(title=>{let e=editions.find(i=>i.title===title)
- return `<a class="issue" href="${editionURL(editionCity(e))}"><figure>${img('@'+e.url.split('/')[4])}</figure><h3>${title}</h3></a>`}).join('')
+ return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>{
+ return `<a class="issue" href="${editionURL(editionCity(e))}"><figure>${img(postImage(e))}</figure><h3>${esc(e.title)}</h3></a>`}).join('')
 }
 function home(){
  main.innerHTML=`<div class="hero"></div><section id="picks"></section>
@@ -114,15 +127,17 @@ function elite(city){
   return
  }
  const locations=areas[city]||[city],local=data.filter(a=>locations.includes(a.city))
- const cover=highlights.find(t=>issue.some(i=>i.title===t))
- const photo=cover?'@'+issue.find(i=>i.title===cover).url.split('/')[4]:city==='Sichuan'?'valley':'guide-'+city
+ const cover=issue.find(i=>coverTitles.includes(i.title))
+ const photo=cover?postImage(cover):city==='Sichuan'?'valley':'guide-'+city
  const featured=city==='London'?['Hotel Café Royal','Mandarin Oriental Hyde Park, London','Alex Dilling - Hotel Café Royal','The Berkeley'].map(n=>local.find(a=>a.name===n)).filter(Boolean):locations.flatMap(place=>['Hotels','Dining'].flatMap(type=>local.filter(r=>r.city===place&&r.category===type).slice(0,locations.length>1?1:2)))
- main.innerHTML=`<section class="edition"><div class="book">${img(photo,city+' by Genta Mansyur')}</div><div>
+ const artwork=img(photo,city+' by Genta Mansyur')
+ main.innerHTML=`<section class="edition"><div class="book">${city==='Paris'?`<a href="${esc(issue[0].url)}" target="_blank" rel="noopener" aria-label="Read the ${esc(city)} guide on Instagram">${artwork}</a>`:artwork}</div><div>
  <a href="#elite" class="tag link">The Elite Luxury Guide</a><h1>${city}</h1>
  ${city==='London'?'<p>Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home.</p>':''}
- <div class="row">${issue.map(i=>external(i.url,issue.length>1?i.title+' on Instagram':'Read the guide on Instagram')).join('')}</div>
+ ${city==='Paris'?'<p>In Volume 01, I take you from breakfast overlooking the Eiffel Tower at La Demeure Montaigne to dinner on the Seine aboard Don Juan II.</p>':''}
+ <div class="row">${issue.map(i=>external(i.url,issue.length>1?i.title+' on Instagram':'Read the guide on Instagram')).join('')}${recapLink(city)}</div>
  <aside><h3>More from my portfolio</h3>${featured.map(listing).join('')}</aside>
- <aside class="row">${locations.map(explore).join('')}</aside>
+ <aside class="row">${locations.map(explore).join('')}${recapFor(city)?`<a class="link" href="${cityURL(city)}">The ${esc(city)} Edit</a>`:''}</aside>
  </div></section><section class="shelf"><div class="bar"><h2>Other editions</h2><a class="link" href="#elite">All guides</a></div><div class="grid">${covers(highlights.filter(i=>!i.startsWith(city)).slice(0,3))}</div></section>`
 }
 function destinations(){
@@ -133,7 +148,7 @@ function destinations(){
 function guide([city,,lead]){
  const places=data.filter(a=>a.city===city)
  main.innerHTML=`<section class="intro"><a class="tag link" href="#destinations">Destinations</a><h1>The <i>${city}</i> Edit</h1><p>${lead}</p>
- <div class="row guide-nav">${regions().includes(city)?`<a href="${editionURL(city)}" class="link">The Elite Luxury Guide</a>`:''}${['Hotels','Dining','Experiences'].filter(type=>places.some(a=>a.category===type)).map(type=>`<a href="#${type}/${city}" class="link">${type} in ${city}</a>`).join('')}</div>
+ <div class="row guide-nav">${guideLinks(city)}${['Hotels','Dining','Experiences'].filter(type=>places.some(a=>a.category===type)).map(type=>`<a href="#${type}/${city}" class="link">${type} in ${city}</a>`).join('')}</div>
  <div class="grid">${stories.filter(a=>a[2]===city).map(card).join('')}</div>
  <aside><h2>Explore ${city}</h2>${places.filter(a=>!storyFor(a)).slice(0,5).map(listing).join('')}<a class="btn" href="${permalink(city)}">All ${places.length} places</a></aside></section>`
 }
@@ -257,7 +272,9 @@ function archive(route,city){
  q.value=state.q;place.value=state.place;type.value=state.type;$('main h1').textContent=state.type||'Portfolio'
  const fold=str=>str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function draw(){
- $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:'';if(regions().includes(place.value))$('#shortcut').innerHTML+=`<a class="link" href="${editionURL(place.value)}">The Elite Luxury Guide</a>`;let rows=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
+ $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:''
+ $('#shortcut').innerHTML+=guideLinks(place.value)
+ let rows=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
  $('#count').textContent=rows.length+' '+(rows.length===1?'entry':'entries')
  $('#results').innerHTML=rows.slice(0,state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
  more.hidden=rows.length<=state.limit
@@ -300,7 +317,7 @@ if(!location.hash||location.hash==='#home'){
  opening.fetchPriority='high'
  opening.src=photoURL(guides[0][0])
 }
-Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json').then(r=>r.json()))).then(([rows,guides])=>{
+Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'')).then(r=>r.json()))).then(([rows,guides])=>{
  data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
  for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
  editions=guides
