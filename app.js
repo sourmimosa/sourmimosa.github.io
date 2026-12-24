@@ -112,9 +112,25 @@ function linksFor(a){
  if(a.maps)out.push(external(a.maps,a.mapsReview?'Read my Google Maps review':'Google Maps'))
  return out.join('')
 }
+// Keys belong to hotels and Stars to restaurants. A Green Star is a separate award.
+function distinctionCount(entry){
+ const count=entry.category==='Hotels'?entry.keys:entry.category==='Dining'?entry.stars:0
+ return [1,2,3].includes(count)?count:0
+}
+function distinction(entry,story=false){
+ const count=distinctionCount(entry)
+ if(!count)return ''
+ const kind=entry.category==='Hotels'?'Key':'Star'
+ const label=count+' MICHELIN '+kind+(count>1?'s':'')
+ const icon=`<svg aria-hidden="true" focusable="false" width="16" height="17"><use href="#michelin-${kind.toLowerCase()}"></use></svg>`
+ const marks=`<span class="distinction-marks" ${story?'aria-hidden="true"':`role="img" aria-label="${label}" title="${label}"`}>${icon.repeat(count)}</span>`
+ return story?`<div class="story-distinction">${marks}<span>${label}</span></div>`:marks
+}
 function listing(a){
- const url=storyURL(a)
- return `<details><summary>${esc(displayName(a))}<span>${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
+ const url=storyURL(a),marks=distinction(a)
+ const name=esc(displayName(a).trim())
+ const label=marks?name.replace(/\S+$/,last=>`<span class="venue-tail">${last}&nbsp;${marks}</span>`):name
+ return `<details><summary><span class="venue-name">${label}</span><span class="venue-meta">${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
 }
 const explore=(c)=>`<a class="link" href="${permalink(c)}">All places in ${esc(c)}</a>`
 function elite(city){
@@ -214,7 +230,7 @@ async function story(entry,feature){
  const more=related.filter(s=>!companionsHere.some(e=>e.name===s[5])).slice(0,3)
  const [venue,property]=type==='Dining'&&!feature?title.split(' - '):[title]
  const heading=esc(venue)+(property?` <i class="property">${esc(property)}</i>`:'')
- const intro=`<div class="tag"><a class="link" href="#${type}">${type}</a> &nbsp; / &nbsp; <a class="link" href="${cityURL(city)}">${esc(city)}</a></div><h1>${heading}</h1>`
+ const intro=`<div class="tag"><a class="link" href="#${type}">${type}</a> &nbsp; / &nbsp; <a class="link" href="${cityURL(city)}">${esc(city)}</a></div><h1>${heading}</h1>${distinction(entry,true)}`
  main.innerHTML=`<section class="journal"><div role="status">Opening the story…</div></section>`
  try{
   const articles=await readBook(type)
@@ -263,21 +279,28 @@ function info(work){
  ${work?`<section class="dark"><h2>Selected work</h2><p>Instagram results from the August 2026 portfolio.</p><div class="grid">${[['The Siam','siam','14.5M','43.2K'],['Mandapa, a Ritz-Carlton Reserve','mandapa','8.4M','39.1K']].map(([n,i,v,s])=>`<div>${img(i,n)}<p>${n}</p><h3>${v} views · ${s} saves</h3><p>${external(data.find(a=>a.name===n).links[0],'Explore on Instagram')}</p></div>`).join('')}<div><h3>Explore the portfolio</h3><p>Browse by destination, property or restaurant.</p><a class="link" href="#portfolio">Full archive</a></div></div></section>`:''}`
 }
 const saved=Object.create(null)
-// Sort only the archive copy. City features and related stories keep their source order.
-// A hotel tier precedes the same restaurant tier. Green Stars are separate distinctions.
-function archiveTier(entry){
- if(entry.category==='Hotels'&&entry.keys)return 2*entry.keys
- if(entry.category==='Dining'&&entry.stars)return 2*entry.stars-1
- return 0
-}
-function comparePortfolio(a,b){
- const first=archiveTier(a),second=archiveTier(b)
- if(first!==second||!first)return second-first
- // Within each tier, use Sourmimosa’s editorial order, then any new additions.
- return (a.portfolioOrder??Number.MAX_SAFE_INTEGER)-(b.portfolioOrder??Number.MAX_SAFE_INTEGER)
+// Filter before pairing so every city and search has its own complete sequence.
+function archiveOrder(rows){
+ const tiers=[null,[],[],[]],other=[]
+ for(const entry of rows){
+  const count=distinctionCount(entry)
+  if(count)tiers[count].push(entry)
+  else other.push(entry)
+ }
+ const result=[]
+ const priority=entry=>entry.portfolioOrder??Number.MAX_SAFE_INTEGER
+ for(const level of [3,2,1]){
+  const tier=tiers[level].sort((a,b)=>priority(a)-priority(b))
+  const hotels=tier.filter(entry=>entry.category==='Hotels')
+  const dining=tier.filter(entry=>entry.category==='Dining')
+  for(let i=0;i<Math.max(hotels.length,dining.length);i++){
+   if(hotels[i])result.push(hotels[i])
+   if(dining[i])result.push(dining[i])
+  }
+ }
+ return result.concat(other)
 }
 function archive(route,city){
- const entries=data.slice().sort(comparePortfolio)
  const types=['Hotels','Dining','Experiences']
  const state=saved[route+city]??={q:'',place:city,type:types.includes(route)?route:'',limit:25}
  const options=items=>items.map(c=>`<option>${esc(c)}</option>`).join('')
@@ -288,7 +311,8 @@ function archive(route,city){
  function draw(){
  $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:''
  $('#shortcut').innerHTML+=guideLinks(place.value)
- const rows=entries.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
+ const matches=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
+ const rows=archiveOrder(matches)
  $('#count').textContent=rows.length+' '+(rows.length===1?'entry':'entries')
  $('#results').innerHTML=rows.slice(0,state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
  more.hidden=rows.length<=state.limit
@@ -300,6 +324,7 @@ function archive(route,city){
  more.onclick=()=>{state.limit+=25;draw()};draw()
 }
 function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Close':'Menu'}
+$('#symbol-credits').onclick=()=>$('#symbol-info').showModal()
 menu.onclick=()=>toggle(!nav.classList.contains('open'))
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)})
 document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)})

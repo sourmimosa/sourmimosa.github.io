@@ -64,7 +64,7 @@ input,select{border-bottom:1px solid #827864;padding:13px 0;min-width:0;width:30
 details{border-bottom:1px solid var(--rule);padding:20px 0}
 summary{cursor:pointer;display:flex;align-items:center;gap:20px;font:30px/1.15 Book,Georgia,serif}
 summary:after{content:'+'}details[open] summary:after{content:'−'}
-summary span{margin-left:auto;text-align:right;font:14px DM}
+summary .venue-meta{margin-left:auto;text-align:right;font:14px DM}
 details a{margin:14px 26px 4px 0;display:inline-block}
 #results{margin:22px 0;min-height:32vh}
 .cities{columns:4;line-height:2.15;margin-top:28px}.cities a{display:block}.cities a:hover{text-decoration:underline}
@@ -85,7 +85,7 @@ header{position:relative;z-index:4}nav.open{display:flex}.work{margin:0}
 .bar,footer{align-items:start;flex-direction:column;gap:18px}.tabs{width:100%;justify-content:start;gap:7vw;font-size:14px}
 section{padding-block:32px 48px}.bar{margin-bottom:24px}
 .grid,.split{grid-template-columns:1fr;gap:32px}.split img,.split video{height:55svh}.split video{height:70svh}
-.search{display:grid;grid-template-columns:1fr 1fr}input,select{width:100%}input{grid-column:1/-1}summary{font-size:23px;gap:10px}summary span{font-size:12px}.cities{columns:2;font-size:15px}p{font-size:16px}
+.search{display:grid;grid-template-columns:1fr 1fr}input,select{width:100%}input{grid-column:1/-1}summary{font-size:23px;gap:10px}summary .venue-meta{font-size:12px}.cities{columns:2;font-size:15px}p{font-size:16px}
 }
 @media(max-width:480px){.control{font-size:0;gap:0}.control span{display:none}.control button+button{margin-left:10px}}
 @media(max-width:350px){.hero .btn{padding-inline:13px;font-size:10.5px}}
@@ -119,8 +119,8 @@ nav{gap:2vw}.work{margin-left:1.1vw}nav a[aria-current=page]{text-decoration:und
 .split .plate video{max-height:74svh}
 .split h1{font-size:clamp(43px,5vw,86px)}
 #results summary{justify-content:space-between}
-#results summary span{min-width:100px}
-details summary span{flex-shrink:0}
+#results summary .venue-meta{min-width:100px}
+details summary .venue-meta{flex-shrink:0}
 details summary:after{width:20px}
 select{appearance:none;padding-right:24px;background:no-repeat right 7px center/12px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 8'%3E%3Cpath fill='none' stroke='%23282920' d='m1 1 6 6 6-6'/%3E%3C/svg%3E")}
 @media(min-width:961px) and (max-width:1150px){header{font-size:14px}nav{gap:1.55vw}.work{padding:12px;margin:0}header .logo{font-size:24px}}
@@ -137,7 +137,7 @@ select{appearance:none;padding-right:24px;background:no-repeat right 7px center/
  .four .tag{font-size:12px;letter-spacing:.04em;line-height:1.6}
  .split .plate img,.split img{max-height:62svh}
  .row{gap:15px 20px}
- details summary span{max-width:86px}
+ details summary .venue-meta{max-width:86px}
  .split p{font-size:17px}
  .intro h1{font-size:12vw}
 }
@@ -184,19 +184,40 @@ select{appearance:none;padding-right:24px;background:no-repeat right 7px center/
  background:var(--paper);border-top:1px solid var(--rule);padding:14px var(--pad) max(14px,env(safe-area-inset-bottom));
  font:14px/1.45 DM,Arial,sans-serif
 }
-#privacy-settings:hover,#privacy-more,#privacy-options a,#privacy-options form button{text-decoration:underline;text-underline-offset:3px}
+#symbol-credits:hover,#privacy-settings:hover,#privacy-more,:is(#privacy-options,#symbol-info) a,:is(#privacy-options,#symbol-info) form button{text-decoration:underline;text-underline-offset:3px}
 #privacy-more{white-space:nowrap;margin-left:.25em}
 .privacy-actions{display:flex;gap:10px;flex-shrink:0}
 .privacy-actions button{border:1px solid #857f70;min-height:44px;min-width:110px;flex:1;font:12px DM,Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
 .privacy-actions button:hover,.privacy-actions button:focus-visible{background:var(--ink);color:var(--paper)}
-#privacy-options{width:min(570px,92vw);max-height:89svh;color:var(--ink);background:var(--paper);border:0;padding:clamp(20px,4vw,38px);overscroll-behavior:contain}
-#privacy-options::backdrop{background:#1d1e176b}
-#privacy-options form{float:right;font-size:14px}
-#privacy-title{margin:24px 0 18px;font-size:clamp(36px,6vw,54px)}
-#privacy-options p{font:15px/1.55 DM,Arial,sans-serif;overflow-wrap:anywhere;margin:0 0 16px}
-#privacy-options .privacy-actions{position:sticky;bottom:0;padding-block:6px;background:var(--paper)}
+:is(#privacy-options,#symbol-info){width:min(570px,92vw);max-height:89svh;color:var(--ink);background:var(--paper);border:0;padding:clamp(20px,4vw,38px);overscroll-behavior:contain}
+:is(#privacy-options,#symbol-info)::backdrop{background:#1d1e176b}
+:is(#privacy-options,#symbol-info) form{float:right;font-size:14px}
+#privacy-title,#symbol-title{margin:24px 0 18px;font-size:clamp(36px,6vw,54px)}
+:is(#privacy-options,#symbol-info) p{font:15px/1.55 DM,Arial,sans-serif;overflow-wrap:anywhere;margin:0 0 16px}
+:is(#privacy-options,#symbol-info) .privacy-actions{position:sticky;bottom:0;padding-block:6px;background:var(--paper)}
 @media(max-width:700px){
  #cookie-choice:not([hidden]){display:block;font-size:13px;padding-top:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
  #cookie-choice .privacy-actions{margin-top:10px}
  .privacy-actions button{min-width:0}
+}
+
+/* Inline symbols sit on the same baseline as the venue, with no additional badge. */
+.distinction-symbols{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+summary .venue-name{min-width:0;overflow-wrap:anywhere;text-wrap:pretty}
+.venue-tail{display:inline-block;max-width:100%;white-space:nowrap}
+summary:after{flex:none}
+.distinction-marks{display:inline-flex;gap:2px;align-items:center;white-space:nowrap;color:#a63340;vertical-align:baseline}
+.distinction-marks svg{display:block;width:15px;height:17px;fill:currentColor;flex:none}
+.venue-name .distinction-marks{margin-left:3px;vertical-align:-1px}
+.story-distinction{display:flex;align-items:center;gap:12px;margin:-11px 0 30px;color:#695741;font:11px/1.5 DM,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+.story-distinction .distinction-marks svg{width:16px;height:18px}
+#symbol-info .icon-source{font-size:13px;color:#655e52}
+@media(max-width:700px){
+ .venue-name .distinction-marks svg{width:13px;height:15px}
+ .venue-name .distinction-marks{margin-left:2px}
+ #results summary .venue-meta{min-width:0;max-width:27vw}
+ .story-distinction{gap:10px;margin:-12px 0 25px}
+}
+@media(max-width:360px){
+ #results summary{font-size:20px;gap:7px}
 }
