@@ -29,17 +29,18 @@
   function gtag() { window.dataLayer.push(arguments) }
   const adsOff = {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'}
   function start() {
-    if (ready || !live || !current) return
+    if (ready || !live || !current || choice?.value !== 'allow') return
     ready = true
     window.dataLayer = window.dataLayer || []
-    gtag('consent', 'default', {...adsOff, analytics_storage:'denied'})
-    gtag('consent', 'update', {...adsOff, analytics_storage:'granted'})
-    gtag('js', new Date())
-    gtag('set', current)
-    gtag('config', id, {
+    const config = {
       send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false,
       cookie_expires:duration, cookie_update:false, cookie_flags:'SameSite=Lax;Secure'
-    })
+    }
+    // Load only after opt-in. Set defaults before initialisation to avoid an extra view of /.
+    gtag('consent', 'default', {...adsOff, analytics_storage:'granted'})
+    gtag('set', {...config, ...current})
+    gtag('js', new Date())
+    gtag('config', id, config)
     const script = document.createElement('script')
     script.async = true
     script.referrerPolicy = 'origin'
