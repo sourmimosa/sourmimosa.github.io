@@ -159,7 +159,7 @@ async function filmPlaces(f){
  const directory=$('.film-directory'),count=$('.film-count')
  let items
  try{
-  const response=await fetch('film-places-2026.json')
+  const response=await fetch('/film-places-2026.json')
   if(!response.ok)throw Error('List unavailable')
   const keys=(await response.json())[f.list]
   if(location.hash!==here||!directory.isConnected)return
@@ -187,6 +187,7 @@ async function filmPlaces(f){
  const fold=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function draw(){
   Object.assign(state,{q:q.value,city:place.value,level:level.value})
+  if(current)history.replaceState({filters:saved},'')
   const query=fold(q.value.trim())
   const rows=items.filter(a=>(!place.value||a.city===place.value)&&
     (!level.value||(level.value==='green'?a.greenStar:distinctionCount(a)===Number(level.value)))&&
@@ -324,7 +325,7 @@ function companions(entry){
 }
 function readBook(category){
  if(!books.has(category)){
-  const request=fetch('stories-'+category.toLowerCase()+'.json?v=beijing-name').then(r=>{
+  const request=fetch('/stories-'+category.toLowerCase()+'.json?v=beijing-name').then(r=>{
    if(!r.ok)throw Error('Story collection unavailable')
    return r.json()
   }).catch(err=>{books.delete(category);throw err})
@@ -442,16 +443,18 @@ function archive(route,city){
  const options=items=>items.map(c=>`<option>${esc(c)}</option>`).join('')
  main.innerHTML=`<section><div class="tag">Sourmimosa archive</div><h1>${types.includes(route)?route:'Portfolio'}</h1><div class="row guide-nav" id="shortcut"></div><div class="search"><input type="search" aria-label="Search portfolio" placeholder="Search by name or place"><select aria-label="Destination"><option value="">All destinations</option>${options(cities())}</select><select aria-label="Category"><option value="">All categories</option>${options(types)}</select></div><div id="count" aria-live="polite"></div><div id="results"></div><button class="btn" id="more">Show more</button></section>`
  let q=$('input'),place=$('select'),type=$('select+select'),more=$('#more')
- q.value=state.q;place.value=state.place;type.value=state.type;$('main h1').textContent=state.type||'Portfolio'
+ q.value=state.q;place.value=state.place;type.value=state.type;$('main h1').textContent=city&&state.place===city?(state.type?state.type+' in '+city:city):(state.type||'Portfolio')
  const fold=str=>str.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function draw(){
  $('#shortcut').innerHTML=place.value&&guides.some(g=>g[0]===place.value)?`<a class="link" href="#${place.value}">The ${place.value} Edit</a>`:''
  $('#shortcut').innerHTML+=guideLinks(place.value)
+ if(route==='portfolio'&&!place.value)$('#shortcut').innerHTML+='<a class="link" href="#Experiences">Experiences</a>'
  const matches=data.filter(a=>(!place.value||a.city===place.value)&&(!type.value||a.category===type.value)&&fold([a.name,displayName(a),a.brand,a.city,...Object.values(a.linkLabels||{})].join(' ')).includes(fold(q.value.trim())))
  const rows=archiveOrder(matches)
  $('#count').textContent=rows.length+' '+(rows.length===1?'entry':'entries')
- $('#results').innerHTML=rows.slice(0,state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
- more.hidden=rows.length<=state.limit
+ $('#results').innerHTML=rows.slice(0,city&&place.value===city?rows.length:state.limit).map(listing).join('')||'<p>No matches. Try another name or destination.</p><button class="link" id="reset">Clear filters</button>'
+ if(current)history.replaceState({filters:saved},'')
+ more.hidden=(city&&place.value===city)||rows.length<=state.limit
  if($('#reset'))$('#reset').onclick=()=>{q.value=place.value='';type.value=types.includes(route)?route:'';$('main h1').textContent=type.value||'Portfolio';update()}
  }
  function update(){history.replaceState({filter:true},'');Object.assign(state,{q:q.value,type:type.value,place:place.value,limit:25});draw()}
@@ -522,14 +525,72 @@ function render(){
  if(film)window.siteMetrics?.view('/films/2026-'+film.list,film.title+' | 2026','Films')
  else measurePage(route,city,g,entry)
 }
-if(!location.hash||location.hash==='#home'){
- const opening=new Image()
- opening.fetchPriority='high'
- opening.src=photoURL(guides[0][0])
+// Paths are generated at build time. Keep shared fragments from previous editions working.
+const current=document.body.dataset.route
+const routeSlug=s=>s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
+function publicPath(hash){
+ const value=hash.split('?')[0].replace(/\/+$/,'')
+ const key=(legacyRoutes.get(value.toLowerCase())||value).slice(1)
+ if(!key||key==='home')return '/'
+ if(key==='films')return '/#films'
+ if(/^films\/2026-(hotels|dining)$/.test(key))return '/'+key+'/'
+ if(/^story\/[a-z0-9-]+$/.test(key))return '/'+key+'/'
+ const special=stories.find(s=>s[0]===key)
+ if(special)return '/story/'+storyKey({name:special[5],city:special[2]})+'/'
+ if(guides.some(g=>g[0]===key))return '/destinations/'+routeSlug(key)+'/'
+ const [page,encoded]=key.split('/')
+ if(!['Hotels','Dining','Experiences','portfolio','elite','about','work','destinations'].includes(page))return ''
+ const dir='/'+page.toLowerCase()+'/'
+ if(!encoded)return dir
+ let c
+ try{c=decodeURIComponent(encoded)}catch{return ''}
+ if(!routeSlug(c))return ''
+ if(['Hotels','Dining','Experiences'].includes(page)&&!guides.some(g=>g[0]===c))return '/portfolio/'+routeSlug(c)+'/?category='+page
+ return dir+routeSlug(c)+'/'
 }
-Promise.all(['portfolio','editions'].map(id=>fetch(id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=paris-reviews-1')).then(r=>r.json()))).then(([rows,guides])=>{
+function upgradeLinks(node){
+ if(!current)return
+ for(const a of node.querySelectorAll('a[href^="#"]')){
+ const target=publicPath(a.hash)
+ if(target)a.setAttribute('href',target)
+ }
+}
+function oldLink(){
+ if(!location.hash||location.hash==='#films')return false
+ const target=publicPath(location.hash)
+ if(!target)return false
+ const dest=new URL(target,location.origin)
+ for(const [k,v] of new URLSearchParams(location.search))if(!dest.searchParams.has(k))dest.searchParams.set(k,v)
+ if(dest.pathname===location.pathname&&dest.search===location.search){history.replaceState(history.state,'',dest);return false}
+ location.replace(dest.href);return true
+}
+async function startSite(){
+ if(current){
+ if(oldLink())return
+ window.addEventListener('hashchange',oldLink)
+ window.siteMetrics?.view(location.pathname,document.title,document.body.dataset.group)
+ if(!/^(portfolio|Hotels|Dining|Experiences|films|home)(\/|$)/.test(current))return
+ const observer=new MutationObserver(records=>{if(records.some(r=>r.addedNodes.length))upgradeLinks(main)})
+ observer.observe(main,{childList:true,subtree:true})
+ }
+ const [rows,issues]=await Promise.all(['portfolio','editions'].map(id=>fetch('/'+id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=paris-reviews-1')).then(r=>r.json())))
  data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
  for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
- editions=guides
- window.onhashchange=render;render()
-}).catch(e=>{console.error(e);main.innerHTML='<section><p>The archive could not load. Please refresh the page.</p></section>'})
+ editions=issues
+ if(!current){window.onhashchange=render;render();return}
+ if(current==='home'){
+ cover();drawPicks();filmControls()
+ if(location.hash==='#films')$('#films').scrollIntoView()
+ }else{
+ Object.assign(saved,history.state?.filters||{})
+ if(current.startsWith('films/'))await filmPlaces(yearFilms.find(f=>filmRoute(f)==='#'+current))
+ else{
+ const [route,slug='']=current.split('/'),city=decodeURIComponent(slug)
+ const category=new URLSearchParams(location.search).get('category')
+ if(route==='portfolio'&&['Hotels','Dining','Experiences'].includes(category))saved[route+city]??={q:'',type:category,place:city,limit:25}
+ archive(route,city)
+ }
+ }
+ upgradeLinks(main)
+}
+startSite().catch(e=>{console.error(e);if(!main.children.length)main.textContent='The archive could not load. Please refresh the page.'})

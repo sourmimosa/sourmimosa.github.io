@@ -1,0 +1,12 @@
+# Publishing Sourmimosa
+GitHub Pages serves the generated HTML directly from the root of main. The published index.html is generated. Change tools/layout.txt for the shell, app.js for renderers and interactions, and the JSON source files for the archive. Preserve existing story identifiers and redirect any renamed pages.
+
+After changing the portfolio, stories, landing pages, shared template or guide data, run the build at the repository root with Node 22+, Playwright 1.62.1 and Chromium installed.
+
+    node tools/build.cjs
+
+Set CHROME_BIN for a local Chromium executable if needed. OUTPUT can point to a fresh staging directory for preview. It also writes audit.json there for testing. Do not publish audit.json. The renderer runs only against local data. Preview with a local static server at the root. Review the diff and commit generated HTML, assets and sitemap together. The build leaves old files intact so check removed URLs and provide redirects before retiring them.
+
+For future Journal features, publish each new article as journal/slug/index.html with a unique canonical URL, title, description, contextual links, sharing image, truthful author and date, and Article JSON-LD. Link it from the journal index and the homepage. The build includes existing Journal pages in the sitemap. Do not include draft pages in the published directory. Keep analytics behind site-metrics.js consent.
+
+Check old /# links, direct links, search and filtering, mobile navigation, cookie preferences and Search Console after publication.
