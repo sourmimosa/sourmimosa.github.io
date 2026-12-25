@@ -91,11 +91,121 @@ function covers(titles){
  return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>{
  return `<a class="issue" href="${editionURL(editionCity(e))}"><figure>${img(postImage(e))}</figure><h3>${esc(e.title)}</h3></a>`}).join('')
 }
+// The 2026 films. Keep playback on the original Reel, with no third-party embeds.
+const yearFilms=[
+ {title:'The Hotel Edit',caption:'MICHELIN Keys',post:'DhX3e6KyoGu',list:'hotels',link:'Hotels in the film'},
+ {title:'The Dining Edit',caption:'MICHELIN Stars',post:'DhX2YeUyv-e',list:'dining',link:'Restaurants in the film'},
+ {title:'2026 in Motion',caption:'Behind Sourmimosa',post:'DhX23oXSqdy',link:'Behind Sourmimosa'}
+]
+const filmURL=f=>'https://www.instagram.com/sourmimosa/reel/'+f.post+'/'
+const filmRoute=f=>f.list?'#films/2026-'+f.list:'#about'
+function filmShelf(){
+ return `<section id="films" class="films" aria-labelledby="film-title">
+  <div class="bar"><h2 id="film-title">The Year <i>in Film</i></h2>
+   <div class="film-edition">2026 Edition
+    <div class="film-step">
+     <button type="button" aria-label="Previous film" aria-controls="film-grid" disabled></button>
+     <span aria-live="polite" aria-atomic="true">01 / 03</span>
+     <button type="button" aria-label="Next film" aria-controls="film-grid"></button>
+    </div>
+   </div>
+  </div>
+  <div class="grid" id="film-grid">${yearFilms.map((f,i)=>`<article class="${i===0?'current-film':''}" aria-label="${f.title}">
+   <a class="film-poster" href="${filmURL(f)}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${f.title} on Instagram">
+    <figure><img src="posts/${f.post}.webp" alt="${f.title}, ${f.caption}" loading="lazy" decoding="async" width="960" height="1707">
+     <span class="film-action"><span class="film-play" aria-hidden="true"><svg width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></span>Watch film</span>
+    </figure>
+   </a>
+   <a class="film-link" href="${filmRoute(f)}">${f.link}<svg aria-hidden="true" width="21" height="16" viewBox="0 0 21 16"><path stroke="currentColor" fill="none" d="M1 8H20L13 1 M20 8L13 15"/></svg></a>
+  </article>`).join('')}</div>
+ </section>`
+}
+function filmControls(){
+ const strip=$('#film-grid'),counter=$('.film-step span')
+ const [prev,next]=$('.film-step').querySelectorAll('button')
+ const slides=[...strip.children]
+ let active=0
+ function update(){
+  const gap=slides[1].offsetLeft-slides[0].offsetLeft
+  const index=Math.round(strip.scrollLeft/gap)
+  if(!slides[index]||index===active)return
+  active=index
+  slides.forEach((slide,i)=>slide.classList.toggle('current-film',i===active))
+  counter.textContent='0'+(active+1)+' / 0'+slides.length
+  prev.disabled=active===0
+  next.disabled=active===slides.length-1
+ }
+ function go(step){
+  const target=slides[active+step]
+  if(target)strip.scrollTo({left:target.offsetLeft-slides[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+ }
+ prev.onclick=()=>go(-1)
+ next.onclick=()=>go(1)
+ strip.addEventListener('scroll',update,{passive:true})
+}
+// Film credits stay tied to the published cut, even as the full archive grows.
+async function filmPlaces(f){
+ const hotel=f.list==='hotels',noun=hotel?'hotel':'restaurant',kind=hotel?'Key':'Star'
+ const state=saved[f.post]??={q:'',city:'',level:''}
+ const here=location.hash
+ main.innerHTML=`<section class="film-places">
+  <a class="tag link" href="#films">The Year in Film &nbsp; / &nbsp; 2026</a>
+  <h1>The <i>${hotel?'Hotel':'Dining'} Edit</i></h1>
+  <div class="row"><span class="film-count" role="status">Opening the list…</span>
+   ${external(filmURL(f),'Watch on Instagram')}<a class="link" href="#${hotel?'Hotels':'Dining'}">${hotel?'Hotel':'Dining'} archive</a>
+  </div>
+  <div class="film-directory"></div>
+ </section>`
+ const directory=$('.film-directory'),count=$('.film-count')
+ let items
+ try{
+  const response=await fetch('film-places-2026.json')
+  if(!response.ok)throw Error('List unavailable')
+  const keys=(await response.json())[f.list]
+  if(location.hash!==here||!directory.isConnected)return
+  items=keys.map(key=>byStory.get(key)).filter(Boolean)
+  if(!items.length)throw Error('No entries')
+ }catch(error){
+  count.textContent='This list couldn’t load.'
+  directory.innerHTML='<button class="btn">Try again</button>'
+  directory.querySelector('button').onclick=()=>filmPlaces(f)
+  return
+ }
+ const destinations=[...new Set(items.map(a=>a.city))].sort()
+ const total=items.reduce((sum,a)=>sum+distinctionCount(a),0)
+ count.textContent=total+' MICHELIN '+kind+'s across '+destinations.length+(hotel?' destinations':' cities')
+ directory.innerHTML=`<div class="search">
+  <input type="search" aria-label="Search in ${f.title}" placeholder="Search by name or place">
+  <select aria-label="Destination"><option value="">All destinations</option>${destinations.map(c=>`<option>${esc(c)}</option>`).join('')}</select>
+  <select aria-label="MICHELIN distinction"><option value="">All ${kind}s</option>${[3,2,1].map(n=>`<option value="${n}">${n} ${kind}${n===1?'':'s'}</option>`).join('')}${hotel?'':'<option value="green">Green Star</option>'}</select>
+ </div>
+ <div class="film-results"><span role="status"></span><button class="link" type="button" hidden>Clear filters</button></div>
+ <div id="results"></div>`
+ const q=directory.querySelector('input'),[place,level]=directory.querySelectorAll('select')
+ const status=$('.film-results span'),clear=$('.film-results button'),results=$('#results')
+ q.value=state.q;place.value=state.city;level.value=state.level
+ const fold=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+ function draw(){
+  Object.assign(state,{q:q.value,city:place.value,level:level.value})
+  const query=fold(q.value.trim())
+  const rows=items.filter(a=>(!place.value||a.city===place.value)&&
+    (!level.value||(level.value==='green'?a.greenStar:distinctionCount(a)===Number(level.value)))&&
+    fold([displayName(a),a.name,a.brand,a.city].join(' ')).includes(query))
+  clear.hidden=!(query||place.value||level.value)
+  status.textContent=rows.length?rows.length+' '+noun+(rows.length===1?'':'s')+' in the film':'No matches'
+  results.innerHTML=rows.map(a=>listing(a,'film')).join('')
+ }
+ clear.onclick=()=>{q.value=place.value=level.value='';draw();q.focus()}
+ q.oninput=place.onchange=level.onchange=draw
+ draw()
+}
+
 function home(){
  main.innerHTML=`<div class="hero"></div><section id="picks"></section>
  <section class="shelf"><div class="bar"><h2>The <i>Elite Luxury</i> Guide</h2><a class="link" href="#elite">All ${editions.length} editions</a></div><div class="grid">${covers(highlights.slice(0,3))}</div></section>
+ ${filmShelf()}
  <section class="split dark">${img('18_Bar_lifestyle','Genta in Paris')}<div><div class="tag">Behind Sourmimosa</div><h2>Genta Mansyur</h2><p>I’m an Indonesian travel creator based in London. My camera takes me inside hotels and restaurants around the world, from the first glimpse of a suite to the last course at dinner.</p><div class="row"><a class="link" href="#about">More about me</a><a class="link" href="#work">Work with Genta</a></div></div></section>`
- cover();drawPicks()
+ cover();drawPicks();filmControls()
 }
 const areas={Kansai:['Kyoto','Osaka','Nara'],Sichuan:['Chengdu','Jiuzhaigou']}
 const regions=()=>[...new Set(editions.map(editionCity))]
@@ -126,11 +236,13 @@ function distinction(entry,story=false){
  const marks=`<span class="distinction-marks" ${story?'aria-hidden="true"':`role="img" aria-label="${label}" title="${label}"`}>${icon.repeat(count)}</span>`
  return story?`<div class="story-distinction">${marks}<span>${label}</span></div>`:marks
 }
-function listing(a){
+function listing(a,context){
  const url=storyURL(a),marks=distinction(a)
- const name=esc(displayName(a).trim())
+ const inFilm=context==='film'
+ const green=inFilm&&a.greenStar?'<span class="green-star">Green Star</span>':''
+ const name=esc(inFilm&&a.name==='TATE Dining Room'?'TATE':displayName(a).trim())
  const label=marks?name.replace(/\S+$/,last=>`<span class="venue-tail">${last}&nbsp;${marks}</span>`):name
- return `<details><summary><span class="venue-name">${label}</span><span class="venue-meta">${esc(a.city)} · ${esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
+ return `<details><summary><span class="venue-name">${label}</span><span class="venue-meta">${esc(a.city)}${inFilm?green:" · "+esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
 }
 const explore=(c)=>`<a class="link" href="${permalink(c)}">All places in ${esc(c)}</a>`
 function elite(city){
@@ -374,6 +486,8 @@ document.addEventListener('click',e=>{
  if(a.dataset.story)return metrics.event('read_story',a.dataset.story)
  if(a.protocol==='mailto:')return metrics.event('email_click',a.classList.contains('btn')?'Partnership enquiry':a.search?'Media kit':'Contact')
  if(a.hostname!=='www.instagram.com'&&a.hostname!=='instagram.com')return
+ const film=yearFilms.find(f=>filmURL(f)===a.href)
+ if(film)return metrics.event('instagram_reel_click',film.title+' | 2026')
  const guide=editions.find(item=>item.url===a.href)
  if(guide)return metrics.event('elite_guide_click',guide.title)
  if(a.pathname.startsWith('/reel/')){
@@ -386,14 +500,16 @@ function render(){
  const legacy=legacyRoutes.get(location.hash.split('?')[0].replace(/\/+$/,'').toLowerCase())
  if(legacy)history.replaceState(history.state,'',legacy)
  let [route,slug='']=location.hash.slice(1).split('/')
+ const film=yearFilms.find(f=>f.list&&filmRoute(f)===location.hash)
  let city=[...cities(),...regions()].find(c=>encodeURIComponent(c)===slug)||''
  toggle(false)
  if(['Hotels','Dining','Experiences','portfolio'].includes(route)&&!history.state?.filter)delete saved[route+city];let g=guides.find(a=>a[0]===route),s=stories.find(a=>a[0]===route)
  const entry=s?data.find(e=>storyFor(e)===s):route==='story'?byStory.get(slug):null
  document.body.className=''
- document.title=(g?.[0]||s?.[4]||(entry&&displayName(entry))||({work:'Partnerships',about:'About',elite:(city?city+' | ':'')+'The Elite Luxury Guide',portfolio:'Portfolio',Hotels:'Hotels',Dining:'Dining',destinations:'Destinations'})[route]||'Sourmimosa')+' | Genta Mansyur'
+ document.title=(film?.title||(route==='films'?'The Year in Film':null)||g?.[0]||s?.[4]||(entry&&displayName(entry))||({work:'Partnerships',about:'About',elite:(city?city+' | ':'')+'The Elite Luxury Guide',portfolio:'Portfolio',Hotels:'Hotels',Dining:'Dining',destinations:'Destinations'})[route]||'Sourmimosa')+' | Genta Mansyur'
  for(let a of nav.querySelectorAll('a')){if(a.hash==='#'+route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
- if(g)guide(g)
+ if(film)filmPlaces(film)
+ else if(g)guide(g)
  else if(entry)story(entry,s)
  else if(route==='destinations')destinations()
  else if(route==='elite')elite(city)
@@ -401,8 +517,10 @@ function render(){
  else if(route==='about')about()
  else if(route==='work')partnerships()
  else{document.body.className='home';home()}
- window.scrollTo(0,0)
- measurePage(route,city,g,entry)
+ if(route==='films'&&!film)$('#films').scrollIntoView()
+ else window.scrollTo(0,0)
+ if(film)window.siteMetrics?.view('/films/2026-'+film.list,film.title+' | 2026','Films')
+ else measurePage(route,city,g,entry)
 }
 if(!location.hash||location.hash==='#home'){
  const opening=new Image()
