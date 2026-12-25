@@ -234,8 +234,7 @@ summary:after{flex:none}
 .about-copy .about-lead{font:400 clamp(26px,2.18vw,36px)/1.19 Book,Georgia,serif;letter-spacing:-.018em;margin:.7em 0 .75em;text-wrap:balance}
 .about-lead span{white-space:nowrap}
 .about-copy .link{text-underline-offset:4px}
-.about-maps{border-top:1px solid var(--rule);padding-top:18px;margin:24px 0;display:flex;gap:4px 0;flex-wrap:wrap;font-size:14px;color:#605744}
-.about-maps span:before{content:"·";margin-inline:10px}
+.about-actions{margin-top:24px}
 .about-actions .btn{margin:0}
 .about-journal .grid img{aspect-ratio:5/4}
 .about-journal h3{text-wrap:balance}
@@ -244,12 +243,6 @@ summary:after{flex:none}
  .about-portrait{align-self:start;position:sticky;top:32px}
  .about-actions{gap:14px 16px;font-size:15px}
  .about-actions .btn{padding-inline:20px}
-}
-@media(max-width:860px){
- .about-maps{font-size:13px}
- .about-maps .link{flex-basis:100%;margin-bottom:4px}
- .about-maps span:first-of-type:before{display:none}
- .about-maps span:before{margin-inline:7px}
 }
 @media(max-width:700px){
  .about-profile{grid-template-areas:"heading" "portrait" "copy";grid-template-columns:100%;gap:22px}
@@ -263,7 +256,5 @@ summary:after{flex:none}
  .about-journal .bar{align-items:start;flex-direction:column;gap:16px}
 }
 @media(max-width:350px){
- .about-maps span{flex-basis:100%}
- .about-maps span:before{display:none}
  .about-actions{align-items:start;flex-direction:column}
 }

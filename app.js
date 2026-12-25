@@ -286,7 +286,6 @@ function about(){
    <p>I’m from West Java, Indonesia, and now live in London, where I work in social media strategy. I’m also the photographer, filmmaker and writer behind Sourmimosa, my journal of luxury hotels and fine dining.</p>
    <p>I can fit a hotel stay into a minute of film. Deciding which room I’d book again, which table I’d ask for and where I’d take you for a nightcap takes a little longer. That’s where <a class="link" href="#elite"><i>The Elite Luxury Guide</i></a> comes in.</p>
    <p>Off camera, I’m into weight training and melodic techno. My cat takes up a surprising amount of my camera roll.</p>
-   <div class="about-maps">${external('https://www.google.com/maps/contrib/117016178934992842533/reviews/','Google Maps')}<span>1,700 reviews</span><span>108 million total contribution views</span></div>
    <div class="row about-actions"><a class="btn" href="#work">Work with Genta</a>${external('https://www.instagram.com/sourmimosa/','@sourmimosa')}</div>
   </div>
  </section>
