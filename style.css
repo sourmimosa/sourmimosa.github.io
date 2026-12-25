@@ -222,3 +222,48 @@ summary:after{flex:none}
 @media(max-width:360px){
  #results summary{font-size:20px;gap:7px}
 }
+
+/* About Genta */
+.about-profile{display:grid;grid-template-areas:"portrait heading" "portrait copy";grid-template-columns:minmax(0, .95fr) minmax(0,1.05fr);grid-template-rows:auto auto;column-gap:clamp(36px,6vw,106px);align-content:center;max-width:1640px;margin-inline:auto}
+.about-portrait{grid-area:portrait;align-self:center;height:auto;aspect-ratio:4/5;object-fit:cover}
+.about-heading{grid-area:heading;align-self:end}
+.about-heading .tag{color:#705b3a}
+.about-heading h1{font-size:clamp(52px,5.6vw,92px);margin:10px 0 0}
+.about-copy{grid-area:copy;align-self:start;max-width:640px}
+.about-copy p{font-size:clamp(16px,1.18vw,18px);line-height:1.65;margin:1.05em 0;text-wrap:pretty}
+.about-copy .about-lead{font:400 clamp(26px,2.18vw,36px)/1.19 Book,Georgia,serif;letter-spacing:-.018em;margin:.7em 0 .75em;text-wrap:balance}
+.about-lead span{white-space:nowrap}
+.about-copy .link{text-underline-offset:4px}
+.about-maps{border-top:1px solid var(--rule);padding-top:18px;margin:24px 0;display:flex;gap:4px 0;flex-wrap:wrap;font-size:14px;color:#605744}
+.about-maps span:before{content:"·";margin-inline:10px}
+.about-actions .btn{margin:0}
+.about-journal .grid img{aspect-ratio:5/4}
+.about-journal h3{text-wrap:balance}
+@media(min-width:701px) and (max-width:1050px){
+ .about-profile{column-gap:4vw;grid-template-columns:40% 1fr}
+ .about-portrait{align-self:start;position:sticky;top:32px}
+ .about-actions{gap:14px 16px;font-size:15px}
+ .about-actions .btn{padding-inline:20px}
+}
+@media(max-width:860px){
+ .about-maps{font-size:13px}
+ .about-maps .link{flex-basis:100%;margin-bottom:4px}
+ .about-maps span:first-of-type:before{display:none}
+ .about-maps span:before{margin-inline:7px}
+}
+@media(max-width:700px){
+ .about-profile{grid-template-areas:"heading" "portrait" "copy";grid-template-columns:100%;gap:22px}
+ .about-heading h1{font-size:clamp(39px,12vw,62px);margin-top:6px}
+ .about-portrait{max-height:55svh;object-position:50% 49%}
+ .about-copy .about-lead{margin-top:0;font-size:clamp(26px,6.9vw,32px)}
+ .about-actions{gap:14px 18px;font-size:15px}
+ .about-actions .btn{padding:15px 20px}
+ .about-journal .grid{grid-template-columns:1fr;gap:34px}
+ .about-journal .grid .tag{margin-top:16px}
+ .about-journal .bar{align-items:start;flex-direction:column;gap:16px}
+}
+@media(max-width:350px){
+ .about-maps span{flex-basis:100%}
+ .about-maps span:before{display:none}
+ .about-actions{align-items:start;flex-direction:column}
+}

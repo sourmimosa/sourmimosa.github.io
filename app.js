@@ -272,13 +272,36 @@ function pastPartners(){
  }).join('')
  return `<section class="partners" aria-labelledby="partner-heading"><div class="bar"><h2 id="partner-heading">Selected past <i>partners</i></h2><a href="#portfolio" class="link">Full portfolio</a></div><div class="marks">${marks}</div></section>`
 }
-function info(work){
- main.innerHTML=`<section class="split">${img(work?'london':'18_Bar_lifestyle',work?'Mandarin Oriental Hyde Park, London':'Genta Mansyur in Paris')}
- <div><div class="tag">${work?'Partnerships':'About Sourmimosa'}</div><h1>${work?'Work with <i>Genta</i>':'Genta Mansyur'}</h1>
- ${work?`<p>I create short films and photography for hotels, restaurants and destinations. Commission a stay, a dining story or a destination series, or license existing footage for your own channels.</p><p>For a proposal, include your location, dates, intended channels and budget.</p>
- <a class="btn" href="mailto:genta@sourmimosa.com?subject=Sourmimosa%20partnership&amp;body=Brand%20and%20location%3A%0ADates%3A%0ADeliverables%3A%0AUsage%20and%20channels%3A%0ABudget%3A">Start an enquiry</a> <a class="link" href="mailto:genta@sourmimosa.com?subject=Media%20kit%20request">Request media kit</a><p>genta@sourmimosa.com</p>`:`<p>I grew up in Indonesia and now call London home. I started Sourmimosa to share the details I look for when choosing a hotel, from the morning view to the way breakfast arrives.</p><p>My films follow the rhythm of a stay. Here you can explore the rooms, tables and places behind those films, one destination at a time.</p><p>I’ve also written ${external('https://www.google.com/maps/contrib/117016178934992842533/reviews/','over 1,700 reviews on Google Maps')} as a Level 10 Local Guide. My photos there have been viewed more than 96 million times.</p><a class="btn" href="#work">Work with Genta</a> ${external('https://www.instagram.com/sourmimosa/','@sourmimosa')}`}</div></section>
- ${work?pastPartners():''}
- ${work?`<section class="dark"><h2>Selected work</h2><p>Instagram results from the August 2026 portfolio.</p><div class="grid">${[['The Siam','siam','14.5M','43.2K'],['Mandapa, a Ritz-Carlton Reserve','mandapa','8.4M','39.1K']].map(([n,i,v,s])=>`<div>${img(i,n)}<p>${n}</p><h3>${v} views · ${s} saves</h3><p>${external(data.find(a=>a.name===n).links[0],'Explore on Instagram')}</p></div>`).join('')}<div><h3>Explore the portfolio</h3><p>Browse by destination, property or restaurant.</p><a class="link" href="#portfolio">Full archive</a></div></div></section>`:''}`
+function about(){
+ const moments=[
+  ['mandapa','toast','Ubud, Bali','A toast as the light fades over the Ayung Valley','Sundown on the terrace at Mandapa'],
+  ['demeure','breakfast','Paris, France','Genta at breakfast with the Eiffel Tower in the distance','The morning I stayed in my bathrobe'],
+  ['rissai','valley','Jiuzhaigou, China','Genta looking out over the mountains of Sichuan','First light at Rissai Valley']
+ ]
+ main.innerHTML=`<section class="about-profile" aria-labelledby="about-name">
+  <div class="about-heading"><div class="tag">Behind Sourmimosa</div><h1 id="about-name">Genta <i>Mansyur</i></h1></div>
+  <img class="about-portrait" src="img/18_Bar_lifestyle.webp" width="1100" height="1375" fetchpriority="high" alt="Genta Mansyur seated in a leather armchair in Paris">
+  <div class="about-copy">
+   <p class="about-lead">I’m the friend who sends you a <span>three-day</span> itinerary when all you asked for was a dinner recommendation.</p>
+   <p>I’m from West Java, Indonesia, and now live in London, where I work in social media strategy. I’m also the photographer, filmmaker and writer behind Sourmimosa, my journal of luxury hotels and fine dining.</p>
+   <p>I can fit a hotel stay into a minute of film. Deciding which room I’d book again, which table I’d ask for and where I’d take you for a nightcap takes a little longer. That’s where <a class="link" href="#elite"><i>The Elite Luxury Guide</i></a> comes in.</p>
+   <p>Off camera, I’m into weight training and melodic techno. My cat takes up a surprising amount of my camera roll.</p>
+   <div class="about-maps">${external('https://www.google.com/maps/contrib/117016178934992842533/reviews/','Google Maps')}<span>1,700 reviews</span><span>108 million total contribution views</span></div>
+   <div class="row about-actions"><a class="btn" href="#work">Work with Genta</a>${external('https://www.instagram.com/sourmimosa/','@sourmimosa')}</div>
+  </div>
+ </section>
+ <section class="shelf about-journal" aria-labelledby="about-journal-title">
+  <div class="bar"><h2 id="about-journal-title">From my <i>camera roll</i></h2><a class="link" href="#portfolio">Full portfolio</a></div>
+  <div class="grid">${moments.map(([id,photo,place,alt,title])=>`<a href="#${id}"><figure>${img(photo,alt)}</figure><span class="tag">${place}</span><h3>${title}</h3></a>`).join('')}</div>
+ </section>`
+}
+function partnerships(){
+ main.innerHTML=`<section class="split">${img('london','Mandarin Oriental Hyde Park, London')}
+ <div><div class="tag">Partnerships</div><h1>Work with <i>Genta</i></h1>
+ <p>I create short films and photography for hotels, restaurants and destinations. Commission a stay, a dining story or a destination series, or license existing footage for your own channels.</p><p>For a proposal, include your location, dates, intended channels and budget.</p>
+ <a class="btn" href="mailto:genta@sourmimosa.com?subject=Sourmimosa%20partnership&amp;body=Brand%20and%20location%3A%0ADates%3A%0ADeliverables%3A%0AUsage%20and%20channels%3A%0ABudget%3A">Start an enquiry</a> <a class="link" href="mailto:genta@sourmimosa.com?subject=Media%20kit%20request">Request media kit</a><p>genta@sourmimosa.com</p></div></section>
+ ${pastPartners()}
+ <section class="dark"><h2>Selected work</h2><p>Instagram results from the August 2026 portfolio.</p><div class="grid">${[['The Siam','siam','14.5M','43.2K'],['Mandapa, a Ritz-Carlton Reserve','mandapa','8.4M','39.1K']].map(([n,i,v,s])=>`<div>${img(i,n)}<p>${n}</p><h3>${v} views · ${s} saves</h3><p>${external(data.find(a=>a.name===n).links[0],'Explore on Instagram')}</p></div>`).join('')}<div><h3>Explore the portfolio</h3><p>Browse by destination, property or restaurant.</p><a class="link" href="#portfolio">Full archive</a></div></div></section>`
 }
 const saved=Object.create(null)
 // Filter before pairing so every city and search has its own complete sequence.
@@ -376,7 +399,8 @@ function render(){
  else if(route==='destinations')destinations()
  else if(route==='elite')elite(city)
  else if(['Hotels','Dining','Experiences','portfolio'].includes(route))archive(route,city)
- else if(route==='about'||route==='work')info(route==='work')
+ else if(route==='about')about()
+ else if(route==='work')partnerships()
  else{document.body.className='home';home()}
  window.scrollTo(0,0)
  measurePage(route,city,g,entry)
