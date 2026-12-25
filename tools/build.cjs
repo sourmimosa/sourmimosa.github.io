@@ -16,6 +16,12 @@ async function build(){
  return r.abort()
  })
  await p.goto(url+'/');await p.waitForSelector('.hero',{state:'attached',timeout:6000})
+ const media=JSON.parse(read('tools/story-images.json'))
+ for(const [key,[w,h]] of Object.entries(media)){
+  assert(/^[a-z0-9-]+$/.test(key)&&w>0&&h>0,'Invalid story image '+key)
+  assert(fs.statSync('img/visits/'+key+'.webp').size>0,'Missing original '+key)
+ }
+ await p.evaluate(items=>{for(const [key,meta] of Object.entries(items))storyPhotos.set(key,meta)},media)
  const {rows,places,books,edits}=await p.evaluate(()=>({rows:[...byStory].map(([key,a])=>[storyURL(a).slice(1),key,displayName(a),a.city,a.category]),places:cities(),books:regions(),edits:guides}))
  const routes={},pages=[]
  function def(route,pathname,title,info,group,kind='WebPage'){
@@ -36,6 +42,7 @@ async function build(){
  routes['story/'+key]=routes[route]
  }
  routes.films='/#films'
+ const withoutMedia=[]
  const seen=new Set(),links=new Set(),files=new Set(),titles=new Set(),desc=new Set()
  const fix=s=>s.replace(/(<a\b[^>]*? href=")#([^"]+)"/g,(_,a,r)=>{
   if(!routes[r])throw Error('Bad href '+r)
@@ -66,7 +73,7 @@ async function build(){
  }
  }
  if(main.querySelectorAll('h1').length!==1||main.querySelector('[role="alert"]'))throw Error('Invalid '+route)
- result.push({body:main.innerHTML,first:main.querySelector('.prose p')?.textContent,photo:main.querySelector('img')?.getAttribute('src'),alt:main.querySelector('img')?.alt})
+ result.push({body:main.innerHTML,first:main.querySelector('.prose p')?.textContent,photo:kind==='Article'?(main.querySelector('.story .plate img')?.getAttribute('src')||main.querySelector('.story video')?.getAttribute('poster')):main.querySelector('img')?.getAttribute('src'),alt:kind==='Article'?(main.querySelector('.story .plate img')?.alt||main.querySelector('.story video')?.getAttribute('aria-label')):main.querySelector('img')?.alt})
  }return result
  },block)
  for(const [i,{route,pathname,title,info,group,kind}] of block.entries()){
@@ -77,6 +84,7 @@ async function build(){
  desc.add(description)
  const headline=title+(titles.has(title)?' | '+group:'');titles.add(headline)
  const fullTitle=headline+(route==='home'?'':' | Sourmimosa')
+ if(kind==='Article'&&!photo)withoutMedia.push(pathname)
  const pic=photo&&!photo.startsWith('partners/')?photo:'img/share.jpg'
  const schema={'@context':'https://schema.org','@type':kind,url:canonical,name:headline,description,inLanguage:'en',publisher:{'@type':'Organization',name:'Sourmimosa',url:url+'/'}}
  const person={'@type':'Person',name:'Genta Mansyur',url:url+'/about/'}
@@ -88,6 +96,7 @@ async function build(){
  html=html.replace('</head>',()=>'<link rel="canonical" href="'+canonical+'"><meta property="og:url" content="'+canonical+'"><meta name="robots" content="max-image-preview:large"><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script></head>')
  html=html.replace('<body>','<body data-route="'+escape(route)+'" data-group="'+escape(group)+'"'+(route==='home'?' class="home"':'')+'>').replace(/<main id="main">[\s\S]*?<\/main>/,()=>'<main id="main">'+body+'</main>')
  html=fix(html).replaceAll('v=film-2026-1','v=seo1')
+ if(route==='home')html=html.replace('app.js?v=seo1','app.js?v=story-art1')
  if(route!=='home')html=html.replace('<nav id="nav">','<nav id="nav">').replace('<a href="/'+route.split('/')[0].toLowerCase()+'/">','<a aria-current="page" href="/'+route.split('/')[0].toLowerCase()+'/">')
  write(pathname.slice(1)+'index.html',html)
  seen.add(pathname)
@@ -97,8 +106,8 @@ async function build(){
  const extra=fs.existsSync('journal')?fs.readdirSync('journal',{recursive:true}).filter(x=>x.endsWith('index.html')&&fs.statSync('journal/'+x).isFile()).map(k=>'/journal/'+k.slice(0,-10)):[]
  write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...seen,...extra].map(x=>'<url><loc>'+url+x+'</loc></url>').join('\n')+'\n</urlset>\n')
  write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+url+'/sitemap.xml\n')
- console.log({pages:seen.size,articles:rows.length,titles:titles.size,descriptions:desc.size,orphans:[...seen].filter(x=>!links.has(x)).slice(0,12)})
- if(process.env.OUTPUT)write('audit.json',JSON.stringify({files:[...files],routes}))
+ console.log({storiesMissingMedia:withoutMedia.length,pages:seen.size,articles:rows.length,titles:titles.size,descriptions:desc.size,orphans:[...seen].filter(x=>!links.has(x)).slice(0,12)})
+ if(process.env.OUTPUT)write('audit.json',JSON.stringify({files:[...files],routes,withoutMedia}))
  }finally{await browser.close()}
 }
 build().catch(e=>{console.error(e);process.exitCode=1})

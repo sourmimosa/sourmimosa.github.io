@@ -25,9 +25,9 @@ const stories=[
  ["capella","Hotels","Bali","capella","Among the trees at Capella Ubud","Capella Ubud","","tent"],
  ["mandapa","Hotels","Bali","toast","A terrace at Mandapa","Mandapa, a Ritz-Carlton Reserve","","suite"],
  ["raffles","Hotels","Bali","bali","Last light at Raffles Bali","Raffles Bali"],
- ["siam","Hotels","Bangkok","siam-phone","Inside The Siam","The Siam","","siam"],
- ["oriental","Hotels","Bangkok","bangkok-lounge","The Authors’ Lounge at Mandarin Oriental","Mandarin Oriental, Bangkok","","bangkok-wicker"],
- ["spire","Dining","Bangkok","bangkok-spire","Cocktails above Bangkok at Spire","Spire Rooftop Bar - Dusit Thani Bangkok","","bangkok-dusit"],
+ ["siam","Hotels","Bangkok","visits/bangkok-the-siam","Inside The Siam","The Siam","","visits/siam-atrium"],
+ ["oriental","Hotels","Bangkok","visits/bangkok-mandarin-oriental-bangkok","The Authors’ Lounge at Mandarin Oriental","Mandarin Oriental, Bangkok","","bangkok-wicker"],
+ ["spire","Dining","Bangkok","visits/bangkok-spire-rooftop-bar-dusit-thani-bangkok","Cocktails above Bangkok at Spire","Spire Rooftop Bar - Dusit Thani Bangkok","","bangkok-dusit"],
  ["rissai","Hotels","Jiuzhaigou","valley","A window on Rissai Valley","Rissai Valley, a Ritz-Carlton Reserve","","terrace"],
  ["nikko","Hotels","Nikko","kimono","A slower morning in Nikko","The Ritz-Carlton, Nikko","","lake"],
  ["oxford","Hotels","Oxford","@DgiydqoCGCR","A weekend in Oxford","Old Bank Hotel"],
@@ -80,7 +80,7 @@ function drawPicks(){
  const picks=filter==='Bangkok'?[
   list.find(story=>story[0]==='siam'),
   ['elite/Bangkok','Guide','Bangkok','@DeQyb53CPSj','The Elite Luxury Guide'],
-  ['portfolio/Bangkok','Portfolio','Bangkok','bangkok-spire','Hotels & dining in Bangkok']
+  ['portfolio/Bangkok','Portfolio','Bangkok','visits/bangkok-spire-rooftop-bar-dusit-thani-bangkok','Hotels & dining in Bangkok']
  ]:list.slice(0,3)
  const recap=recapFor(filter)
  const cards=recap?[recapCard(filter,recap),...picks.slice(1).map(card)]:picks.map(card)
@@ -333,11 +333,20 @@ function readBook(category){
  }
  return books.get(category)
 }
+// The static renderer supplies only checked local media. Existing feature films keep their players.
+const storyPhotos = new Map()
+function storyImage(key, name) {
+ const meta=storyPhotos.get(key)
+ if(!meta)return ''
+ const [width,height,alt]=meta
+ return `<img src="img/visits/${key}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
+}
 async function story(entry,feature){
  const {city,name,category:type}=entry
  const [id,,,image,title=displayName(entry),,film,second]=feature||[]
  const key=storyKey(entry),here=location.hash
- const photo=image?`<div class="plate">${film?`<video src="${film}.mp4" poster="img/${image}.webp" controls muted playsinline preload="none" aria-label="${esc(name)} short film"></video>`:img(image,name)}</div>`:''
+ const original=storyImage(key,name)
+ const photo=original?`<div class="plate">${original}</div>`:image?`<div class="plate">${film?`<video src="${film}.mp4" poster="img/${image}.webp" controls muted playsinline preload="none" aria-label="${esc(name)} short film"></video>`:img(image,name)}</div>`:''
  const related=stories.filter(s=>s[2]===city&&s[0]!==id)
  const companionsHere=companions(entry)
  const more=related.filter(s=>!companionsHere.some(e=>e.name===s[5])).slice(0,3)
