@@ -10,3 +10,9 @@ Set CHROME_BIN for a local Chromium executable if needed. OUTPUT can point to a 
 For future Journal features, publish each new article as journal/slug/index.html with a unique canonical URL, title, description, contextual links, sharing image, truthful author and date, and Article JSON-LD. Link it from the journal index and the homepage. The build includes existing Journal pages in the sitemap. Do not include draft pages in the published directory. Keep analytics behind site-metrics.js consent.
 
 Check old /# links, direct links, search and filtering, mobile navigation, cookie preferences and Search Console after publication.
+
+## The Journal
+
+Keep articles in tools/journal.json, with their original publication dates, precise story keys, primary reference links and an image approved for the named location. The first article leads the Journal and the first three feature on the homepage. Keep a comparison first or update its link text. The renderer in tools/journal.cjs writes the index, individual articles, the homepage shelf and sitemap entries in the same build as the rest of the site. Check global navigation and current main before committing. Avoid duplicate articles by checking existing slugs and topics.
+
+For photography, leave a story without a lead when no original is strong enough. Prefer sharp full-size carousel or review photos. Inspect at reading size and avoid video screenshots, text overlays, low-resolution previews or a generic shot of a neighbouring venue. A distinctive dish is a good lead for a restaurant.

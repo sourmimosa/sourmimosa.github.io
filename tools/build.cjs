@@ -103,8 +103,21 @@ async function build(){
  }
  }
  for(const l of links)assert(l==='/#films'||seen.has(l),l)
+ const journalRoutes=require('./journal.cjs')({read,write,out,url,rows,escape})
+ for(const u of journalRoutes){
+  seen.add(u)
+  const body=read(path.join(out,u.slice(1),'index.html'))
+  const title=body.match(/<title>(.*?)<\/title>/)[1], description=body.match(/<meta name="description" content="([^"]+)"/)[1]
+  assert(!titles.has(title)&&!desc.has(description),u)
+  titles.add(title);desc.add(description)
+ }
+ for(const u of ['/',...journalRoutes]){
+  for(const [,to] of read(path.join(out,u.slice(1),'index.html')).matchAll(/href="(\/(?:journal|story)\/[^"]*)"/g)){
+   assert(seen.has(to),to);links.add(to)
+  }
+ }
  const extra=fs.existsSync('journal')?fs.readdirSync('journal',{recursive:true}).filter(x=>x.endsWith('index.html')&&fs.statSync('journal/'+x).isFile()).map(k=>'/journal/'+k.slice(0,-10)):[]
- write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...seen,...extra].map(x=>'<url><loc>'+url+x+'</loc></url>').join('\n')+'\n</urlset>\n')
+ write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...new Set([...seen,...extra])].map(x=>'<url><loc>'+url+x+'</loc></url>').join('\n')+'\n</urlset>\n')
  write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+url+'/sitemap.xml\n')
  console.log({storiesMissingMedia:withoutMedia.length,pages:seen.size,articles:rows.length,titles:titles.size,descriptions:desc.size,orphans:[...seen].filter(x=>!links.has(x)).slice(0,12)})
  if(process.env.OUTPUT)write('audit.json',JSON.stringify({files:[...files],routes,withoutMedia}))
