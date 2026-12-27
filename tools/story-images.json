@@ -174,6 +174,11 @@
   900,
   "Andaz One Bangkok, Bangkok"
  ],
+ "bangkok-banyan-tree-bangkok": [
+  525,
+  750,
+  "Illuminated rooftop bar at Banyan Tree Bangkok at night"
+ ],
  "bangkok-capella-bangkok": [
   720,
   900,
@@ -188,6 +193,11 @@
   720,
   900,
   "COMO Metropolitan Bangkok, Bangkok"
+ ],
+ "bangkok-conrad-bangkok": [
+  629,
+  750,
+  "Warm bedside lighting and room furnishings at Conrad Bangkok"
  ],
  "bangkok-duet-by-david-tautain-the-ritz-carlton-bangkok": [
   720,
@@ -209,6 +219,16 @@
   1600,
   "The bronze wall and suspended sculpture above reception at Four Seasons Bangkok"
  ],
+ "bangkok-hotel-muse-bangkok": [
+  629,
+  750,
+  "Ornate sculptural decor at Hotel Muse Bangkok"
+ ],
+ "bangkok-intercontinental-bangkok-sukhumvit": [
+  629,
+  750,
+  "Infinity pool overlooking the Bangkok skyline at InterContinental Bangkok Sukhumvit"
+ ],
  "bangkok-kimpton-maa-lai": [
   720,
   900,
@@ -223,6 +243,16 @@
   720,
   900,
   "White orchids between the twin staircases of the Authors’ Lounge at Mandarin Oriental, Bangkok"
+ ],
+ "bangkok-millenium-hilton-bangkok": [
+  629,
+  750,
+  "Chao Phraya River panorama from Millennium Hilton Bangkok"
+ ],
+ "bangkok-muu-bangkok": [
+  629,
+  750,
+  "Genta at the dining spread at MUU Bangkok"
  ],
  "bangkok-nawa": [
   960,
@@ -249,10 +279,35 @@
   1200,
   "POTONG, Bangkok"
  ],
+ "bangkok-pullman-bangkok-hotel-g": [
+  525,
+  750,
+  "A cocktail and savoury bites at Pullman Bangkok Hotel G"
+ ],
+ "bangkok-saffron-banyan-tree-bangkok": [
+  629,
+  750,
+  "Ornate Thai entrance at Saffron Restaurant in Banyan Tree Bangkok"
+ ],
+ "bangkok-sheraton-grande-sukhumvit": [
+  629,
+  750,
+  "Open-air wooden pavilion and whirlpool at Sheraton Grande Sukhumvit"
+ ],
+ "bangkok-sheraton-royal-orchid-hotel-towers-bangkok": [
+  629,
+  750,
+  "Riverside terrace at Royal Orchid Sheraton Bangkok"
+ ],
  "bangkok-siam-kempinski-hotel-bangkok": [
   629,
   750,
   "Genta seated in a poolside room at Siam Kempinski Hotel Bangkok"
+ ],
+ "bangkok-sindhorn-kempinski-hotel-bangkok": [
+  629,
+  750,
+  "Genta experiencing the wood-panelled wellness facilities at Sindhorn Kempinski Bangkok"
  ],
  "bangkok-spire-rooftop-bar-dusit-thani-bangkok": [
   960,
@@ -278,6 +333,11 @@
   960,
   1200,
   "The Sukhothai Bangkok, Bangkok"
+ ],
+ "bangkok-w-bangkok": [
+  525,
+  750,
+  "Freestanding bath and illuminated vanity at W Bangkok"
  ],
  "beijing-hotel-eclat-beijing": [
   720,
