@@ -18,7 +18,7 @@ const stories=[
  ["clarence","Dining","Paris","visits/paris-le-clarence","A table at Le Clarence","Le Clarence","","lcroom-0"],
  ["plaza","Dining","Paris","dining","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
  ["royal","Hotels","London","visits/london-hotel-cafe-royal","Inside Hotel Café Royal","Hotel Café Royal","","visits/london-hotel-cafe-royal-salon"],
- ["milestone","Hotels","London","@Df9sC9MCDre","The Milestone in Kensington","The Milestone Hotel"],
+ ["milestone","Hotels","London","visits/london-the-milestone-hotel","The Milestone in Kensington","The Milestone Hotel"],
  ["hyde","Hotels","London","visits/london-mandarin-oriental-hyde-park-london","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London"],
  ["conrad","Hotels","London","visits/london-conrad-london-st-james","Inside the Conrad Suite","Conrad London St. James"],
  ["carlton","Hotels","London","visits/london-jumeirah-carlton-tower","Above Cadogan Gardens","Jumeirah Carlton Tower"],
