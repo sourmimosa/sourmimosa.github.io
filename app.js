@@ -15,7 +15,7 @@ const stories=[
  ["train","Dining","Paris","train-2","Beneath the frescoes of Le Train Bleu","Le Train Bleu","Le_Train"],
  ["louvre","Hotels","Paris","visits/paris-grand-hotel-du-louvre","A corner suite at Grand Hôtel du Louvre","Grand Hôtel du Louvre","","louvre"],
  ["monceau","Hotels","Paris","visits/paris-raffles-le-royal-monceau-paris","A balcony at Le Royal Monceau","Raffles Le Royal Monceau Paris","","raffles-20"],
- ["clarence","Dining","Paris","lcfood-2","A table at Le Clarence","Le Clarence","","lcroom-0"],
+ ["clarence","Dining","Paris","visits/paris-le-clarence","A table at Le Clarence","Le Clarence","","lcroom-0"],
  ["plaza","Dining","Paris","dining","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
  ["royal","Hotels","London","visits/london-hotel-cafe-royal","Inside Hotel Café Royal","Hotel Café Royal","","visits/london-hotel-cafe-royal-salon"],
  ["milestone","Hotels","London","@Df9sC9MCDre","The Milestone in Kensington","The Milestone Hotel"],
