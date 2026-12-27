@@ -471,7 +471,10 @@ summary:after{flex:none}
 .home header #reading-language{background:rgba(250,248,243,.96);color:var(--ink);border-color:transparent;text-shadow:none}
 #reading-language:hover,.home header #reading-language:hover{background:#eae5da}
 #menu-language{display:none}
-.j-section-photo img{width:auto;max-width:100%;height:auto;margin-inline:auto;display:block}
+.j-section-photo figure{background:transparent}
+.j-section-photo img{width:auto;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;margin-inline:auto;display:block}
+.split.detail img{width:auto;max-width:100%;height:auto;justify-self:center}
+.split .plate img{object-fit:contain}
 @media(max-width:1120px){nav.open #menu-language{display:block;border-top:1px solid var(--rule);padding:12px 12px 4px}}
 @media(max-width:470px){
  header:has(#reading-language){padding-inline:4vw;gap:10px}

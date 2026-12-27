@@ -1239,10 +1239,10 @@
           "london-hotel-cafe-royal"
         ],
         "photo": {
-          "image": "/img/cafe1.webp",
-          "alt": "Light through the windows of the ornate staircase at Hotel Café Royal in London",
-          "width": 720,
-          "height": 1280
+          "image": "/img/visits/london-hotel-cafe-royal.webp",
+          "alt": "The clock and dome above the Hotel Café Royal sign on Regent Street, London",
+          "width": 1200,
+          "height": 1500
         }
       },
       {

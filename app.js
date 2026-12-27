@@ -11,19 +11,19 @@ const guides=[
 ]
 // Keep each story linked to its own property record, even when multiple venues share a building.
 const stories=[
- ["demeure","Hotels","Paris","@DhLjpWVn-DN","Breakfast at La Demeure Montaigne","Hôtel Demeure Montaigne","","07"],
+ ["demeure","Hotels","Paris","visits/paris-hotel-demeure-montaigne","Breakfast at La Demeure Montaigne","Hôtel Demeure Montaigne","","07"],
  ["train","Dining","Paris","train-2","Beneath the frescoes of Le Train Bleu","Le Train Bleu","Le_Train"],
- ["louvre","Hotels","Paris","@DhH6DdNn--S","A corner suite at Grand Hôtel du Louvre","Grand Hôtel du Louvre","","louvre"],
- ["monceau","Hotels","Paris","@DhGnsgepZ1X","A balcony at Le Royal Monceau","Raffles Le Royal Monceau Paris","","raffles-20"],
+ ["louvre","Hotels","Paris","visits/paris-grand-hotel-du-louvre","A corner suite at Grand Hôtel du Louvre","Grand Hôtel du Louvre","","louvre"],
+ ["monceau","Hotels","Paris","visits/paris-raffles-le-royal-monceau-paris","A balcony at Le Royal Monceau","Raffles Le Royal Monceau Paris","","raffles-20"],
  ["clarence","Dining","Paris","lcfood-2","A table at Le Clarence","Le Clarence","","lcroom-0"],
  ["plaza","Dining","Paris","dining","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
- ["royal","Hotels","London","cafe1","Inside Hotel Café Royal","Hotel Café Royal","","cafe2"],
+ ["royal","Hotels","London","visits/london-hotel-cafe-royal","Inside Hotel Café Royal","Hotel Café Royal","","visits/london-hotel-cafe-royal-salon"],
  ["milestone","Hotels","London","@Df9sC9MCDre","The Milestone in Kensington","The Milestone Hotel"],
- ["hyde","Hotels","London","@DenXiaAiO3a","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London","","london"],
+ ["hyde","Hotels","London","visits/london-mandarin-oriental-hyde-park-london","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London"],
  ["conrad","Hotels","London","@DgR_aw-CJKE","Inside the Conrad Suite","Conrad London St. James"],
  ["carlton","Hotels","London","@Df2BXkzCNao","Above Cadogan Gardens","Jumeirah Carlton Tower"],
  ["capella","Hotels","Bali","capella","Among the trees at Capella Ubud","Capella Ubud","","tent"],
- ["mandapa","Hotels","Bali","toast","A terrace at Mandapa","Mandapa, a Ritz-Carlton Reserve","","suite"],
+ ["mandapa","Hotels","Bali","visits/bali-mandapa-a-ritz-carlton-reserve","A terrace at Mandapa","Mandapa, a Ritz-Carlton Reserve","","suite"],
  ["raffles","Hotels","Bali","bali","Last light at Raffles Bali","Raffles Bali"],
  ["siam","Hotels","Bangkok","visits/bangkok-the-siam","Inside The Siam","The Siam","","visits/siam-atrium"],
  ["oriental","Hotels","Bangkok","visits/bangkok-mandarin-oriental-bangkok","The Authors’ Lounge at Mandarin Oriental","Mandarin Oriental, Bangkok","","bangkok-wicker"],
@@ -31,7 +31,7 @@ const stories=[
  ["rissai","Hotels","Jiuzhaigou","valley","A window on Rissai Valley","Rissai Valley, a Ritz-Carlton Reserve","","terrace"],
  ["nikko","Hotels","Nikko","kimono","A slower morning in Nikko","The Ritz-Carlton, Nikko","","lake"],
  ["oxford","Hotels","Oxford","@DgiydqoCGCR","A weekend in Oxford","Old Bank Hotel"],
- ["edinburgh","Hotels","Edinburgh","@DgyE4jXH1sX","The Caledonian at Christmas","The Caledonian Edinburgh"]
+ ["edinburgh","Hotels","Edinburgh","visits/edinburgh-the-caledonian-edinburgh","The Caledonian at Christmas","The Caledonian Edinburgh"]
 ]
 let data=[],editions=[],slide=0,filter='Paris'
 const cities=()=>[...new Set(data.map(a=>a.city))].sort()

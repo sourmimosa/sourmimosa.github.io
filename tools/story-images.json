@@ -559,6 +559,11 @@
   1200,
   "Genta looking across Edinburgh from his suite at The Balmoral"
  ],
+ "edinburgh-the-caledonian-edinburgh": [
+  1350,
+  1800,
+  "The bedroom at The Caledonian Edinburgh in the afternoon light"
+ ],
  "fukuoka-the-ritz-carlton-fukuoka": [
   720,
   900,
@@ -1144,10 +1149,20 @@
   900,
   "Hélène Darroze at The Connaught, London"
  ],
+ "london-hotel-cafe-royal": [
+  1200,
+  1500,
+  "The clock and dome above the Hotel Café Royal sign on Regent Street, London"
+ ],
  "london-lita-marylebone": [
   720,
   900,
   "Lita Marylebone, London"
+ ],
+ "london-mandarin-oriental-hyde-park-london": [
+  1080,
+  1000,
+  "Red brick façade of Mandarin Oriental Hyde Park, London"
  ],
  "london-mandarin-oriental-mayfair-london": [
   720,
@@ -1329,6 +1344,11 @@
   1440,
   "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris"
  ],
+ "paris-grand-hotel-du-louvre": [
+  1440,
+  1800,
+  "The flag above the corner entrance to Grand Hôtel du Louvre in Paris"
+ ],
  "paris-hotel-demeure-montaigne": [
   1200,
   1500,
@@ -1363,6 +1383,11 @@
   1080,
   1440,
   "Two red bears in miniature chairs beside a Christmas tree at Hôtel Plaza Athénée in Paris"
+ ],
+ "paris-raffles-le-royal-monceau-paris": [
+  1440,
+  1800,
+  "Genta on the balcony at Le Royal Monceau in Paris"
  ],
  "paris-sofitel-paris-le-faubourg": [
   1200,
