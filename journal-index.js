@@ -22,7 +22,7 @@
   function show() {
     const term = fold(query.value)
     const words = term.split(' ').filter(Boolean)
-    const active = !!query.value.trim() || !!tag.value || sort.value !== 'newest'
+    const active = !!query.value.trim() || !!tag.value || sort.value !== 'editorial'
     heading.hidden = !active && articles.length <= 4
     heading.querySelector('h2').hidden = active
     reset.hidden = !active
@@ -37,6 +37,7 @@
     }
     const ordered = [...articles]
     const compare = (a,b) => a.localeCompare(b, document.documentElement.lang || 'en')
+    if (sort.value === 'newest') ordered.sort((a,b) => b.date.localeCompare(a.date))
     if (sort.value === 'oldest') ordered.sort((a,b) => a.date.localeCompare(b.date))
     if (sort.value === 'title') ordered.sort((a,b) => compare(a.title.textContent, b.title.textContent))
     if (sort.value === 'group') ordered.sort((a,b) => compare(a.tag,b.tag))
@@ -67,7 +68,7 @@
     const url = new URL(location.href)
     if (tag.value) url.searchParams.set('tag', tag.value)
     else url.searchParams.delete('tag')
-    if (sort.value !== 'newest') url.searchParams.set('sort', sort.value)
+    if (sort.value !== 'editorial') url.searchParams.set('sort', sort.value)
     else url.searchParams.delete('sort')
     try { history.replaceState({...history.state, journalQuery:query.value}, '', url) } catch {}
   }
@@ -76,8 +77,8 @@
     query.value = history.state?.journalQuery || ''
     const category = fold(params.get('tag') || '')
     tag.value = [...tag.options].find(o => fold(o.value) === category)?.value || ''
-    sort.value = params.get('sort') || 'newest'
-    if (sort.selectedIndex < 0) sort.value = 'newest'
+    sort.value = params.get('sort') || 'editorial'
+    if (sort.selectedIndex < 0) sort.value = 'editorial'
     show()
   }
   query.addEventListener('input',change)
@@ -85,7 +86,7 @@
   sort.addEventListener('change',change)
   reset.addEventListener('click',() => {
     query.value = tag.value = ''
-    sort.value = 'newest'
+    sort.value = 'editorial'
     change()
     query.focus({preventScroll:true})
   })

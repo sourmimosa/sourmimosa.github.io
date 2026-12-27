@@ -1,157 +1,5 @@
 [
   {
-    "slug": "raffles-singapore-vs-raffles-sentosa",
-    "city": "Singapore",
-    "title": "Raffles Singapore or Raffles Sentosa? Two Ways to Spend a Weekend",
-    "description": "Historic verandahs in the heart of the city or a private pool villa on Sentosa? Choose the Raffles that suits the weekend you have in mind.",
-    "intro": [
-      "The two Raffles hotels in Singapore offer an unusually interesting choice. At the original, a walk through the white arcades becomes part of the pleasure of the stay. On Sentosa, the garden becomes the centre of the day instead.",
-      "The question is not which hotel is more luxurious. It is what kind of time you want to spend together. One offers an address that invites exploration; the other makes the case for staying exactly where you are."
-    ],
-    "sections": [
-      {
-        "heading": "Raffles Singapore, for a weekend in the city",
-        "paragraphs": [
-          "Begin with the verandahs. Courtyards, greenery and white columns form a sequence of small outdoor rooms, with the city just beyond. The scale of the heritage building is balanced by the intimacy of its suites.",
-          "Spend the afternoon visiting the galleries and shops around the civic district, then return for a swim or a drink. The Long Bar is part of the story of the hotel, and the evening can easily extend into one of its restaurants.",
-          "The original Raffles makes particular sense for a first visit, a milestone celebration, or a return to Singapore when you still want to be in the middle of things."
-        ],
-        "keys": [
-          "singapore-raffles-singapore"
-        ],
-        "photo": {
-          "image": "/img/journal/raffles-singapore-courtyard.webp",
-          "alt": "A handwritten Raffles Singapore welcome note overlooking the historic courtyard",
-          "width": 1400,
-          "height": 1867
-        }
-      },
-      {
-        "heading": "Raffles Sentosa, for a slower island weekend",
-        "paragraphs": [
-          "On Sentosa, the atmosphere changes. The 62 villas each have a private pool and terrace, and the resort follows a wooded hillside. Where the city property offers ceremonial spaces, the island is about the freedom to open the doors, wander outside and take breakfast at a slower pace.",
-          "A garden-facing lounge gives a sense of the greenery that surrounds the resort. The most appealing way to spend a stay is to leave time for the villa itself rather than fill every hour with excursions.",
-          "For a reunion, a honeymoon or a few days with family, a villa gives the trip a different centre of gravity. The pleasures here are often the quiet ones: a swim before breakfast, a book in the shade, and a conversation that lasts into the evening."
-        ],
-        "keys": [
-          "singapore-raffles-sentosa-singapore"
-        ],
-        "photo": {
-          "image": "/img/journal/raffles-sentosa-singapore.webp",
-          "alt": "A garden-facing lounge at Raffles Sentosa Singapore, photographed by Genta Mansyur",
-          "width": 1400,
-          "height": 1867
-        }
-      },
-      {
-        "heading": "Which one should you book?",
-        "paragraphs": [
-          "Choose the original Raffles if you want architecture, a sense of history and easy access to the city. Choose Sentosa if your ideal weekend starts with privacy, greenery and uninterrupted time together.",
-          "For a longer holiday, the most interesting way to experience both is to divide the stay. Spend the first part exploring the city, then head to Sentosa and leave the itinerary behind. The contrast is the point."
-        ],
-        "keys": [
-          "singapore-raffles-singapore",
-          "singapore-raffles-sentosa-singapore"
-        ]
-      }
-    ],
-    "closing": "Two hotels under the same name, but two very different ideas of a good weekend. The right choice is the one that lets you spend your time the way you want.",
-    "sources": [
-      {
-        "title": "Raffles Singapore, official hotel information",
-        "url": "https://www.raffles.com/singapore/"
-      },
-      {
-        "title": "Raffles Sentosa Singapore, private pool villas",
-        "url": "https://www.raffles.com/sentosa/villas"
-      }
-    ],
-    "category": "Hotel comparison",
-    "image": "/img/visits/singapore-raffles-singapore.webp",
-    "alt": "Genta on the palm-lined verandah at Raffles Singapore",
-    "width": 1200,
-    "height": 1500,
-    "date": "2026-12-27"
-  },
-  {
-    "slug": "tokyo-edition-ginza-vs-toranomon",
-    "city": "Tokyo",
-    "title": "The Tokyo EDITION, Ginza or Toranomon? Street Level or Skyline",
-    "description": "A street-level design hideaway in Ginza or Tokyo Tower views above Toranomon? Two EDITION hotels, two perspectives on the city.",
-    "intro": [
-      "The Tokyo EDITION hotels offer two very different introductions to the same city. In Ginza, the appeal begins as soon as you walk in from the street. In Toranomon, the lift carries you above the streets to a very different view of Tokyo.",
-      "Both hotels share an approach to contemporary design shaped by Kengo Kuma. The question is whether you want the neighbourhood to feel like an extension of your hotel or you want the city to appear on the horizon."
-    ],
-    "sections": [
-      {
-        "heading": "Ginza, for the pleasures of the street",
-        "paragraphs": [
-          "The double-height lobby has the atmosphere of a quietly theatrical living room. White seating and a sculptural staircase contrast with darker walnut surfaces and the soft curtains. It is an unusually intimate arrival for an address in one of Tokyo’s most fashionable districts.",
-          "With 86 guest rooms, the property operates on a comparatively small scale. You can walk out towards the boutiques and galleries, then turn into side streets where the specialist shops and bars reward a little curiosity.",
-          "For an evening in, the Punch Room offers a cocktail experience built around sharing, while Sophie is the hotel’s all-day restaurant. Ginza is the choice for a weekend when you plan to explore on foot and still want somewhere handsome to return to."
-        ],
-        "keys": [
-          "tokyo-the-tokyo-edition-ginza"
-        ],
-        "photo": {
-          "image": "/img/journal/tokyo-edition-ginza.webp",
-          "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
-          "width": 1400,
-          "height": 1884
-        }
-      },
-      {
-        "heading": "Toranomon, for a different perspective",
-        "paragraphs": [
-          "The arrival at Toranomon is another kind of theatre. The greenery of the high-rise lobby makes a striking contrast with the skyline, and Tokyo Tower is a constant visual reference. In the rooms, pale timber and restrained finishes allow the surrounding city to take centre stage.",
-          "Breakfast at The Blue Room makes a strong case for asking about a tower-facing table. There is something particularly enjoyable about a quiet morning meal with such a recognisable part of Tokyo beyond the window.",
-          "The property is also the one to consider if space and hotel facilities are part of the trip. It has a spa, and selected rooms offer outdoor terraces, a rare pleasure so high above the city. As the light changes, the view becomes an experience in itself."
-        ],
-        "keys": [
-          "tokyo-the-tokyo-edition-toranomon"
-        ],
-        "photo": {
-          "image": "/img/journal/tokyo-edition-toranomon.webp",
-          "alt": "Breakfast overlooking Tokyo Tower at The Tokyo EDITION, Toranomon",
-          "width": 1400,
-          "height": 1867
-        }
-      },
-      {
-        "heading": "Which EDITION suits your Tokyo trip?",
-        "paragraphs": [
-          "Ginza is the natural choice for shopping, dining and evenings spent discovering small bars. Its smaller scale and walkable surroundings make it a good fit for a short trip built around neighbourhood life.",
-          "Toranomon is the choice for a more deliberate hotel stay, especially if a view is important. Choose a room category carefully, as not every room offers the same outlook. Both addresses are compelling; which one you prefer depends on whether you want to look out over Tokyo or step straight into it."
-        ],
-        "keys": [
-          "tokyo-the-tokyo-edition-ginza",
-          "tokyo-the-tokyo-edition-toranomon"
-        ]
-      }
-    ],
-    "closing": "Street level or skyline? In Tokyo, the best answer may change with the reason for your next visit.",
-    "sources": [
-      {
-        "title": "The Tokyo EDITION, Ginza, official hotel information",
-        "url": "https://www.marriott.com/en-us/hotels/tyoeb-the-tokyo-edition-ginza/overview/"
-      },
-      {
-        "title": "The Tokyo EDITION, Toranomon, official hotel information",
-        "url": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/"
-      },
-      {
-        "title": "The Blue Room",
-        "url": "https://theblueroom.toranomonedition.com/en"
-      }
-    ],
-    "category": "Hotel comparison",
-    "image": "/img/journal/tokyo-edition-ginza.webp",
-    "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
-    "width": 1400,
-    "height": 1884,
-    "date": "2026-12-27"
-  },
-  {
     "slug": "bangkok-three-michelin-key-hotels",
     "city": "Bangkok",
     "title": "Three MICHELIN Keys in Bangkok",
@@ -246,6 +94,695 @@
     "width": 960,
     "height": 1200,
     "date": "2026-12-26"
+  },
+  {
+    "slug": "mandarin-oriental-hyde-park-vs-mayfair",
+    "city": "London",
+    "title": "Mandarin Oriental Hyde Park or Mayfair? Two Londons",
+    "description": "Two Mandarin Orientals, two very different ways to experience London: grand Knightsbridge heritage or contemporary Hanover Square living.",
+    "intro": [
+      "The most useful difference between these two hotels is not the brand. It is what happens immediately outside the front door.",
+      "Knightsbridge opens towards the park and London's great museums; Hanover Square opens towards the galleries, shops and restaurants of Mayfair."
+    ],
+    "sections": [
+      {
+        "heading": "Hyde Park: a landmark with room to breathe",
+        "paragraphs": [
+          "The terracotta exterior, gilded ballroom and plush interiors make this a hotel for travellers who enjoy the ceremony of a grand arrival. Joyce Wang's room design draws on the neighbouring park and its royal associations.",
+          "For a morning walk, the green expanse is remarkably close. Ask which room categories actually face the park; the building has very different outlooks on its two sides."
+        ],
+        "keys": [
+          "london-mandarin-oriental-hyde-park-london"
+        ],
+        "photo": {
+          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
+          "width": 1080,
+          "height": 1000,
+          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
+        }
+      },
+      {
+        "heading": "Mayfair: an urban residence",
+        "paragraphs": [
+          "The Three Bedroom Hanover Residence documented in the archive is especially interesting for friends or family travelling together. Separate bedrooms and a substantial living area allow privacy without splitting the party across several rooms.",
+          "De Gournay wallcoverings, colour accents and the pool beneath the hotel give this modern address an identity of its own. The immediate neighbourhood lends itself to shorter, spontaneous trips outside."
+        ],
+        "keys": [
+          "london-mandarin-oriental-mayfair-london"
+        ],
+        "photo": {
+          "image": "/img/visits/london-mandarin-oriental-mayfair-london.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Mandarin Oriental Mayfair, London, London"
+        }
+      }
+    ],
+    "closing": "Choose Hyde Park when the setting, history and green space are as important as the itinerary. Choose Mayfair when your days revolve around the West End and you want the hotel to feel like a private London address.",
+    "sources": [
+      {
+        "title": "Mandarin Oriental Hyde Park, London · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeR9tbTiJYB/"
+      },
+      {
+        "title": "Mandarin Oriental Mayfair, London · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeehHaNDeT-/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
+    "width": 1080,
+    "height": 1000,
+    "alt": "Red brick façade of Mandarin Oriental Hyde Park, London",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "paris-michelin-starred-dining-guide",
+    "city": "Paris",
+    "title": "Three MICHELIN-Starred Tables in Paris",
+    "description": "A grand mansion, a contemporary neighbourhood restaurant and Italian cooking in an elegant hotel conservatory.",
+    "intro": [
+      "Paris is a city where the setting of a dinner can be almost as distinctive as the cooking. These three restaurants from the archive offer different ways to dedicate a whole evening to the table."
+    ],
+    "sections": [
+      {
+        "heading": "Le Clarence: dinner in a private mansion",
+        "paragraphs": [
+          "Richly decorated salons create a very different sense of occasion from a modern open-plan restaurant. The sequence of dishes changes according to the kitchen and the season, so allow time for the complete experience and consider the wine list alongside your reservation."
+        ],
+        "keys": [
+          "paris-le-clarence"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-le-clarence.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris"
+        }
+      },
+      {
+        "heading": "Comice: an intimate dinner in the 16th",
+        "paragraphs": [
+          "The small dining room and seasonal set menu provide a more conversational setting for a long dinner. Presentation is careful without requiring a grand room to make the food feel special.",
+          "It is an appealing option for guests who want to concentrate on the progression of the menu."
+        ],
+        "keys": [
+          "paris-comice"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-comice.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris"
+        }
+      },
+      {
+        "heading": "Il Carpaccio: Italian cooking in a Parisian setting",
+        "paragraphs": [
+          "The shell-covered passage and light-filled conservatory make arrival remarkable before any food reaches the table. Italian ingredients and skilled pasta cooking give the meal a distinctive identity within the hotel.",
+          "Reserve when Italian rather than French cooking is the reason for your evening."
+        ],
+        "keys": [
+          "paris-il-carpaccio-raffles-le-royal-monceau-paris"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-il-carpaccio-raffles-le-royal-monceau-paris.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "A plate of carpaccio with shaved truffles at Il Carpaccio, Le Royal Monceau, Paris"
+        }
+      }
+    ],
+    "closing": "Check menus and services directly before deciding. The photographs record a particular visit, not a fixed future menu.",
+    "sources": [
+      {
+        "title": "Le Clarence · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhKcAfZSx1P/"
+      },
+      {
+        "title": "Comice · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhM6o3ASvW_/"
+      },
+      {
+        "title": "Il Carpaccio - Raffles Le Royal Monceau Paris · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhGnEf-ST8F/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/visits/paris-comice.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bali-michelin-key-hotels-beyond-ubud",
+    "city": "Bali",
+    "title": "Four MICHELIN Key Resorts Across Bali",
+    "description": "From Mandapa's river valley to the Jimbaran shore and Uluwatu cliffs, choose a setting before a suite.",
+    "intro": [
+      "A distinction can help narrow down a resort shortlist, but in Bali the landscape is often the deciding factor. Four hotels from the archive highlight just how different a villa holiday can feel across the island."
+    ],
+    "sections": [
+      {
+        "heading": "Mandapa: the river valley",
+        "paragraphs": [
+          "The Ayung valley gives the resort a sense of being immersed in a landscape. Villa terraces, pool approaches and interiors that echo rice terraces make the scenery part of a stay rather than simply a photograph to collect on arrival."
+        ],
+        "keys": [
+          "bali-mandapa-a-ritz-carlton-reserve"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+        }
+      },
+      {
+        "heading": "Bvlgari Resort: the cliff and ocean",
+        "paragraphs": [
+          "Set high above the Indian Ocean, the resort offers a particularly dramatic relationship between stone, tropical foliage and open water. The clifftop location suits travellers who want the ocean as a visual presence while spending considerable time within the property."
+        ],
+        "keys": [
+          "bali-bvlgari-resort-bali"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-bvlgari-resort-bali.webp",
+          "width": 865,
+          "height": 580,
+          "alt": "Clifftop beach terrace and Indian Ocean at Bvlgari Resort Bali"
+        }
+      },
+      {
+        "heading": "Four Seasons: a hillside village by the beach",
+        "paragraphs": [
+          "Thatched villa roofs and pathways descend towards the water. The beach, private pools and dining terraces make this an especially good address for mixing individual downtime with the shared parts of a holiday."
+        ],
+        "keys": [
+          "bali-four-seasons-bali-at-jimbaran-bay"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-four-seasons-bali-at-jimbaran-bay.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Sunset over Jimbaran Bay seen during the Four Seasons Bali visit"
+        }
+      },
+      {
+        "heading": "Jimbaran Puri: the slower shoreline",
+        "paragraphs": [
+          "A lower, more intimate beach setting offers a contrast to the dramatic clifftops. Its sense of proximity to the sand makes sunset walks part of an ordinary day.",
+          "This is especially appealing when the goal is a relaxed seaside break."
+        ],
+        "keys": [
+          "bali-jimbaran-puri-a-belmond-hotel"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-jimbaran-puri-a-belmond-hotel.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "A bath beside the garden at Jimbaran Puri, A Belmond Hotel"
+        }
+      }
+    ],
+    "closing": "Start with the coast or inland landscape you want, then check the current MICHELIN selection and available villa categories.",
+    "sources": [
+      {
+        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+      },
+      {
+        "title": "Bvlgari Resort Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CxmDpsYBVPA/"
+      },
+      {
+        "title": "Four Seasons Bali at Jimbaran Bay · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Dacd6kvEwf6/"
+      },
+      {
+        "title": "Jimbaran Puri, A Belmond Hotel · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DSeRfxzia5B/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/bali-four-seasons-bali-at-jimbaran-bay.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "Sunset over Jimbaran Bay seen during the Four Seasons Bali visit",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "tokyo-edition-ginza-vs-toranomon",
+    "city": "Tokyo",
+    "title": "The Tokyo EDITION, Ginza or Toranomon? Street Level or Skyline",
+    "description": "A street-level design hideaway in Ginza or Tokyo Tower views above Toranomon? Two EDITION hotels, two perspectives on the city.",
+    "intro": [
+      "The Tokyo EDITION hotels offer two very different introductions to the same city. In Ginza, the appeal begins as soon as you walk in from the street. In Toranomon, the lift carries you above the streets to a very different view of Tokyo.",
+      "Both hotels share an approach to contemporary design shaped by Kengo Kuma. The question is whether you want the neighbourhood to feel like an extension of your hotel or you want the city to appear on the horizon."
+    ],
+    "sections": [
+      {
+        "heading": "Ginza, for the pleasures of the street",
+        "paragraphs": [
+          "The double-height lobby has the atmosphere of a quietly theatrical living room. White seating and a sculptural staircase contrast with darker walnut surfaces and the soft curtains. It is an unusually intimate arrival for an address in one of Tokyo’s most fashionable districts.",
+          "With 86 guest rooms, the property operates on a comparatively small scale. You can walk out towards the boutiques and galleries, then turn into side streets where the specialist shops and bars reward a little curiosity.",
+          "For an evening in, the Punch Room offers a cocktail experience built around sharing, while Sophie is the hotel’s all-day restaurant. Ginza is the choice for a weekend when you plan to explore on foot and still want somewhere handsome to return to."
+        ],
+        "keys": [
+          "tokyo-the-tokyo-edition-ginza"
+        ],
+        "photo": {
+          "image": "/img/journal/tokyo-edition-ginza.webp",
+          "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
+          "width": 1400,
+          "height": 1884
+        }
+      },
+      {
+        "heading": "Toranomon, for a different perspective",
+        "paragraphs": [
+          "The arrival at Toranomon is another kind of theatre. The greenery of the high-rise lobby makes a striking contrast with the skyline, and Tokyo Tower is a constant visual reference. In the rooms, pale timber and restrained finishes allow the surrounding city to take centre stage.",
+          "Breakfast at The Blue Room makes a strong case for asking about a tower-facing table. There is something particularly enjoyable about a quiet morning meal with such a recognisable part of Tokyo beyond the window.",
+          "The property is also the one to consider if space and hotel facilities are part of the trip. It has a spa, and selected rooms offer outdoor terraces, a rare pleasure so high above the city. As the light changes, the view becomes an experience in itself."
+        ],
+        "keys": [
+          "tokyo-the-tokyo-edition-toranomon"
+        ],
+        "photo": {
+          "image": "/img/journal/tokyo-edition-toranomon.webp",
+          "alt": "Breakfast overlooking Tokyo Tower at The Tokyo EDITION, Toranomon",
+          "width": 1400,
+          "height": 1867
+        }
+      },
+      {
+        "heading": "Which EDITION suits your Tokyo trip?",
+        "paragraphs": [
+          "Ginza is the natural choice for shopping, dining and evenings spent discovering small bars. Its smaller scale and walkable surroundings make it a good fit for a short trip built around neighbourhood life.",
+          "Toranomon is the choice for a more deliberate hotel stay, especially if a view is important. Choose a room category carefully, as not every room offers the same outlook. Both addresses are compelling; which one you prefer depends on whether you want to look out over Tokyo or step straight into it."
+        ],
+        "keys": [
+          "tokyo-the-tokyo-edition-ginza",
+          "tokyo-the-tokyo-edition-toranomon"
+        ]
+      }
+    ],
+    "closing": "Street level or skyline? In Tokyo, the best answer may change with the reason for your next visit.",
+    "sources": [
+      {
+        "title": "The Tokyo EDITION, Ginza, official hotel information",
+        "url": "https://www.marriott.com/en-us/hotels/tyoeb-the-tokyo-edition-ginza/overview/"
+      },
+      {
+        "title": "The Tokyo EDITION, Toranomon, official hotel information",
+        "url": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/"
+      },
+      {
+        "title": "The Blue Room",
+        "url": "https://theblueroom.toranomonedition.com/en"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/journal/tokyo-edition-ginza.webp",
+    "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
+    "width": 1400,
+    "height": 1884,
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "the-balmoral-vs-the-caledonian-edinburgh",
+    "city": "Edinburgh",
+    "title": "The Balmoral or The Caledonian? Edinburgh’s Two Grand Addresses",
+    "description": "From Princes Street to the castle, choose the Edinburgh hotel that best fits a winter weekend or a city break.",
+    "intro": [
+      "Edinburgh's railway-era grand hotels anchor opposite ends of Princes Street. Both connect the city's architecture to the pleasure of staying somewhere with history.",
+      "Their positions make the choice surprisingly practical."
+    ],
+    "sections": [
+      {
+        "heading": "The Balmoral: start at the east end",
+        "paragraphs": [
+          "The Family Castle View Suite documented in the archive brings together two bedrooms and views over the city. The position beside Waverley makes a short rail-based weekend particularly easy.",
+          "Princes Street Gardens and the Old Town are close enough for a change of scenery between meals. Brasserie Prince and the hotel's whisky bar offer very different ways to finish an evening."
+        ],
+        "keys": [
+          "edinburgh-the-balmoral"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-balmoral.webp",
+          "width": 1571,
+          "height": 2150,
+          "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral"
+        }
+      },
+      {
+        "heading": "The Caledonian: settle in at the west end",
+        "paragraphs": [
+          "The Robert Louis Stevenson Suite offers separate living and sleeping space, with the castle rising above the surrounding streets. The tall proportions of The Court reveal the hotel's railway heritage.",
+          "The west end is a convenient starting point for exploring the New Town, and the suite invites a longer, slower evening after returning from the streets."
+        ],
+        "keys": [
+          "edinburgh-the-caledonian-edinburgh"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
+          "width": 1350,
+          "height": 1800,
+          "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light"
+        }
+      }
+    ],
+    "closing": "Both are excellent bases for a first visit. Decide which view, room configuration and part of the city you would most like to return to at the end of each day.",
+    "sources": [
+      {
+        "title": "The Balmoral · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgqNMgqiMw-/"
+      },
+      {
+        "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/edinburgh-the-balmoral.webp",
+    "width": 1571,
+    "height": 2150,
+    "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "raffles-singapore-vs-raffles-sentosa",
+    "city": "Singapore",
+    "title": "Raffles Singapore or Raffles Sentosa? Two Ways to Spend a Weekend",
+    "description": "Historic verandahs in the heart of the city or a private pool villa on Sentosa? Choose the Raffles that suits the weekend you have in mind.",
+    "intro": [
+      "The two Raffles hotels in Singapore offer an unusually interesting choice. At the original, a walk through the white arcades becomes part of the pleasure of the stay. On Sentosa, the garden becomes the centre of the day instead.",
+      "The question is not which hotel is more luxurious. It is what kind of time you want to spend together. One offers an address that invites exploration; the other makes the case for staying exactly where you are."
+    ],
+    "sections": [
+      {
+        "heading": "Raffles Singapore, for a weekend in the city",
+        "paragraphs": [
+          "Begin with the verandahs. Courtyards, greenery and white columns form a sequence of small outdoor rooms, with the city just beyond. The scale of the heritage building is balanced by the intimacy of its suites.",
+          "Spend the afternoon visiting the galleries and shops around the civic district, then return for a swim or a drink. The Long Bar is part of the story of the hotel, and the evening can easily extend into one of its restaurants.",
+          "The original Raffles makes particular sense for a first visit, a milestone celebration, or a return to Singapore when you still want to be in the middle of things."
+        ],
+        "keys": [
+          "singapore-raffles-singapore"
+        ],
+        "photo": {
+          "image": "/img/journal/raffles-singapore-courtyard.webp",
+          "alt": "A handwritten Raffles Singapore welcome note overlooking the historic courtyard",
+          "width": 1400,
+          "height": 1867
+        }
+      },
+      {
+        "heading": "Raffles Sentosa, for a slower island weekend",
+        "paragraphs": [
+          "On Sentosa, the atmosphere changes. The 62 villas each have a private pool and terrace, and the resort follows a wooded hillside. Where the city property offers ceremonial spaces, the island is about the freedom to open the doors, wander outside and take breakfast at a slower pace.",
+          "A garden-facing lounge gives a sense of the greenery that surrounds the resort. The most appealing way to spend a stay is to leave time for the villa itself rather than fill every hour with excursions.",
+          "For a reunion, a honeymoon or a few days with family, a villa gives the trip a different centre of gravity. The pleasures here are often the quiet ones: a swim before breakfast, a book in the shade, and a conversation that lasts into the evening."
+        ],
+        "keys": [
+          "singapore-raffles-sentosa-singapore"
+        ],
+        "photo": {
+          "image": "/img/journal/raffles-sentosa-singapore.webp",
+          "alt": "A garden-facing lounge at Raffles Sentosa Singapore, photographed by Genta Mansyur",
+          "width": 1400,
+          "height": 1867
+        }
+      },
+      {
+        "heading": "Which one should you book?",
+        "paragraphs": [
+          "Choose the original Raffles if you want architecture, a sense of history and easy access to the city. Choose Sentosa if your ideal weekend starts with privacy, greenery and uninterrupted time together.",
+          "For a longer holiday, the most interesting way to experience both is to divide the stay. Spend the first part exploring the city, then head to Sentosa and leave the itinerary behind. The contrast is the point."
+        ],
+        "keys": [
+          "singapore-raffles-singapore",
+          "singapore-raffles-sentosa-singapore"
+        ]
+      }
+    ],
+    "closing": "Two hotels under the same name, but two very different ideas of a good weekend. The right choice is the one that lets you spend your time the way you want.",
+    "sources": [
+      {
+        "title": "Raffles Singapore, official hotel information",
+        "url": "https://www.raffles.com/singapore/"
+      },
+      {
+        "title": "Raffles Sentosa Singapore, private pool villas",
+        "url": "https://www.raffles.com/sentosa/villas"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/singapore-raffles-singapore.webp",
+    "alt": "Genta on the palm-lined verandah at Raffles Singapore",
+    "width": 1200,
+    "height": 1500,
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "kyoto-design-hotels",
+    "city": "Kyoto",
+    "title": "Three Kyoto Hotels Where Design Tells the Story",
+    "description": "A former restaurant, a former school and a carefully composed courtyard hotel reveal different architectural histories.",
+    "intro": [
+      "In Kyoto, the story of a hotel often begins before it became accommodation. The best interiors make the existing neighbourhood and building history legible without turning the stay into a museum visit."
+    ],
+    "sections": [
+      {
+        "heading": "Sowaka: an intimate Gion residence",
+        "paragraphs": [
+          "The main building's former restaurant use and sukiya architecture shape its varied room layouts. Rather than expecting identical guestrooms, look carefully at the arrangement of each room and how it connects to the light, garden or street."
+        ],
+        "keys": [
+          "kyoto-sowaka-ryokan-kyoto"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Linen curtains at the traditional wooden entrance to Sowaka in Kyoto"
+        }
+      },
+      {
+        "heading": "The Hotel Seiryu: a school with a second life",
+        "paragraphs": [
+          "Generous windows and the proportions of the former school create a different architectural atmosphere from the traditional townhouse. From selected rooms the Yasaka Pagoda is part of the view, while the stone garden offers a counterpoint at ground level."
+        ],
+        "keys": [
+          "kyoto-the-hotel-seiryu-kyoto-kiyomizu"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-the-hotel-seiryu-kyoto-kiyomizu.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "The illuminated stone garden at The Hotel Seiryu Kyoto Kiyomizu"
+        }
+      },
+      {
+        "heading": "Capella: new construction in dialogue with old streets",
+        "paragraphs": [
+          "A courtyard of water and stone and the use of warm materials draw from Kyoto's architectural language. The nearby theatre and temple give the building a distinct context.",
+          "Spend time walking the surrounding lanes rather than considering design solely from the guestroom."
+        ],
+        "keys": [
+          "kyoto-capella-kyoto"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-capella-kyoto.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Genta in a timber-framed interior at Capella Kyoto"
+        }
+      }
+    ],
+    "closing": "Choose the architecture that interests you, then allow enough time to experience the neighbourhood that shaped it.",
+    "sources": [
+      {
+        "title": "Sowaka Ryokan Kyoto · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DHrEUnTzP_E/"
+      },
+      {
+        "title": "The Hotel Seiryu Kyoto Kiyomizu · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DHvZo1Op7Ps/"
+      },
+      {
+        "title": "Capella Kyoto · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdSqQNuHw9x/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/kyoto-the-hotel-seiryu-kyoto-kiyomizu.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "The illuminated stone garden at The Hotel Seiryu Kyoto Kiyomizu",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "three-michelin-key-hotels-london",
+    "city": "London",
+    "title": "Three London Hotels With Three MICHELIN Keys",
+    "description": "Three exceptional London addresses from the archive: The Connaught, The Peninsula and Mandarin Oriental Hyde Park.",
+    "intro": [
+      "London's Three-Key hotels are not a single aesthetic category. The 2026 selection includes several addresses, and these three from the Sourmimosa archive make a particularly useful comparison of neighbourhood, design and the different pleasures of a city hotel."
+    ],
+    "sections": [
+      {
+        "heading": "The Connaught: the intimate Mayfair institution",
+        "paragraphs": [
+          "Carlos Place is part of the appeal. Inside, woodwork, a recognisable staircase and softly lit public rooms make the experience feel closely connected to Mayfair.",
+          "A dinner at Hélène Darroze can become a destination in its own right, rather than simply a convenient hotel restaurant."
+        ],
+        "keys": [
+          "london-the-connaught"
+        ],
+        "photo": {
+          "image": "/img/visits/london-helene-darroze-at-the-connaught.webp",
+          "width": 1600,
+          "height": 2133,
+          "alt": "Genta with the kitchen team at Hélène Darroze at The Connaught, London"
+        }
+      },
+      {
+        "heading": "The Peninsula: contemporary grandeur in Belgravia",
+        "paragraphs": [
+          "The position at Wellington Arch is an architectural introduction to London. Its contemporary interpretation of a grand hotel extends into Canton Blue, where decorative references to maritime history create a distinctive dining experience.",
+          "Choose the address when spacious modern hospitality and access to both Belgravia and the park set the tone."
+        ],
+        "keys": [
+          "london-the-peninsula-london"
+        ],
+        "photo": {
+          "image": "/img/visits/london-the-peninsula-london.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Champagne service at Canton Blue, The Peninsula London"
+        }
+      },
+      {
+        "heading": "Mandarin Oriental Hyde Park: a historic park-side setting",
+        "paragraphs": [
+          "A richly detailed exterior and handsome public rooms make the transition from Knightsbridge to the hotel's interior feel ceremonial. Compare park and street-facing room descriptions before reserving.",
+          "There is something appealing about the possibility of leaving the city traffic behind for a walk through Hyde Park."
+        ],
+        "keys": [
+          "london-mandarin-oriental-hyde-park-london"
+        ],
+        "photo": {
+          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
+          "width": 1080,
+          "height": 1000,
+          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
+        }
+      }
+    ],
+    "closing": "These are three archive selections, not the complete London Three-Key list. Use the room and neighbourhood to decide which suits the trip.",
+    "sources": [
+      {
+        "title": "The Connaught · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeR9tbTiJYB/"
+      },
+      {
+        "title": "The Peninsula London · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DgN3icvoSN8/"
+      },
+      {
+        "title": "Mandarin Oriental Hyde Park, London · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeR9tbTiJYB/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
+    "width": 1080,
+    "height": 1000,
+    "alt": "Red brick façade of Mandarin Oriental Hyde Park, London",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "shanghai-hotels-with-skyline-views",
+    "city": "Shanghai",
+    "title": "Three Hotel Perspectives on the Shanghai Skyline",
+    "description": "J Hotel, Regent on the Bund and The Ritz-Carlton Pudong reveal the skyline from different positions on the Huangpu.",
+    "intro": [
+      "A view of Shanghai is never just a view of tall buildings. What makes a window interesting is the relationship between the river, the old waterfront and the newer towers.",
+      "Three hotel positions demonstrate that difference."
+    ],
+    "sections": [
+      {
+        "heading": "J Hotel: high above the city",
+        "paragraphs": [
+          "Inside Shanghai Tower, the extraordinary elevation changes the apparent scale of the streets below. The windows and elaborate interior fixtures make the room itself part of the observation point.",
+          "Clear weather matters, and a window-facing seat is worth checking when choosing the room."
+        ],
+        "keys": [
+          "shanghai-j-hotel-shanghai-tower"
+        ],
+        "photo": {
+          "image": "/img/visits/shanghai-j-hotel-shanghai-tower.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Curved sofas and a chandelier overlooking the city at J Hotel, Shanghai Tower"
+        }
+      },
+      {
+        "heading": "Regent: the skyline seen across the water",
+        "paragraphs": [
+          "From the Bund side, the foreground is the Huangpu and the towers on the opposite bank. The river provides movement even when the city is still.",
+          "This is the classic perspective for photographing the Pudong skyline, but the exact orientation remains essential."
+        ],
+        "keys": [
+          "shanghai-regent-shanghai-on-the-bund"
+        ],
+        "photo": {
+          "image": "/img/visits/shanghai-regent-shanghai-on-the-bund.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Genta looking across the Huangpu River towards the Oriental Pearl Tower at Regent Shanghai on the Bund"
+        }
+      },
+      {
+        "heading": "The Ritz-Carlton: looking back towards the Bund",
+        "paragraphs": [
+          "A room in Pudong reverses the view. The historic waterfront becomes part of the composition, with the width of the river and a network of roads visible below.",
+          "It invites a different understanding of the city, particularly as the lights appear at dusk."
+        ],
+        "keys": [
+          "shanghai-the-ritz-carlton-shanghai-pudong"
+        ],
+        "photo": {
+          "image": "/img/visits/shanghai-the-ritz-carlton-shanghai-pudong.webp",
+          "width": 519,
+          "height": 748,
+          "alt": "A seat by the corner windows overlooking the river at The Ritz-Carlton Shanghai, Pudong"
+        }
+      }
+    ],
+    "closing": "Before paying for a view, ask for the exact orientation and category. The best perspective depends on which side of the river you want to see.",
+    "sources": [
+      {
+        "title": "J Hotel Shanghai Tower · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DXisMBACaje/"
+      },
+      {
+        "title": "Regent Shanghai on the Bund · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DQo5jF_Cbv8/"
+      },
+      {
+        "title": "The Ritz-Carlton Shanghai, Pudong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DQZlJ6ukp1v/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/shanghai-j-hotel-shanghai-tower.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Curved sofas and a chandelier overlooking the city at J Hotel, Shanghai Tower",
+    "date": "2026-12-27"
   },
   {
     "slug": "ten-singapore-hotels-by-type-of-trip",
@@ -1437,5 +1974,2128 @@
     "width": 1200,
     "height": 1500,
     "date": "2026-12-26"
+  },
+  {
+    "slug": "mandarin-oriental-hong-kong-vs-landmark",
+    "city": "Hong Kong",
+    "title": "The Two Mandarin Orientals in Hong Kong",
+    "description": "Harbour-facing heritage or a more intimate Central hideaway: compare two addresses within the same neighbourhood.",
+    "intro": [
+      "Central contains two distinct versions of the Mandarin Oriental experience. One is a city institution with decades of history along Connaught Road; the other places contemporary design and destination dining at the centre of the trip."
+    ],
+    "sections": [
+      {
+        "heading": "Mandarin Oriental, Hong Kong: the harbour city",
+        "paragraphs": [
+          "The 1963 landmark puts the harbour and Central's commercial streets into close conversation. The archive shows why room orientation matters: a water-facing window turns ferry traffic and changes in the skyline into part of the day.",
+          "The hotel's public spaces also make a thoughtful stop for a drink or a Cantonese meal by advance reservation."
+        ],
+        "keys": [
+          "hong-kong-mandarin-oriental-hong-kong"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-mandarin-oriental-hong-kong.webp",
+          "width": 1571,
+          "height": 2150,
+          "alt": "Genta seated by the window at Mandarin Oriental, Hong Kong, overlooking Victoria Harbour"
+        }
+      },
+      {
+        "heading": "The Landmark: design at an intimate scale",
+        "paragraphs": [
+          "The refurbished interiors emphasise rounded forms, textured finishes and beautifully considered bathrooms. Its Central location makes it convenient for a trip built around galleries, design and restaurants.",
+          "Amber is a particular reason to reserve dinner separately well ahead of the stay. Allow time to settle into the room before heading back into the city."
+        ],
+        "keys": [
+          "hong-kong-mandarin-oriental-the-landmark"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-mandarin-oriental-the-landmark.webp",
+          "width": 1578,
+          "height": 2150,
+          "alt": "The warm-toned living room at The Landmark Mandarin Oriental, Hong Kong"
+        }
+      }
+    ],
+    "closing": "Choose the original if you want the harbour as your daily reference point; choose The Landmark for a quieter design-led base amid the activity of Central.",
+    "sources": [
+      {
+        "title": "Mandarin Oriental, Hong Kong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DYhg72JGzrD/"
+      },
+      {
+        "title": "Mandarin Oriental, The Landmark · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DJLHH0ihf68/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/hong-kong-mandarin-oriental-hong-kong.webp",
+    "width": 1571,
+    "height": 2150,
+    "alt": "Genta seated by the window at Mandarin Oriental, Hong Kong, overlooking Victoria Harbour",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "four-seasons-jimbaran-vs-raffles-bali",
+    "city": "Bali",
+    "title": "Four Seasons Jimbaran Bay or Raffles Bali?",
+    "description": "Two villa resorts overlooking Jimbaran Bay, with different approaches to the beach, gardens and private pools.",
+    "intro": [
+      "Jimbaran is especially interesting for a resort comparison because the setting changes with height. A hotel that invites you to spend the day by the beach can feel very different from a villa looking down over the water."
+    ],
+    "sections": [
+      {
+        "heading": "Four Seasons: a hillside village by the shore",
+        "paragraphs": [
+          "Thatched villas sit along pathways that descend towards the beach, recalling the layout of a Balinese village rather than a conventional hotel block. A private pool makes an afternoon in the villa appealing, but the shoreline is an important part of the resort's character.",
+          "Leave time for Sundara near the beach and explore the lower terraces around sunset."
+        ],
+        "keys": [
+          "bali-four-seasons-bali-at-jimbaran-bay"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-four-seasons-bali-at-jimbaran-bay.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Sunset over Jimbaran Bay seen during the Four Seasons Bali visit"
+        }
+      },
+      {
+        "heading": "Raffles: the pleasures of a secluded villa",
+        "paragraphs": [
+          "The landscaped hillside gives villas a sense of separation, with ocean views, private pools and outdoor seating protected by the surrounding foliage. The route down towards the beach is itself an experience.",
+          "This is a strong choice for a holiday planned around time together, an unhurried sunset and an evening at the resort rather than a packed schedule."
+        ],
+        "keys": [
+          "bali-raffles-bali"
+        ],
+        "photo": {
+          "image": "/img/bali.webp",
+          "width": 720,
+          "height": 1280,
+          "alt": "The villa pool at Raffles Bali looking towards the ocean at sunset"
+        }
+      }
+    ],
+    "closing": "Both reward a slower itinerary. Decide whether the beach or the privacy of your own villa will be at the heart of it.",
+    "sources": [
+      {
+        "title": "Four Seasons Bali at Jimbaran Bay · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Dacd6kvEwf6/"
+      },
+      {
+        "title": "Raffles Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cxhs0MqLL4k/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/bali.webp",
+    "width": 720,
+    "height": 1280,
+    "alt": "The villa pool at Raffles Bali looking towards the ocean at sunset",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "old-bank-vs-old-parsonage-oxford",
+    "city": "Oxford",
+    "title": "Old Bank or Old Parsonage? An Oxford Weekend",
+    "description": "Two independent Oxford addresses: a rooftop view over the colleges or private living on St Giles.",
+    "intro": [
+      "A weekend in Oxford is best arranged on foot. These two addresses show what a difference a few streets can make to the rhythm of the same city break."
+    ],
+    "sections": [
+      {
+        "heading": "Old Bank: the city at your window",
+        "paragraphs": [
+          "The Room With The View has a private terrace with an extraordinary outlook towards the Radcliffe Camera and the surrounding college architecture. The hotel is directly on High Street, convenient for exploring the university's historic centre.",
+          "If the terrace is the reason you are reserving, ask specifically about this room rather than assuming every bedroom has the same perspective."
+        ],
+        "keys": [
+          "oxford-old-bank-hotel"
+        ],
+        "photo": {
+          "image": "/posts/DgiydqoCGCR.webp",
+          "width": 480,
+          "height": 640,
+          "alt": "Genta on the private terrace of The Room With The View at Old Bank Hotel, Oxford"
+        }
+      },
+      {
+        "heading": "Old Parsonage and 36 St Giles: a quieter base",
+        "paragraphs": [
+          "Apartment 1 at 36 St Giles is a different proposition from a conventional room. The separate living areas offer a more private arrangement, while the adjacent Old Parsonage's restaurant provides breakfast and the pleasure of its old stone interiors.",
+          "The location suits a leisurely walk north towards the museum quarter and a return to the apartment before dinner."
+        ],
+        "keys": [
+          "oxford-old-parsonage-hotel-36-st-giles"
+        ],
+        "photo": {
+          "image": "/img/visits/oxford-old-parsonage-hotel-36-st-giles.webp",
+          "width": 1603,
+          "height": 2150,
+          "alt": "The bed, sitting area and artwork in Apartment 1 at 36 St Giles, Oxford"
+        }
+      }
+    ],
+    "closing": "Stay at Old Bank for the cityscape and immediate access to the colleges; choose the St Giles address when a residential weekend is the priority.",
+    "sources": [
+      {
+        "title": "Old Bank Hotel · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgiydqoCGCR/"
+      },
+      {
+        "title": "Old Parsonage Hotel - 36 St Giles · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgiydqoCGCR/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/oxford-old-parsonage-hotel-36-st-giles.webp",
+    "width": 1603,
+    "height": 2150,
+    "alt": "The bed, sitting area and artwork in Apartment 1 at 36 St Giles, Oxford",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bangkok-lumphini-park-hotels",
+    "city": "Bangkok",
+    "title": "Three Hotels Overlooking Lumphini Park",
+    "description": "The Ritz-Carlton, Dusit Thani and Andaz One Bangkok offer three perspectives on a green centre of the city.",
+    "intro": [
+      "A park-facing room in Bangkok changes what a high-rise stay feels like. The canopy of Lumphini provides a foreground rather than just another row of buildings, and these three hotels provide different ways to enjoy it."
+    ],
+    "sections": [
+      {
+        "heading": "The Ritz-Carlton: composed interiors and park views",
+        "paragraphs": [
+          "A curved arch and a window-facing seating area give the interiors a quieter rhythm. The park is especially appealing from a room oriented towards the treetops.",
+          "If you will be working or reading for part of the day, compare window seating and bathroom layout before choosing a category."
+        ],
+        "keys": [
+          "bangkok-the-ritz-carlton-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-the-ritz-carlton-bangkok.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "The Ritz-Carlton, Bangkok, Bangkok"
+        }
+      },
+      {
+        "heading": "Dusit Thani: views and a familiar Bangkok address",
+        "paragraphs": [
+          "The park fills the foreground from selected rooms, with the city beyond and thoughtful references to Thai design in the interiors. Its position close to Sala Daeng and Si Lom gives an efficient combination of walking and transit for an itinerary spanning several neighbourhoods."
+        ],
+        "keys": [
+          "bangkok-dusit-thani-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Dusit Thani Bangkok, Bangkok"
+        }
+      },
+      {
+        "heading": "Andaz: a contemporary One Bangkok base",
+        "paragraphs": [
+          "The Park View Deluxe room photographed in the archive has seating arranged to keep the broad windows in sight. Timber and marble provide a residential counterpoint to the tall buildings outside.",
+          "This works well for a stay that mixes park walks, pool time and the newer One Bangkok development."
+        ],
+        "keys": [
+          "bangkok-andaz-one-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-andaz-one-bangkok.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Andaz One Bangkok, Bangkok"
+        }
+      }
+    ],
+    "closing": "Whichever you choose, reserve a confirmed park-facing category if the view is central to your plans.",
+    "sources": [
+      {
+        "title": "The Ritz-Carlton, Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DLSTOzxpeEH/"
+      },
+      {
+        "title": "Dusit Thani Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DLaYv4IpnTk/"
+      },
+      {
+        "title": "Andaz One Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeBzBJlCJ3Z/"
+      }
+    ],
+    "category": "Hotel comparison",
+    "image": "/img/visits/bangkok-the-ritz-carlton-bangkok.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "The Ritz-Carlton, Bangkok, Bangkok",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "michelin-keys-2026-behind-the-hotel-edit",
+    "city": "Across destinations",
+    "title": "The Hotel Edit: A Year of MICHELIN Key Hotels",
+    "description": "A closer look at the idea behind Sourmimosa’s 2026 Hotel Edit, through three very different hotel experiences.",
+    "intro": [
+      "The Hotel Edit was assembled from the year's hotel photography and films. Beyond the distinctions in the credits, the collection is an invitation to consider how a place makes travellers feel.",
+      "Three examples from the film illustrate the contrast."
+    ],
+    "sections": [
+      {
+        "heading": "An interior with a point of view",
+        "paragraphs": [
+          "The Siam's shaded pool and palm-filled atrium make the owner’s collection and bold architectural framing central to the experience. It is the sort of hotel whose circulation is worth exploring slowly, because each turn reveals a different relationship between objects, plants and daylight."
+        ],
+        "keys": [
+          "bangkok-the-siam"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-the-siam.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
+        }
+      },
+      {
+        "heading": "A stay shaped by its landscape",
+        "paragraphs": [
+          "Mandapa builds the experience around the Ayung River valley. Details of rice terraces in the rooms echo the landscape outside.",
+          "The outdoor areas are not a decorative backdrop; they provide the reason to reserve time at the resort rather than treating it simply as a base."
+        ],
+        "keys": [
+          "bali-mandapa-a-ritz-carlton-reserve"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+        }
+      },
+      {
+        "heading": "A city landmark with a sense of history",
+        "paragraphs": [
+          "In London, a grand red-brick exterior and a quieter position beside Hyde Park provide a contrast to the contemporary environments elsewhere in the film. The public rooms show another kind of luxury, built around ceremony and a recognisable neighbourhood."
+        ],
+        "keys": [
+          "london-mandarin-oriental-hyde-park-london"
+        ],
+        "photo": {
+          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
+          "width": 1080,
+          "height": 1000,
+          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
+        }
+      }
+    ],
+    "closing": "Explore the full Hotel Edit film directory for all the properties represented in the 2026 cut, rather than reading these three examples as a ranking.",
+    "sources": [
+      {
+        "title": "The Hotel Edit 2026 · Original film",
+        "url": "https://www.instagram.com/sourmimosa/reel/DhX3e6KyoGu/"
+      },
+      {
+        "title": "The Hotel Edit 2026 · Complete film directory",
+        "url": "https://www.sourmimosa.com/films/2026-hotels/"
+      },
+      {
+        "title": "The Siam · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
+      },
+      {
+        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+      },
+      {
+        "title": "Mandarin Oriental Hyde Park, London · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeR9tbTiJYB/"
+      }
+    ],
+    "category": "Films",
+    "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "michelin-stars-2026-behind-the-dining-edit",
+    "city": "Across destinations",
+    "title": "The Dining Edit: A Year at the Table",
+    "description": "Three moments from the 2026 MICHELIN Stars film, from precision in the kitchen to the atmosphere around the table.",
+    "intro": [
+      "A restaurant film cannot reproduce the taste of a meal, but it can record the gestures that make dinner memorable: the last spoonful of sauce, a dish carried from the kitchen, a particular change of light. Three addresses in the 2026 Dining Edit illustrate what those moments can communicate."
+    ],
+    "sections": [
+      {
+        "heading": "London: the people behind the plate",
+        "paragraphs": [
+          "The archive traces the experience from the intimate dining room to meeting the kitchen team. The photographs serve as a reminder that fine dining is also a collaboration between the chefs, the people who serve the courses, and the guests who set a whole evening aside for them."
+        ],
+        "keys": [
+          "london-helene-darroze-at-the-connaught"
+        ],
+        "photo": {
+          "image": "/img/visits/london-helene-darroze-at-the-connaught.webp",
+          "width": 1600,
+          "height": 2133,
+          "alt": "Genta with the kitchen team at Hélène Darroze at The Connaught, London"
+        }
+      },
+      {
+        "heading": "Hong Kong: precision and texture",
+        "paragraphs": [
+          "Amber's cooking is expressed through the balance of ingredients, sauces and the small details of presentation. The original coverage includes a memorable course combining sea urchin and caviar.",
+          "The menu changes, so the film should be understood as the record of that visit rather than a promise of identical dishes today."
+        ],
+        "keys": [
+          "hong-kong-amber-the-landmark-mandarin-oriental"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Amber - The Landmark, Mandarin Oriental, Hong Kong"
+        }
+      },
+      {
+        "heading": "Paris: an elaborate setting, exacting food",
+        "paragraphs": [
+          "A grand town house provides a striking contrast to the intricate scale of individual courses. The ritual of presentation at Le Clarence makes the route from salon to table part of dinner.",
+          "The camera can record the interplay between elaborate architecture and the delicacy of a single plate."
+        ],
+        "keys": [
+          "paris-le-clarence"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-le-clarence.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris"
+        }
+      }
+    ],
+    "closing": "Visit the full Dining Edit directory to explore the restaurants in the film. Distinctions and menus reflect their applicable editions and may change.",
+    "sources": [
+      {
+        "title": "The Dining Edit 2026 · Original film",
+        "url": "https://www.instagram.com/sourmimosa/reel/DhX2YeUyv-e/"
+      },
+      {
+        "title": "The Dining Edit 2026 · Complete film directory",
+        "url": "https://www.sourmimosa.com/films/2026-dining/"
+      },
+      {
+        "title": "Hélène Darroze at The Connaught · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DeXgZh0Ie40/"
+      },
+      {
+        "title": "Amber - The Landmark, Mandarin Oriental · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DJLIu6ThMVA/"
+      },
+      {
+        "title": "Le Clarence · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhKcAfZSx1P/"
+      }
+    ],
+    "category": "Films",
+    "image": "/img/visits/paris-le-clarence.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "kyoto-michelin-key-hotels-design",
+    "city": "Kyoto",
+    "title": "Three MICHELIN Key Hotels for a Kyoto Stay",
+    "description": "A thoughtful comparison of HOTEL THE MITSUI, Capella Kyoto and The Ritz-Carlton, each shaped by its local setting.",
+    "intro": [
+      "Kyoto offers a number of MICHELIN Key hotels, from new interpretations of the city's townhouse tradition to properties built around historic gardens and river views. Three very different addresses in the archive make a useful starting point."
+    ],
+    "sections": [
+      {
+        "heading": "HOTEL THE MITSUI: the garden as a centre",
+        "paragraphs": [
+          "Across from Nijo Castle, a courtyard garden connects the modern hotel to the former Mitsui family residence. The pond and carefully arranged views are particularly effective when the weather changes.",
+          "The hotel's thermal bathing facilities make a quiet evening indoors as appealing as another excursion."
+        ],
+        "keys": [
+          "kyoto-hotel-the-mitsui"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-hotel-the-mitsui.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "The illuminated courtyard garden at HOTEL THE MITSUI KYOTO"
+        }
+      },
+      {
+        "heading": "Capella Kyoto: a modern interpretation of the neighbourhood",
+        "paragraphs": [
+          "The hotel draws on the architectural language of Miyagawa-cho, using a courtyard, timber and stone to create an intimate sequence of spaces. Its position near Kennin-ji and the theatre makes the surrounding streets an important part of the stay.",
+          "Ask about the specific room layout if a private bath is a priority."
+        ],
+        "keys": [
+          "kyoto-capella-kyoto"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-capella-kyoto.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Genta in a timber-framed interior at Capella Kyoto"
+        }
+      },
+      {
+        "heading": "The Ritz-Carlton: a life beside the Kamo River",
+        "paragraphs": [
+          "The low profile of the building keeps the river close to the rooms rather than far below them. The view towards Higashiyama and the paths beside the water make an early walk especially easy.",
+          "Reserve a room with its outlook in mind, and leave space for the hotel's restaurants."
+        ],
+        "keys": [
+          "kyoto-the-ritz-carlton-kyoto"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-the-ritz-carlton-kyoto.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "The facade and Japanese garden at The Ritz-Carlton, Kyoto"
+        }
+      }
+    ],
+    "closing": "Choose a hotel according to the part of Kyoto you want to return to, and check the current guide and room details before booking.",
+    "sources": [
+      {
+        "title": "HOTEL THE MITSUI · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cn9ygsNheNC/"
+      },
+      {
+        "title": "Capella Kyoto · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdSqQNuHw9x/"
+      },
+      {
+        "title": "The Ritz-Carlton, Kyoto · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DHF_JK0psCN/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/kyoto-the-ritz-carlton-kyoto.webp",
+    "width": 960,
+    "height": 1200,
+    "alt": "The facade and Japanese garden at The Ritz-Carlton, Kyoto",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bangkok-michelin-starred-restaurants",
+    "city": "Bangkok",
+    "title": "Three MICHELIN-Starred Restaurants With Different Stories",
+    "description": "Three Bangkok tasting menus shaped by a Chinatown pharmacy, Thai ingredients and the cooking of the Alps.",
+    "intro": [
+      "Bangkok's restaurant scene is rewarding precisely because it does not offer one uniform approach to fine dining. These three tables demonstrate how personal culinary references can shape an entire evening."
+    ],
+    "sections": [
+      {
+        "heading": "POTONG: a Chinatown family story",
+        "paragraphs": [
+          "Chef Pam's restaurant occupies a former Chinese pharmacy, where a family history becomes part of the menu and the architecture. Courses draw on familiar Thai-Chinese dishes through different textures and forms.",
+          "Give the evening time to unfold across the building instead of treating it as a quick meal."
+        ],
+        "keys": [
+          "bangkok-potong"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-potong.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "A delicately presented course at POTONG, Bangkok"
+        }
+      },
+      {
+        "heading": "Nawa: Thai cooking reconsidered",
+        "paragraphs": [
+          "Small introductory bites lead towards more substantial courses that work with familiar Thai flavours and seasonal ingredients. The experience is a particularly interesting contrast to a restaurant built around an imported culinary tradition.",
+          "Check the current tasting menu and dietary accommodations when reserving."
+        ],
+        "keys": [
+          "bangkok-nawa"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-nawa.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "A dish in dark ceramic at Nawa Bangkok"
+        }
+      },
+      {
+        "heading": "Maison Dunand: the Alps in Sathorn",
+        "paragraphs": [
+          "Chef Arnaud Dunand's roots in Savoie are reflected in mountain cheeses, French technique and a carefully considered cellar. In the heat of Bangkok, the intimate setting and richer cooking offer a distinctly different kind of evening.",
+          "It is a useful counterpoint to the city's many Thai-led tasting menus."
+        ],
+        "keys": [
+          "bangkok-maison-dunand"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-maison-dunand.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "A plated course with green sauce at Maison Dunand, Bangkok"
+        }
+      }
+    ],
+    "closing": "Choose by the cooking that interests you most, not only by the distinction. Menus evolve with seasonal produce.",
+    "sources": [
+      {
+        "title": "POTONG · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DAT1VF-h8YR/"
+      },
+      {
+        "title": "Nawa · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DAjLDCfy-5T/"
+      },
+      {
+        "title": "Maison Dunand · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DAd8WPVyL-l/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/visits/bangkok-potong.webp",
+    "width": 960,
+    "height": 1200,
+    "alt": "A delicately presented course at POTONG, Bangkok",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "taipei-michelin-starred-dining",
+    "city": "Taipei",
+    "title": "Two Ways to Explore MICHELIN-Starred Dining in Taipei",
+    "description": "A closer look at the contrasting cuisines and settings of Circum and Chuan Ya.",
+    "intro": [
+      "Taipei's fine dining scene rewards looking past a familiar list of names. Two distinct restaurants in the archive offer a useful starting point for a visit centred on food."
+    ],
+    "sections": [
+      {
+        "heading": "Circum: a contemporary tasting menu",
+        "paragraphs": [
+          "Circum- uses the food traditions of Chinese communities overseas as a starting point for its creative cooking. Familiar flavours acquire new combinations through French techniques and the experience of migration; the result is more specific than a generic contemporary tasting menu.",
+          "Give the kitchen the whole evening and confirm the latest menu and dietary arrangements before visiting."
+        ],
+        "keys": [
+          "taipei-circum"
+        ],
+        "photo": {
+          "image": "/img/visits/taipei-circum.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "A small bowl garnished with chopped herbs at Circum in Taipei"
+        }
+      },
+      {
+        "heading": "Chuan Ya: Chinese cooking with an elegant setting",
+        "paragraphs": [
+          "Chuan Ya focuses on Sichuan cooking, with complex layers of seasoning rather than heat alone. Window-side seating and a mirrored ceiling create a polished setting for the meal.",
+          "Ask how the current menu expresses the traditions of the region, including the balance of spicy, aromatic and more delicate flavours, and confirm the format appropriate to your party."
+        ],
+        "keys": [
+          "taipei-chuan-ya"
+        ],
+        "photo": {
+          "image": "/img/visits/taipei-chuan-ya.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Window-side tables under a mirrored ceiling at Chuan Ya in Taipei"
+        }
+      }
+    ],
+    "closing": "Book both only if time permits. Meals will be more memorable when you have time to appreciate what is different between them.",
+    "sources": [
+      {
+        "title": "Circum- · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DCB9sWdSKHu/"
+      },
+      {
+        "title": "Chuan Ya · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DNGVwwmJfAt/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/visits/taipei-circum.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "A small bowl garnished with chopped herbs at Circum in Taipei",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "amber-mi-xun-michelin-green-stars",
+    "city": "Asia",
+    "title": "Amber and Mi Xun: Two Approaches to the MICHELIN Green Star",
+    "description": "A Hong Kong fine-dining table and a Chengdu tea house offer different perspectives on thoughtful sourcing and cuisine.",
+    "intro": [
+      "The Green Star recognises a restaurant's approach to more sustainable gastronomy. It is not a substitute for the quality of an individual meal, nor does it mean every awarded restaurant follows the same model."
+    ],
+    "sections": [
+      {
+        "heading": "Amber: a fine-dining kitchen reconsidering ingredients",
+        "paragraphs": [
+          "Amber's cooking has placed particular emphasis on ingredient choices and technique. The original meal coverage highlights distinctive flavours and precise presentation rather than simply the distinction.",
+          "Look at the current menu and the restaurant's own account of its practices to understand what is changing."
+        ],
+        "keys": [
+          "hong-kong-amber-the-landmark-mandarin-oriental"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Amber - The Landmark, Mandarin Oriental, Hong Kong"
+        }
+      },
+      {
+        "heading": "Mi Xun: the vegetarian table and Sichuan tradition",
+        "paragraphs": [
+          "The tea house offers a different culinary perspective, rooted in Chengdu and the possibilities of plant-based ingredients. Its scale and relationship with tea culture distinguish the experience from a grand European-style fine-dining room.",
+          "Current sourcing and menu details are worth exploring directly with the restaurant."
+        ],
+        "keys": [
+          "chengdu-mi-xun-teahouse-the-upper-house-chengdu"
+        ],
+        "photo": {
+          "image": "/img/visits/chengdu-mi-xun-teahouse-the-upper-house-chengdu.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Red lanterns and outdoor tables at Mi Xun Teahouse, Chengdu"
+        }
+      }
+    ],
+    "closing": "Treat the Green Star as an invitation to ask better questions about ingredients and practices, rather than as a guarantee that the two experiences will taste alike.",
+    "sources": [
+      {
+        "title": "Amber - The Landmark, Mandarin Oriental · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DJLIu6ThMVA/"
+      },
+      {
+        "title": "Mi Xun Teahouse - The Upper House Chengdu · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DZzPm_XShsZ/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/visits/chengdu-mi-xun-teahouse-the-upper-house-chengdu.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "Red lanterns and outdoor tables at Mi Xun Teahouse, Chengdu",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hong-kong-harbour-view-hotels",
+    "city": "Hong Kong",
+    "title": "Three Hotel Views Across Victoria Harbour",
+    "description": "A residential suite, a classic waterfront guest room and a contemporary Kowloon base provide different ways to watch Hong Kong.",
+    "intro": [
+      "A room with a Victoria Harbour view can turn the passing boats and changes in light into the rhythm of an entire stay. But position and room orientation make a considerable difference."
+    ],
+    "sections": [
+      {
+        "heading": "K11 ARTUS: a residence by the waterfront",
+        "paragraphs": [
+          "A living area in the residence makes the harbour a backdrop to more than sleep. This suits travellers who want time in their accommodation, especially if a longer visit makes residential amenities attractive."
+        ],
+        "keys": [
+          "hong-kong-k11-artus"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-k11-artus.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Genta in the living area of a K11 ARTUS residence"
+        }
+      },
+      {
+        "heading": "Kowloon Shangri-La: the classic waterfront outlook",
+        "paragraphs": [
+          "A broad window facing the harbour provides a traditional Hong Kong perspective from the Tsim Sha Tsui side. The location makes the waterfront promenade an easy addition to the morning before the city fills with light."
+        ],
+        "keys": [
+          "hong-kong-kowloon-shangri-la-hong-kong"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-kowloon-shangri-la-hong-kong.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Guest room overlooking Victoria Harbour at Kowloon Shangri-La"
+        }
+      },
+      {
+        "heading": "Mondrian: a more contemporary framing",
+        "paragraphs": [
+          "The seating beside a harbour-facing window gives the room a small area deliberately arranged for looking outside. It suits a trip that combines an energetic neighbourhood with a quieter place to watch the city after dark."
+        ],
+        "keys": [
+          "hong-kong-mondrian-hong-kong"
+        ],
+        "photo": {
+          "image": "/img/visits/hong-kong-mondrian-hong-kong.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Seating by the harbour-facing window at Mondrian Hong Kong"
+        }
+      }
+    ],
+    "closing": "All three require checking the view category. A harbour named in the hotel description is not necessarily the view from every room.",
+    "sources": [
+      {
+        "title": "K11 Artus · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DYNDv59CTyv/"
+      },
+      {
+        "title": "Kowloon, Shangri-La Hong Kong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DI83bVkpT2t/"
+      },
+      {
+        "title": "Mondrian Hong Kong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DJN5UZApKiN/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/hong-kong-k11-artus.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Genta in the living area of a K11 ARTUS residence",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "jakarta-luxury-staycations",
+    "city": "Jakarta",
+    "title": "Three Jakarta Hotels for an Unhurried Staycation",
+    "description": "Four Seasons, The St. Regis and The Langham offer distinct settings for a weekend without leaving the city.",
+    "intro": [
+      "For a Jakarta staycation, location means something different from a holiday abroad: the point is to change the rhythm of familiar surroundings. Choose a hotel where the room and public spaces invite you to spend time instead of constantly travelling across the city."
+    ],
+    "sections": [
+      {
+        "heading": "Four Seasons: an intimate all-suite retreat",
+        "paragraphs": [
+          "The residential scale of an all-suite hotel makes it appealing to guests looking for interiors worth spending an afternoon in. Consider the seating and separate living areas when selecting a suite, and build a meal into the evening rather than organising several journeys."
+        ],
+        "keys": [
+          "jakarta-four-seasons-jakarta"
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-four-seasons-jakarta.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "A richly coloured interior at Four Seasons Hotel Jakarta"
+        }
+      },
+      {
+        "heading": "The St. Regis: a more ceremonial city weekend",
+        "paragraphs": [
+          "Decorative interiors and the hotel's rituals make a stay feel like a deliberate occasion. The bar and dining spaces can give the weekend a shape without having to leave the hotel.",
+          "Allow enough time between arrival and dinner to enjoy the room."
+        ],
+        "keys": [
+          "jakarta-the-st-regis-jakarta"
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-the-st-regis-jakarta.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "The illuminated interior of The St. Regis Jakarta"
+        }
+      },
+      {
+        "heading": "The Langham: a skyline address in SCBD",
+        "paragraphs": [
+          "The hotel puts the city skyline and the life of the surrounding commercial district into view. It is a good option for a weekend that includes a dramatic urban outlook, a deliberate dinner and a late morning in the room rather than a busy sightseeing plan."
+        ],
+        "keys": [
+          "jakarta-the-langham-jakarta"
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-the-langham-jakarta.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "The tower and planted grounds at The Langham, Jakarta"
+        }
+      }
+    ],
+    "closing": "Make the reservation around your preferred room and the parts of the hotel you actually want to use.",
+    "sources": [
+      {
+        "title": "Four Seasons Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdrAMa0HyC6/"
+      },
+      {
+        "title": "The St. Regis Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cl2SMigKxg5/"
+      },
+      {
+        "title": "The Langham, Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cz0Br--LaxI/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/jakarta-the-st-regis-jakarta.webp",
+    "width": 960,
+    "height": 1200,
+    "alt": "The illuminated interior of The St. Regis Jakarta",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "macau-beyond-the-casinos",
+    "city": "Macau",
+    "title": "A Macau Stay Beyond the Casino Floor",
+    "description": "A waterfront retreat, garden-inspired grandeur and a private pool offer three ways to see a quieter Macau.",
+    "intro": [
+      "Macau is often described through its largest entertainment complexes. There is a different itinerary available if you give architecture, walking, dining and the private room more of your time."
+    ],
+    "sections": [
+      {
+        "heading": "Mandarin Oriental: the peninsula and waterfront",
+        "paragraphs": [
+          "This more composed city hotel provides a contrast to the intensity of Cotai. It makes an appealing starting point for exploring the older streets and waterfront, before returning to a room that feels removed from the busiest attractions."
+        ],
+        "keys": [
+          "macau-mandarin-oriental-macau"
+        ],
+        "photo": {
+          "image": "/img/visits/macau-mandarin-oriental-macau.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "A painted gold folding fan in the guest room at Mandarin Oriental, Macau"
+        }
+      },
+      {
+        "heading": "Grand Lisboa Palace: a resort built around spectacle and gardens",
+        "paragraphs": [
+          "The property's elaborate architectural language provides something to explore inside and outside without making gaming the focus of the trip. Look at the garden areas and dining options as part of planning a stay, rather than passing through the resort only on the way somewhere else."
+        ],
+        "keys": [
+          "macau-grand-lisboa-palace-resort"
+        ],
+        "photo": {
+          "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
+          "width": 1573,
+          "height": 2150,
+          "alt": "Formal gardens and the palace-inspired buildings at Grand Lisboa Palace, Macau"
+        }
+      },
+      {
+        "heading": "Banyan Tree: the private pool escape",
+        "paragraphs": [
+          "Selected accommodation brings a pool into the private suite experience, a striking contrast to the scale of the surrounding complex. That makes it particularly suitable for an itinerary with a long afternoon left deliberately free."
+        ],
+        "keys": [
+          "macau-banyan-tree-macau"
+        ],
+        "photo": {
+          "image": "/img/visits/macau-banyan-tree-macau.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "The pool terrace and exterior of Banyan Tree Macau"
+        }
+      }
+    ],
+    "closing": "Spend some time in the historic city as well as Cotai, and choose a hotel that makes the time between excursions feel like part of the holiday.",
+    "sources": [
+      {
+        "title": "Mandarin Oriental, Macau · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DKXPif4JVQB/"
+      },
+      {
+        "title": "Grand Lisboa Palace Resort · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DYHtfxXHwI2/"
+      },
+      {
+        "title": "Banyan Tree Macau · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DKFdns_zrDa/"
+      }
+    ],
+    "category": "City guide",
+    "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
+    "width": 1573,
+    "height": 2150,
+    "alt": "Formal gardens and the palace-inspired buildings at Grand Lisboa Palace, Macau",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "singapore-beyond-marina-bay",
+    "city": "Singapore",
+    "title": "Three Singapore Stays Beyond Marina Bay",
+    "description": "A former remittance house, a rainforest resort and a private Sentosa villa show three alternative versions of Singapore.",
+    "intro": [
+      "The familiar Marina Bay skyline is only one route through Singapore. These three places demonstrate what changes when the hotel is chosen around heritage, nature or a slower island holiday instead."
+    ],
+    "sections": [
+      {
+        "heading": "21 Carpenter: Chinatown and the river",
+        "paragraphs": [
+          "The hotel occupies a former remittance house, pairing the district's commercial heritage with contemporary interiors. It is particularly appealing for travellers who enjoy exploring small streets on foot and returning to a room with a recognisable architectural history."
+        ],
+        "keys": [
+          "singapore-21-carpenter-singapore"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-21-carpenter-singapore.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Warm timber panelling and colourful seating at 21 Carpenter Singapore"
+        }
+      },
+      {
+        "heading": "Mandai: a quieter morning among trees",
+        "paragraphs": [
+          "The resort makes the wildlife attractions and reservoir the centre of a different itinerary. It works particularly well when guests want time between excursions rather than crossing the island after each one.",
+          "Compare treehouse and room layouts according to your party."
+        ],
+        "keys": [
+          "singapore-mandai-rainforest-resort-by-banyan-tree"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore"
+        }
+      },
+      {
+        "heading": "Raffles Sentosa: the villa as a retreat",
+        "paragraphs": [
+          "A garden and private pool turn the island into a holiday of its own. The woodland setting is very different from staying in a tower downtown.",
+          "Keep one morning unplanned so the surroundings, rather than a list of attractions, set the pace."
+        ],
+        "keys": [
+          "singapore-raffles-sentosa-singapore"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
+          "width": 1400,
+          "height": 1867,
+          "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore"
+        }
+      }
+    ],
+    "closing": "Return to Marina Bay when you want to see the skyline, but do not let it determine every hotel decision.",
+    "sources": [
+      {
+        "title": "21 Carpenter Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C_0lcCnS5sd/"
+      },
+      {
+        "title": "Mandai Rainforest Resort by Banyan Tree · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DK_6Vtppslz/"
+      },
+      {
+        "title": "Raffles Sentosa Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DaGYx68n0y0/"
+      }
+    ],
+    "category": "City guide",
+    "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
+    "width": 1400,
+    "height": 1867,
+    "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bangkok-river-weekend-itinerary",
+    "city": "Bangkok",
+    "title": "A Slow Weekend Along Bangkok’s Chao Phraya",
+    "description": "Build a river-centred weekend around architecture, boat journeys and time at the hotel.",
+    "intro": [
+      "The Chao Phraya can become the organising principle of a Bangkok itinerary. Instead of crossing the city repeatedly, plan the hotel and a small number of destinations around the river itself."
+    ],
+    "sections": [
+      {
+        "heading": "Begin with an unhurried arrival",
+        "paragraphs": [
+          "If the hotel boat is available at your arrival time, approaching The Siam by river makes the transition from busy Bangkok to the hotel's art-filled interiors particularly memorable. Spend the afternoon exploring the atrium, antiques and the riverside pool, rather than arranging several stops elsewhere."
+        ],
+        "keys": [
+          "bangkok-the-siam"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-the-siam.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
+        }
+      },
+      {
+        "heading": "Spend an afternoon on the southern riverfront",
+        "paragraphs": [
+          "The layout of Four Seasons along Charoen Krung makes an attractive pause for a meal or a carefully planned hotel visit. Its courtyards and river-facing terraces are worth experiencing when time allows.",
+          "For non-residents, confirm which areas are open to dining guests."
+        ],
+        "keys": [
+          "bangkok-four-seasons-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-four-seasons-bangkok.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "The bronze wall and suspended sculpture above reception at Four Seasons Bangkok"
+        }
+      },
+      {
+        "heading": "Reserve time for the view itself",
+        "paragraphs": [
+          "Capella's river-facing rooms and outdoor spaces make the water the focus of a quieter part of the weekend. A room with a generous balcony is especially useful if you plan to relax rather than leave immediately after breakfast."
+        ],
+        "keys": [
+          "bangkok-capella-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-capella-bangkok.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers"
+        }
+      }
+    ],
+    "closing": "Book boats, dining and access in advance where necessary, and keep enough space in the itinerary for Bangkok's traffic, weather and the changing river.",
+    "sources": [
+      {
+        "title": "The Siam · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
+      },
+      {
+        "title": "Four Seasons Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DTz3BrqgQd5/"
+      },
+      {
+        "title": "Capella Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Dd8c9IwiBoc/"
+      }
+    ],
+    "category": "Itinerary",
+    "image": "/img/visits/bangkok-capella-bangkok.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "edinburgh-weekend-luxury-guide",
+    "city": "Edinburgh",
+    "title": "A Two-Night Edinburgh Weekend",
+    "description": "A compact city itinerary from Princes Street and the Old Town to a quiet evening in a grand hotel.",
+    "intro": [
+      "Edinburgh suits a weekend without a car. The Old and New Towns offer a remarkable concentration of architecture within walking distance, but the steep routes mean it pays to organise the days by neighbourhood."
+    ],
+    "sections": [
+      {
+        "heading": "Day one: arrive and explore the old city",
+        "paragraphs": [
+          "A stay at the Balmoral beside Waverley station makes it straightforward to leave luggage and explore the Royal Mile. Save a little afternoon daylight for Princes Street Gardens and the views towards the castle.",
+          "In the evening, a return to the hotel for dinner or whisky is a practical way to finish without another long walk."
+        ],
+        "keys": [
+          "edinburgh-the-balmoral"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-balmoral.webp",
+          "width": 1571,
+          "height": 2150,
+          "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral"
+        }
+      },
+      {
+        "heading": "Day two: the west end and a slower evening",
+        "paragraphs": [
+          "The Caledonian sits at the west end of Princes Street, well positioned for the Georgian streets of the New Town. Walk when the weather is kind and leave time for a meal in the hotel's historic public rooms or a castle-facing suite."
+        ],
+        "keys": [
+          "edinburgh-the-caledonian-edinburgh"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
+          "width": 1350,
+          "height": 1800,
+          "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light"
+        }
+      }
+    ],
+    "closing": "Choose one of the two as a base rather than changing hotels unnecessarily. Reserving the right room and one special dinner is enough to anchor the trip.",
+    "sources": [
+      {
+        "title": "The Balmoral · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgqNMgqiMw-/"
+      },
+      {
+        "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
+      }
+    ],
+    "category": "Itinerary",
+    "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
+    "width": 1350,
+    "height": 1800,
+    "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "kuala-lumpur-petronas-twin-towers-hotels",
+    "city": "Kuala Lumpur",
+    "title": "Three Hotels for a Petronas Twin Towers View",
+    "description": "Grand Hyatt, Traders and Four Seasons put the towers and KLCC Park into very different relationships with the room.",
+    "intro": [
+      "The Petronas Twin Towers are best appreciated from more than one distance. A hotel room with the right orientation gives a changing view of the architecture throughout the day."
+    ],
+    "sections": [
+      {
+        "heading": "Grand Hyatt: the towers at eye level",
+        "paragraphs": [
+          "The sky lobby introduces the landmark before reaching the room. A Tower View room offers broad windows and space to sit and watch the light change.",
+          "For a short break, the location makes exploring KLCC Park and returning to the hotel especially easy."
+        ],
+        "keys": [
+          "kuala-lumpur-grand-hyatt-kuala-lumpur"
+        ],
+        "photo": {
+          "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur"
+        }
+      },
+      {
+        "heading": "Traders: the green foreground",
+        "paragraphs": [
+          "The perspective across KLCC Park gives the twin towers greenery in the foreground and the city beyond. The view from SkyBar after dark is a useful reason to visit even if you are staying elsewhere.",
+          "For the room, specifically reserve the tower-facing category."
+        ],
+        "keys": [
+          "kuala-lumpur-traders-kuala-lumpur"
+        ],
+        "photo": {
+          "image": "/img/visits/kuala-lumpur-traders-kuala-lumpur.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "The Petronas Twin Towers seen through a window at Traders Hotel Kuala Lumpur"
+        }
+      },
+      {
+        "heading": "Four Seasons: the closest relationship with KLCC",
+        "paragraphs": [
+          "The hotel is beside the towers rather than across a wide green space. Park-facing rooms show the paths and trees below, while the immediate neighbourhood makes an evening walk an easy addition to dinner.",
+          "Compare exact room outlooks before assuming the towers will fit into your window."
+        ],
+        "keys": [
+          "kuala-lumpur-four-seasons-kuala-lumpur"
+        ],
+        "photo": {
+          "image": "/img/visits/kuala-lumpur-four-seasons-kuala-lumpur.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "A white bath beside the city-facing windows at Four Seasons Kuala Lumpur"
+        }
+      }
+    ],
+    "closing": "The most useful booking question is not 'does the hotel have a view?' but 'what will I actually see from the room I am reserving?'.",
+    "sources": [
+      {
+        "title": "Grand Hyatt Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DIWNlCDJkzd/"
+      },
+      {
+        "title": "Traders Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DIp9cFIpLO8/"
+      },
+      {
+        "title": "Four Seasons Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DIL7oDGJgvj/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/kuala-lumpur-four-seasons-kuala-lumpur.webp",
+    "width": 960,
+    "height": 1200,
+    "alt": "A white bath beside the city-facing windows at Four Seasons Kuala Lumpur",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hanoi-luxury-weekend",
+    "city": "Hanoi",
+    "title": "A Hanoi Weekend Between Theatre and Heritage",
+    "description": "Capella Hanoi and the Sofitel Legend Metropole provide two ways to spend a short visit near the Opera House.",
+    "intro": [
+      "Hanoi's older streets and French Quarter are especially rewarding at a slower pace. Both hotels in this comparison place the Opera House within a short city itinerary, while their interiors tell very different stories."
+    ],
+    "sections": [
+      {
+        "heading": "Capella: the city as theatre",
+        "paragraphs": [
+          "Rooms and suites take inspiration from the history of performance, with expressive colours, layered patterns and carefully collected objects. The intimate scale makes the hotel an attraction in itself.",
+          "Give yourself a little time to discover the public spaces before heading out for dinner."
+        ],
+        "keys": [
+          "hanoi-capella-hanoi"
+        ],
+        "photo": {
+          "image": "/img/visits/hanoi-capella-hanoi.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Red chairs and elaborate lighting in a dining room at Capella Hanoi"
+        }
+      },
+      {
+        "heading": "Metropole: the long history of a city address",
+        "paragraphs": [
+          "The original white façade and shutters introduce a hotel with deep connections to Hanoi. Choose the Heritage Wing if this history is at the centre of the trip, or compare the newer accommodation for a different emphasis.",
+          "Return from the streets for a quiet pool-side interval before an evening walk around the lake."
+        ],
+        "keys": [
+          "hanoi-sofitel-legend-metropole-hanoi"
+        ],
+        "photo": {
+          "image": "/img/visits/hanoi-sofitel-legend-metropole-hanoi.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "A lounge with dark wood, French doors and tall windows at the Sofitel Legend Metropole Hanoi"
+        }
+      }
+    ],
+    "closing": "Keep two nights for the city and one good dining reservation. A short Hanoi visit is more rewarding when the days have room to breathe.",
+    "sources": [
+      {
+        "title": "Capella Hanoi · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdhQ_Frn-54/"
+      },
+      {
+        "title": "Sofitel Legend Metropole Hanoi · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdZFzJyn9Ua/"
+      }
+    ],
+    "category": "Itinerary",
+    "image": "/img/visits/hanoi-capella-hanoi.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "Red chairs and elaborate lighting in a dining room at Capella Hanoi",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotel-bathtubs-worth-booking",
+    "city": "Across destinations",
+    "title": "Three Hotel Bathtubs Worth Looking For",
+    "description": "A forest-facing bath in Bali, an illuminated Bangkok bathroom and a marble bathroom above Jakarta.",
+    "intro": [
+      "A photograph of a beautiful bath can tell you surprisingly little unless you know the room it belongs to. These three examples highlight very different reasons to make a bathroom part of your choice of accommodation."
+    ],
+    "sections": [
+      {
+        "heading": "Buahan: bathing with the forest in view",
+        "paragraphs": [
+          "The open-air architecture means the forest is part of the environment of the bale as well as the view beyond it. The bath sits within that connection to nature.",
+          "A stay here is best suited to guests who are comfortable with an open design and the sounds of the surrounding landscape."
+        ],
+        "keys": [
+          "bali-buahan-a-banyan-tree-escape-bali"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-buahan-a-banyan-tree-escape-bali.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Open-air bath looking into the forest at Buahan, a Banyan Tree Escape, Bali"
+        }
+      },
+      {
+        "heading": "W Bangkok: an expressive urban bathroom",
+        "paragraphs": [
+          "The freestanding bath and illuminated vanity show how a bathroom can be part of a bold modern room rather than a purely functional enclosed space. The layout should still be checked if sharing with another guest."
+        ],
+        "keys": [
+          "bangkok-w-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-w-bangkok.webp",
+          "width": 525,
+          "height": 750,
+          "alt": "Freestanding bath and illuminated vanity at W Bangkok"
+        }
+      },
+      {
+        "heading": "The Westin Jakarta: bathing above the city",
+        "paragraphs": [
+          "Marble, a chandelier and a generously arranged tub give the bathroom a particularly ceremonial quality. Upstairs in a high-rise setting, the appeal is a retreat from the busy streets below.",
+          "Check photographs of the precise room layout if these features matter to your stay."
+        ],
+        "keys": [
+          "jakarta-the-westin-jakarta"
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-the-westin-jakarta.webp",
+          "width": 525,
+          "height": 750,
+          "alt": "Marble bathroom with a chandelier and a bathtub at The Westin Jakarta"
+        }
+      }
+    ],
+    "closing": "Treat these as room-specific details, not standards that every room at a property will necessarily share.",
+    "sources": [
+      {
+        "title": "Buahan, A Banyan Tree Escape - Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cz3Ckyir5e_/"
+      },
+      {
+        "title": "W Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CyNITuqrmAq/"
+      },
+      {
+        "title": "The Westin Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CyaKl9SL74Z/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/bali-buahan-a-banyan-tree-escape-bali.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Open-air bath looking into the forest at Buahan, a Banyan Tree Escape, Bali",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotel-pools-worth-a-slow-afternoon",
+    "city": "Across destinations",
+    "title": "Three Pools Worth Planning an Afternoon Around",
+    "description": "From a private Uluwatu pool to an infinity edge in Ubud and a city pool over Bangkok's park.",
+    "intro": [
+      "A pool is often presented as one small amenity on a hotel page. But a particularly thoughtful pool changes the way an entire afternoon is spent, especially when its relationship with the surroundings is as interesting as the water."
+    ],
+    "sections": [
+      {
+        "heading": "Nour Villas: private time above the trees",
+        "paragraphs": [
+          "The private pool in the Uluwatu villa makes swimming an intimate part of the accommodation. Its elevated position and horizon-focused arrangement pair well with a quiet day that does not require leaving the villa between meals."
+        ],
+        "keys": [
+          "bali-nour-villas-uluwatu"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-nour-villas-uluwatu.webp",
+          "width": 1080,
+          "height": 1440,
+          "alt": "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali"
+        }
+      },
+      {
+        "heading": "The Westin Ubud: an infinity edge against the forest",
+        "paragraphs": [
+          "The shape of the pool follows a view into tropical woodland, making the greenery an active part of the experience. Rather than arriving for a quick photograph, leave time for swimming and a long pause by the water."
+        ],
+        "keys": [
+          "bali-the-westin-resort-ubud-bali"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-the-westin-resort-ubud-bali.webp",
+          "width": 629,
+          "height": 690,
+          "alt": "Infinity pool looking onto tropical woodland at The Westin Resort and Spa Ubud Bali"
+        }
+      },
+      {
+        "heading": "SO/ Bangkok: the park below the pool",
+        "paragraphs": [
+          "The elevated pool looks over Lumphini Park towards the city skyline, a rare contrast of water, trees and towers in the same composition. It is especially appealing to return here after exploring Bangkok on foot."
+        ],
+        "keys": [
+          "bangkok-so-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-so-bangkok.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "View over the park and city skyline from the pool at SO/ Bangkok"
+        }
+      }
+    ],
+    "closing": "Check pool access, maintenance and opening hours before booking, particularly when swimming is the reason for the stay.",
+    "sources": [
+      {
+        "title": "Nour Villas Uluwatu · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DS1pKwykZi5/"
+      },
+      {
+        "title": "The Westin Resort Ubud, Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C4VPYeZrmf7/"
+      },
+      {
+        "title": "SO/ Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CxKH_yhLg_M/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/bali-nour-villas-uluwatu.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotel-breakfasts-with-a-view",
+    "city": "Across destinations",
+    "title": "Three Hotel Breakfasts With a View",
+    "description": "A Paris rooftop, an Ubud valley and Tokyo Tower provide three ways to enjoy the first meal of the day.",
+    "intro": [
+      "Breakfast is one of the easiest parts of a travel day to underestimate. A room or table with a remarkable outlook can make it worth reserving the first hour rather than immediately heading out."
+    ],
+    "sections": [
+      {
+        "heading": "La Demeure Montaigne: a Paris morning above the rooftops",
+        "paragraphs": [
+          "The original photograph shows a table with coffee, pastries and fruit near a balcony framing the Eiffel Tower. This view belongs to a particular outlook, not every room.",
+          "Ask about both the room and breakfast arrangements if recreating the experience is important."
+        ],
+        "keys": [
+          "paris-hotel-demeure-montaigne"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-hotel-demeure-montaigne.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Genta at breakfast with a view across the rooftops to the Eiffel Tower at La Demeure Montaigne"
+        }
+      },
+      {
+        "heading": "Mandapa: breakfast over the valley",
+        "paragraphs": [
+          "The valley and its green slopes are especially compelling in the earlier light. Make the first meal a chance to spend time outdoors and take in the setting rather than rushing straight off to Ubud."
+        ],
+        "keys": [
+          "bali-mandapa-a-ritz-carlton-reserve"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+        }
+      },
+      {
+        "heading": "The Tokyo EDITION: breakfast with Tokyo Tower",
+        "paragraphs": [
+          "The Blue Room breakfast photographed in the archive captures a striking view of Tokyo Tower. The experience depends on table placement and conditions on the day.",
+          "Ask about availability and whether your reservation includes breakfast before you arrive."
+        ],
+        "keys": [
+          "tokyo-the-tokyo-edition-toranomon"
+        ],
+        "photo": {
+          "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
+          "width": 1400,
+          "height": 1867,
+          "alt": "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon"
+        }
+      }
+    ],
+    "closing": "Choose the breakfast for the place and view as much as the food, and leave time to enjoy it.",
+    "sources": [
+      {
+        "title": "Hôtel Demeure Montaigne · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DhLjpWVn-DN/"
+      },
+      {
+        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+      },
+      {
+        "title": "The Tokyo EDITION, Toranomon · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cyz2PKuLsko/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
+    "width": 1400,
+    "height": 1867,
+    "alt": "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotel-club-lounges-travel",
+    "city": "Across destinations",
+    "title": "Three Hotel Lounges That Change the Rhythm of a Stay",
+    "description": "A high-floor Taipei club, a Jimbaran lounge and a classic Jakarta address for a considered hotel day.",
+    "intro": [
+      "A lounge is useful when it offers more than an occasional drink. The right access can provide a quiet breakfast, a pause between appointments and an easy place to return in the evening."
+    ],
+    "sections": [
+      {
+        "heading": "Horizon Club: Taipei from above",
+        "paragraphs": [
+          "The elevated room provides a broad view of the city from a comparatively intimate space. For guests with access, it is especially useful between a day exploring Taipei and a later dinner.",
+          "Ask about the precise access and service times for your room."
+        ],
+        "keys": [
+          "taipei-horizon-club-shangri-la-far-eastern-taipei"
+        ],
+        "photo": {
+          "image": "/img/visits/taipei-horizon-club-shangri-la-far-eastern-taipei.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Genta looking towards Taipei 101 from the Horizon Club at Shangri-La Taipei"
+        }
+      },
+      {
+        "heading": "Club InterContinental: the rhythm of a resort day",
+        "paragraphs": [
+          "Breakfast, afternoon tea and evening drinks can create distinct intervals in a Jimbaran holiday. The club pool also gives eligible guests an additional quieter space.",
+          "The value of access depends on how much of the day you actually plan to spend at the resort."
+        ],
+        "keys": [
+          "bali-intercontinental-club-intercontinental-bali-resort"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-intercontinental-club-intercontinental-bali-resort.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Noodles, greens and wontons served on ornate porcelain at Club InterContinental Bali"
+        }
+      },
+      {
+        "heading": "Writers Bar: a different kind of lounge occasion",
+        "paragraphs": [
+          "This is a hotel bar rather than an included executive club, an important distinction when comparing experiences. The decorative setting makes it appealing for a separate drink or appointment, even when the rest of the afternoon is spent elsewhere."
+        ],
+        "keys": [
+          "jakarta-writers-bar-raffles-jakarta"
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-writers-bar-raffles-jakarta.webp",
+          "width": 525,
+          "height": 750,
+          "alt": "Illuminated blue floral display beneath the sign at The Writers Bar, Raffles Jakarta"
+        }
+      }
+    ],
+    "closing": "Check what is included in your particular booking. A club package and a separately charged hotel bar should never be treated as the same product.",
+    "sources": [
+      {
+        "title": "Horizon Club - Shangri-La Far Eastern, Taipei · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DCCEgNRxUtM/"
+      },
+      {
+        "title": "InterContinental Club - InterContinental Bali Resort · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DEkj44tyb-Z/"
+      },
+      {
+        "title": "Writers Bar - Raffles Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C0whsp3Bavx/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/taipei-horizon-club-shangri-la-far-eastern-taipei.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Genta looking towards Taipei 101 from the Horizon Club at Shangri-La Taipei",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotels-worth-staying-in-all-day",
+    "city": "Across destinations",
+    "title": "Three Hotels Worth Staying In All Day",
+    "description": "An inland Bali retreat, a Singapore garden hotel and a Bangkok riverside retreat for a slower kind of travel.",
+    "intro": [
+      "Sometimes the best itinerary for a hotel is deliberately short. The opportunity to use its rooms, pool, restaurants and outdoor spaces can be the reason for the trip."
+    ],
+    "sections": [
+      {
+        "heading": "Mandapa: reserve time for the valley",
+        "paragraphs": [
+          "Walking the pathways, pausing by the river and returning to the villa make a full day coherent without driving between attractions. The resort's relationship with the greenery is especially interesting as the light and weather change."
+        ],
+        "keys": [
+          "bali-mandapa-a-ritz-carlton-reserve"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+        }
+      },
+      {
+        "heading": "The Singapore EDITION: an indoor and outdoor garden",
+        "paragraphs": [
+          "The sweeping staircase and planted courtyard give a city property a more leisurely sequence of spaces. A pool high above the greenery and the bar areas provide natural pauses between the morning and evening."
+        ],
+        "keys": [
+          "singapore-the-singapore-edition"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-the-singapore-edition.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Curved staircase with illuminated steps at The Singapore EDITION"
+        }
+      },
+      {
+        "heading": "Capella Bangkok: watching life on the river",
+        "paragraphs": [
+          "A river-facing room makes the Chao Phraya a constantly changing presence rather than a backdrop to a brief photograph. Plan an afternoon for the pool or wellness areas and leave the evening unhurried."
+        ],
+        "keys": [
+          "bangkok-capella-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-capella-bangkok.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers"
+        }
+      }
+    ],
+    "closing": "Before booking an all-day stay, make sure the facilities that matter will be available to you on those dates.",
+    "sources": [
+      {
+        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+      },
+      {
+        "title": "The Singapore EDITION · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C2uDQE-LVsg/"
+      },
+      {
+        "title": "Capella Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Dd8c9IwiBoc/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/singapore-the-singapore-edition.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Curved staircase with illuminated steps at The Singapore EDITION",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "hotel-rooms-with-extraordinary-views",
+    "city": "Across destinations",
+    "title": "Three Rooms With Views Worth Reserving Specifically",
+    "description": "A Bangkok park-facing seat, a castle-view Edinburgh suite and a Kuala Lumpur tower-facing room.",
+    "intro": [
+      "A hotel can have an extraordinary setting without every room sharing it. The archive records three room experiences where the window itself became a reason to slow down."
+    ],
+    "sections": [
+      {
+        "heading": "Dusit Thani: the park at your feet",
+        "paragraphs": [
+          "A window seat looking across Lumphini Park brings the green canopy much closer than the skyline. It makes a pleasant place to pause before or after travelling around the city.",
+          "Check the exact park-facing room type rather than assuming the layout will be identical."
+        ],
+        "keys": [
+          "bangkok-dusit-thani-bangkok"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
+          "width": 720,
+          "height": 900,
+          "alt": "Dusit Thani Bangkok, Bangkok"
+        }
+      },
+      {
+        "heading": "The Balmoral: a room within Edinburgh’s architectural drama",
+        "paragraphs": [
+          "A Castle View category gives the historic city a constant presence. The Family Castle View Suite also offers an arrangement suited to a group travelling together, although the number of bedrooms and window position depend on the specific booking."
+        ],
+        "keys": [
+          "edinburgh-the-balmoral"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-balmoral.webp",
+          "width": 1571,
+          "height": 2150,
+          "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral"
+        }
+      },
+      {
+        "heading": "Grand Hyatt: a direct view of the twin towers",
+        "paragraphs": [
+          "The towers appear almost at eye level from particular parts of the hotel. Reserve a confirmed Tower View room if the landmark is central to your trip, and plan to see it in both daylight and the evening."
+        ],
+        "keys": [
+          "kuala-lumpur-grand-hyatt-kuala-lumpur"
+        ],
+        "photo": {
+          "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur"
+        }
+      }
+    ],
+    "closing": "Ask directly about room orientation, floor and window arrangement. The extra spend only makes sense if you will actually enjoy the view.",
+    "sources": [
+      {
+        "title": "Dusit Thani Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DLaYv4IpnTk/"
+      },
+      {
+        "title": "The Balmoral · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgqNMgqiMw-/"
+      },
+      {
+        "title": "Grand Hyatt Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DIWNlCDJkzd/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "Dusit Thani Bangkok, Bangkok",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "paris-dining-rooms-worth-booking",
+    "city": "Paris",
+    "title": "Three Beautiful Dining Rooms in Paris",
+    "description": "From Plaza Athénée's gilded room to the Art Deco intimacy of Don Juan II and Il Carpaccio's conservatory.",
+    "intro": [
+      "Part of the pleasure of dining in Paris is stepping into a room whose architecture changes the way lunch or dinner feels. These three settings show how different the city can be even at the same table height."
+    ],
+    "sections": [
+      {
+        "heading": "La Grande Table: daylight and chandeliers",
+        "paragraphs": [
+          "The ornate gilded room is especially striking at lunch, when daylight adds movement to the crystals overhead. The setting provides a grand frame for French culinary references.",
+          "Check the restaurant's latest name, concept and service arrangements before making a reservation."
+        ],
+        "keys": [
+          "paris-la-grande-table-plaza-athenee"
+        ],
+        "photo": {
+          "image": "/img/dining.webp",
+          "width": 1080,
+          "height": 1920,
+          "alt": "The gilded dining room at La Grande Table, Hôtel Plaza Athénée, Paris"
+        }
+      },
+      {
+        "heading": "Don Juan II: a dining room that moves through Paris",
+        "paragraphs": [
+          "Art Deco woodwork and table settings create an intimate interior while the city passes outside the windows. The changing river view becomes an additional course of sorts.",
+          "Board with time to spare, and confirm the departure point and the current cruise details."
+        ],
+        "keys": [
+          "paris-don-juan-ii"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-don-juan-ii.webp",
+          "width": 1080,
+          "height": 1440,
+          "alt": "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris"
+        }
+      },
+      {
+        "heading": "Il Carpaccio: a winter garden in the city",
+        "paragraphs": [
+          "Mother-of-pearl surrounds the approach to a bright conservatory-style restaurant. The space lends a different atmosphere to the Italian cooking, particularly when the contrast with the rest of the hotel is considered."
+        ],
+        "keys": [
+          "paris-il-carpaccio-raffles-le-royal-monceau-paris"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-il-carpaccio-raffles-le-royal-monceau-paris.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "A plate of carpaccio with shaved truffles at Il Carpaccio, Le Royal Monceau, Paris"
+        }
+      }
+    ],
+    "closing": "Reserve the cuisine you want first, then choose daylight or evening according to the character of the room.",
+    "sources": [
+      {
+        "title": "La Grande Table - Plaza Athénée · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhH-E6fyK7e/"
+      },
+      {
+        "title": "Don Juan II · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhTCZa-oHl3/"
+      },
+      {
+        "title": "Il Carpaccio - Raffles Le Royal Monceau Paris · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhGnEf-ST8F/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/dining.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "The gilded dining room at La Grande Table, Hôtel Plaza Athénée, Paris",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "singapore-celebration-hotels",
+    "city": "Singapore",
+    "title": "Three Singapore Hotels for a Special Celebration",
+    "description": "Heritage at Raffles Singapore, private villas on Sentosa and a contemporary EDITION setting.",
+    "intro": [
+      "A celebration does not have to mean the largest suite or the most elaborate package. Think about whether the occasion is built around a shared dinner, a private afternoon or the theatre of arriving somewhere memorable."
+    ],
+    "sections": [
+      {
+        "heading": "Raffles Singapore: a ceremonial city address",
+        "paragraphs": [
+          "The courtyards, white arcades and historic public rooms lend the hotel a recognisable sense of occasion. A meal or drink can become a central part of the day without requiring guests to organise an entire programme.",
+          "Advance reservations are useful for the hotel's most sought-after experiences."
+        ],
+        "keys": [
+          "singapore-raffles-singapore"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-raffles-singapore.webp",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Genta on the palm-lined verandah at Raffles Singapore"
+        }
+      },
+      {
+        "heading": "Raffles Sentosa: celebrate in privacy",
+        "paragraphs": [
+          "The landscaped private pool villas make a gathering or a couples' holiday feel more secluded. For friends or family, compare layouts and the availability of connecting arrangements directly with the hotel."
+        ],
+        "keys": [
+          "singapore-raffles-sentosa-singapore"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
+          "width": 1400,
+          "height": 1867,
+          "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore"
+        }
+      },
+      {
+        "heading": "The Singapore EDITION: a contemporary evening",
+        "paragraphs": [
+          "The sculptural staircase, greenery and intimate bar settings give a celebration a modern visual language. Its city location works well when guests are combining a hotel stay with Orchard Road and an evening elsewhere."
+        ],
+        "keys": [
+          "singapore-the-singapore-edition"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-the-singapore-edition.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Curved staircase with illuminated steps at The Singapore EDITION"
+        }
+      }
+    ],
+    "closing": "Choose the kind of time you want to share, and ask the hotel what can be arranged before assuming special touches are included.",
+    "sources": [
+      {
+        "title": "Raffles Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C0QHsZwBY0l/"
+      },
+      {
+        "title": "Raffles Sentosa Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DaGYx68n0y0/"
+      },
+      {
+        "title": "The Singapore EDITION · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C2uDQE-LVsg/"
+      }
+    ],
+    "category": "Hotels",
+    "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
+    "width": 1400,
+    "height": 1867,
+    "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "bali-special-occasion-restaurants",
+    "city": "Bali",
+    "title": "Four Bali Tables for a Special Evening",
+    "description": "Italian cooking, Indonesian ingredients, an elegant tasting menu and an intimate cave dinner offer four different kinds of occasion.",
+    "intro": [
+      "A special dinner in Bali can take place anywhere from the busy streets of Seminyak to a secluded resort. What matters is the cooking and setting that best fit your reason for going out."
+    ],
+    "sections": [
+      {
+        "heading": "MAURI: modern Italian cooking in Seminyak",
+        "paragraphs": [
+          "The archive records an evening rooted in Puglia, from little introductory bites to meticulously plated sweet courses. It is a strong option when the focus is the cooking rather than a sunset elsewhere, and the intimate setting makes the menu the centre of the evening."
+        ],
+        "keys": [
+          "bali-mauri"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mauri.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Mango sorbet with diced fruit at MAURI in Seminyak"
+        }
+      },
+      {
+        "heading": "Syrco BASÈ: ingredients and the producers behind them",
+        "paragraphs": [
+          "The Ubud restaurant's garden and its relationship with Indonesian producers are integral to its identity. The archive highlights how a single crop can become the focus of a dish.",
+          "Compare the different dining formats before choosing how closely you want to see the kitchen at work."
+        ],
+        "keys": [
+          "bali-syrco-base"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-syrco-base.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Wooden beams, curtains and tables in the dining room at Syrco Base in Ubud"
+        }
+      },
+      {
+        "heading": "Apéritif: the pleasure of a tasting menu",
+        "paragraphs": [
+          "A 1920s-inspired dining room and a cocktail before dinner give the evening a particular rhythm. The menu brings together European techniques and Indonesian influences.",
+          "Leave time to enjoy the approach and the opening of the meal as well as the dishes."
+        ],
+        "keys": [
+          "bali-aperitif-restaurant-viceroy-bali"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-aperitif-restaurant-viceroy-bali.webp",
+          "width": 629,
+          "height": 750,
+          "alt": "Delicately plated beef course on dark tableware at Apéritif Restaurant, Viceroy Bali"
+        }
+      },
+      {
+        "heading": "Secret Cave: a dinner for one party",
+        "paragraphs": [
+          "The rough rock walls and candlelight make the setting remarkable for an intimate occasion. As this is a specially arranged resort experience rather than an ordinary restaurant booking, contact the hotel about the menu, privacy, accessibility and availability."
+        ],
+        "keys": [
+          "bali-secret-cave-dinner-raffles-bali"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-secret-cave-dinner-raffles-bali.webp",
+          "width": 600,
+          "height": 750,
+          "alt": "Dessert with delicate sugar curves and red flowers at the Secret Cave Dinner, Raffles Bali"
+        }
+      }
+    ],
+    "closing": "Reserve the setting and the kind of cooking that genuinely suit the occasion. The photographed dishes illustrate earlier visits, rather than guaranteed future menus.",
+    "sources": [
+      {
+        "title": "Mauri · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/Dak6mwUyR6K/"
+      },
+      {
+        "title": "Syrco BASÈ · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DEiFAndyY19/"
+      },
+      {
+        "title": "Apéritif Restaurant - Viceroy Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DEfhYd0S3le/"
+      },
+      {
+        "title": "Secret Cave Dinner - Raffles Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/CzlvvoarZk8/"
+      }
+    ],
+    "category": "Dining",
+    "image": "/img/visits/bali-mauri.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Mango sorbet with diced fruit at MAURI in Seminyak",
+    "date": "2026-12-27"
+  },
+  {
+    "slug": "lessons-in-hospitality-from-sourmimosa",
+    "city": "Across destinations",
+    "title": "What a Year of Luxury Travel Teaches About Hospitality",
+    "description": "Four lessons from hotel architecture, thoughtful private space, a table and the relationship between a property and its surroundings.",
+    "intro": [
+      "A year of photographing hotels and restaurants is not only a collection of beautiful rooms. Looking back through the archive reveals recurring qualities that make hospitality more meaningful: attention, a sense of place, time and the freedom to enjoy a visit in one's own way."
+    ],
+    "sections": [
+      {
+        "heading": "A sense of place is more powerful than decoration alone",
+        "paragraphs": [
+          "At The Siam, the antiques, architecture and tropical planting belong together. They give the hotel a coherent character that a traveller can discover gradually.",
+          "Good design encourages a person to notice their surroundings rather than simply pass through them."
+        ],
+        "keys": [
+          "bangkok-the-siam"
+        ],
+        "photo": {
+          "image": "/img/visits/bangkok-the-siam.webp",
+          "width": 960,
+          "height": 1200,
+          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
+        }
+      },
+      {
+        "heading": "Privacy is sometimes the most useful luxury",
+        "paragraphs": [
+          "The separate sitting area of the Robert Louis Stevenson Suite changes the possibilities of a stay. A room that supports the way people actually spend time together can matter as much as a view or an elaborate finish."
+        ],
+        "keys": [
+          "edinburgh-the-caledonian-edinburgh"
+        ],
+        "photo": {
+          "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
+          "width": 1350,
+          "height": 1800,
+          "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light"
+        }
+      },
+      {
+        "heading": "Service can make precision feel effortless",
+        "paragraphs": [
+          "An intimate room and a careful progression of courses offer a lesson in restraint. Attention need not be formal or imposing.",
+          "Hospitality works best when conversation and the actual pleasure of being at the table are left room to unfold."
+        ],
+        "keys": [
+          "paris-comice"
+        ],
+        "photo": {
+          "image": "/img/visits/paris-comice.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris"
+        }
+      },
+      {
+        "heading": "The most memorable detail may be outside the room",
+        "paragraphs": [
+          "Mandapa's valley, the changing light on the greenery and the design that connects the interiors to the landscape remind guests why they travelled in the first place. The hotel is most successful when it makes that place easier to appreciate."
+        ],
+        "keys": [
+          "bali-mandapa-a-ritz-carlton-reserve"
+        ],
+        "photo": {
+          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+        }
+      }
+    ],
+    "closing": "The best luxury experiences give travellers something more useful than a perfect photograph: the space, attention and freedom to experience a place at their own pace.",
+    "sources": [
+      {
+        "title": "The Siam · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
+      },
+      {
+        "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
+      },
+      {
+        "title": "Comice · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhM6o3ASvW_/"
+      },
+      {
+        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+      }
+    ],
+    "category": "Travel notes",
+    "image": "/img/visits/paris-comice.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris",
+    "date": "2026-12-27"
   }
 ]

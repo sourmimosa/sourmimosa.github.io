@@ -19,8 +19,8 @@ module.exports=({read,write,out,url,rows,escape})=>{
  const label=p=>'<span class="tag j-kicker">'+e(p.city)+' &nbsp; / &nbsp; '+e(p.category)+'</span>'
  const image=(p,first=false)=>'<figure><img src="'+e(p.image)+'" alt="'+e(p.alt)+'" width="'+p.width+'" height="'+p.height+'" decoding="async" '+(first?'fetchpriority="high"':'loading="lazy"')+'></figure>'
  const tile=(p,tag='h2')=>'<a class="j-card" href="'+path(p)+'">'+image(p)+label(p)+'<'+tag+'>'+e(p.title)+'</'+tag+'></a>'
- // A stable date sort preserves the editor's order for posts published on the same day.
- const latest=[...posts].sort((a,b)=>b.date.localeCompare(a.date))
+ // The Journal lead and initial index follow the handpicked editorial order.
+ const latest=[...posts]
  const shelf=posts.slice(0,3)
  const grid='<section class="j-shelf" aria-labelledby="journal-home"><div class="bar"><h2 id="journal-home">The <i>Journal</i></h2><a class="link" href="/journal/">All articles</a></div><div class="j-grid">'+shelf.map(p=>tile(p,'h3')).join('')+'</div></section>'
  assert(home.includes('<section id="films"'))
@@ -37,7 +37,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
      const token='"'+field+'" content="'; assert(html.includes(token),field)
      html=html.replace(new RegExp('("'+field+'" content=")[^"]*'),(_,s)=>s+e(value))
    }
-   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=1"><script defer src="/journal-index.js?v=1"></script></head>')
+   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=1"><script defer src="/journal-index.js?v=2"></script></head>')
    assert(html.split('<h1').length===2&&html.includes('href="'+canonical+'"'))
    write(route.slice(1)+'index.html',html);pages.push(route)
  }
@@ -64,7 +64,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
        <input type="search" id="journal-query" aria-label="Search articles or places" placeholder="Search articles or places" autocomplete="off" maxlength="140">
      </label>
      <select id="journal-tag" aria-label="Filter by tag"><option value="">All tags</option>${options}</select>
-     <select id="journal-sort" aria-label="Sort articles"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A to Z</option><option value="group">Group by tag</option></select>
+     <select id="journal-sort" aria-label="Sort articles"><option value="editorial">Editor’s picks</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A to Z</option><option value="group">Group by tag</option></select>
    </div>
    <div class="j-edition">${cards[0]}<div class="j-grid">${cards.slice(1,4).join('')}</div></div>
    <div class="j-list-head"${cards.length<5?' hidden':''}>
