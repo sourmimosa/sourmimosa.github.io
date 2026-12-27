@@ -170,7 +170,13 @@
     ],
     "keys": [
      "bangkok-the-siam"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/siam-atrium.webp",
+     "width": 960,
+     "height": 1280,
+     "alt": "The glass roof above the palm-filled atrium at The Siam"
+    }
    },
    {
     "heading": "Mandarin Oriental, for tea with a little theatre",
@@ -181,7 +187,13 @@
     ],
     "keys": [
      "bangkok-mandarin-oriental-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-mandarin-oriental-bangkok.webp",
+     "width": 720,
+     "height": 900,
+     "alt": "White orchids between the twin staircases of the Authors’ Lounge at Mandarin Oriental, Bangkok"
+    }
    },
    {
     "heading": "Capella, for a balcony in the rain",
@@ -192,14 +204,28 @@
     ],
     "keys": [
      "bangkok-capella-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-capella-bangkok.webp",
+     "width": 720,
+     "height": 900,
+     "alt": "The lounge at Capella Bangkok overlooking the river"
+    }
    }
   ],
   "closing": "For a short stay, pair a balcony at Capella with a reservation for tea at the Oriental. If you have two whole days with an empty diary, take the boat to The Siam. Give yourself time to stop on the way to the pool.",
   "sources": [
    {
-    "title": "MICHELIN Guide Thailand 2026",
-    "url": "https://guide.michelin.com/th/en/article/travel/all-the-key-hotels-thailand-michelin-guide"
+    "title": "The Siam · @sourmimosa",
+    "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
+   },
+   {
+    "title": "Mandarin Oriental, Bangkok · @sourmimosa",
+    "url": "https://www.instagram.com/p/DeFMeIYiNVM/"
+   },
+   {
+    "title": "Capella Bangkok · @sourmimosa",
+    "url": "https://www.instagram.com/p/Dd8c9IwiBoc/"
    },
    {
     "title": "The Siam’s riverside villas",

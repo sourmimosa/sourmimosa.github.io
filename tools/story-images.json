@@ -29,6 +29,11 @@
   900,
   "Nirjhara, Bali"
  ],
+ "bali-nour-villas-uluwatu": [
+  1080,
+  1440,
+  "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali"
+ ],
  "bali-the-apurva-kempinski": [
   720,
   900,
@@ -474,10 +479,90 @@
   900,
   "Jade Dragon - Morpheus City of Dreams, Macau"
  ],
+ "paris-anne-le-pavillon-de-la-reine": [
+  1080,
+  1440,
+  "Sauce poured beside a dome-shaped dessert at Anne, Le Pavillon de la Reine, Paris"
+ ],
+ "paris-don-juan-ii": [
+  1080,
+  1440,
+  "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris"
+ ],
  "paris-hotel-demeure-montaigne": [
   1200,
   1500,
   "Genta at breakfast with a view across the rooftops to the Eiffel Tower at La Demeure Montaigne"
+ ],
+ "paris-hotel-san-regis": [
+  1080,
+  1440,
+  "Floral wallpaper above a bed at Hôtel San Régis in Paris"
+ ],
+ "paris-il-carpaccio-raffles-le-royal-monceau-paris": [
+  1200,
+  1500,
+  "A plate of carpaccio with shaved truffles at Il Carpaccio, Le Royal Monceau, Paris"
+ ],
+ "paris-ortensia": [
+  1080,
+  1440,
+  "Three MICHELIN plaques among the ivy at Ōrtensia in Paris"
+ ],
+ "paris-pantagruel": [
+  1080,
+  1440,
+  "The hanging sign and lantern outside Pantagruel in Paris"
+ ],
+ "paris-pavillon-de-la-reine": [
+  1200,
+  1600,
+  "The vine-covered courtyard entrance to Le Pavillon de la Reine in Paris"
+ ],
+ "paris-plaza-athenee": [
+  1080,
+  1440,
+  "Two red bears in miniature chairs beside a Christmas tree at Hôtel Plaza Athénée in Paris"
+ ],
+ "paris-sofitel-paris-le-faubourg": [
+  1200,
+  1500,
+  "White gowns beneath a chandelier in the glass-roofed lobby of Sofitel Paris Le Faubourg"
+ ],
+ "san-francisco-four-seasons-san-francisco-at-embarcadero": [
+  1062,
+  1440,
+  "Genta reading beside a window overlooking downtown San Francisco at Four Seasons Embarcadero"
+ ],
+ "san-francisco-orafo-four-seasons-san-francisco-at-embarcadero": [
+  1080,
+  1440,
+  "The dining room at Orafo at Four Seasons Hotel San Francisco at Embarcadero"
+ ],
+ "san-francisco-ritz-carlton-club-the-ritz-carlton-half-moon-bay": [
+  1080,
+  1440,
+  "A fireplace and mirrored partition in the Club Lounge at The Ritz-Carlton, Half Moon Bay"
+ ],
+ "san-francisco-the-lounge-the-ritz-carlton-san-francisco": [
+  1080,
+  1440,
+  "Afternoon tea by the window at The Lounge, The Ritz-Carlton, San Francisco"
+ ],
+ "san-francisco-the-ritz-carlton-half-moon-bay": [
+  1080,
+  1440,
+  "A table overlooking the fairways and Pacific coast at The Ritz-Carlton, Half Moon Bay"
+ ],
+ "san-francisco-the-ritz-carlton-san-francisco": [
+  1080,
+  1440,
+  "Window seats and blue chairs at The Ritz-Carlton, San Francisco"
+ ],
+ "singapore-raffles-sentosa-singapore": [
+  1400,
+  1867,
+  "Genta reading beside a garden window at Raffles Sentosa Singapore"
  ],
  "singapore-raffles-singapore": [
   1200,
@@ -488,5 +573,15 @@
   1200,
   1600,
   "Tokyo’s skyline above the palace gardens seen from Palace Hotel Tokyo"
+ ],
+ "tokyo-the-tokyo-edition-ginza": [
+  1400,
+  1884,
+  "Genta on a curved white sofa beside the staircase at The Tokyo EDITION, Ginza"
+ ],
+ "tokyo-the-tokyo-edition-toranomon": [
+  1400,
+  1867,
+  "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon"
  ]
 }

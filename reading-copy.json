@@ -1,0 +1,5682 @@
+{
+ "The Elite Luxury Guide": [
+  "Panduan Wisata Mewah",
+  "奢华旅行精选",
+  "奢華旅遊精選",
+  "ラグジュアリーガイド",
+  "럭셔리 여행 가이드",
+  "Guide du luxe",
+  "دليل السفر الفاخر",
+  "Guía de lujo"
+ ],
+ "Destinations": [
+  "Destinasi",
+  "目的地",
+  "目的地",
+  "旅先",
+  "여행지",
+  "Destinations",
+  "الوجهات",
+  "Destinos"
+ ],
+ "Hotels": [
+  "Hotel",
+  "酒店",
+  "酒店",
+  "ホテル",
+  "호텔",
+  "Hôtels",
+  "الفنادق",
+  "Hoteles"
+ ],
+ "Dining": [
+  "Kuliner",
+  "餐饮",
+  "餐飲",
+  "グルメ",
+  "미식",
+  "Restaurants",
+  "المطاعم",
+  "Gastronomía"
+ ],
+ "Experiences": [
+  "Pengalaman",
+  "旅行体验",
+  "旅遊體驗",
+  "体験",
+  "체험",
+  "Expériences",
+  "التجارب",
+  "Experiencias"
+ ],
+ "Journal": [
+  "Jurnal",
+  "旅行手记",
+  "旅遊手記",
+  "旅の手帖",
+  "여행기",
+  "Journal",
+  "المجلة",
+  "Revista"
+ ],
+ "The Journal": [
+  "Jurnal",
+  "旅行手记",
+  "旅遊手記",
+  "旅の手帖",
+  "여행기",
+  "Le journal",
+  "المجلة",
+  "La revista"
+ ],
+ "Portfolio": [
+  "Portofolio",
+  "作品集",
+  "作品集",
+  "作品集",
+  "포트폴리오",
+  "Portfolio",
+  "أعمالي",
+  "Portafolio"
+ ],
+ "About": [
+  "Tentang",
+  "关于我",
+  "關於我",
+  "プロフィール",
+  "소개",
+  "À propos",
+  "نبذة عني",
+  "Sobre mí"
+ ],
+ "Work with Genta": [
+  "Kolaborasi",
+  "商务合作",
+  "洽談合作",
+  "お仕事のご依頼",
+  "협업 문의",
+  "Collaborer",
+  "للتعاون",
+  "Colabora conmigo"
+ ],
+ "Menu": [
+  "Menu",
+  "菜单",
+  "選單",
+  "メニュー",
+  "메뉴",
+  "Menu",
+  "القائمة",
+  "Menú"
+ ],
+ "Close": [
+  "Tutup",
+  "关闭",
+  "關閉",
+  "閉じる",
+  "닫기",
+  "Fermer",
+  "إغلاق",
+  "Cerrar"
+ ],
+ "Destination Series": [
+  "Seri Destinasi",
+  "目的地系列",
+  "目的地系列",
+  "旅先シリーズ",
+  "여행지 시리즈",
+  "Série destinations",
+  "سلسلة الوجهات",
+  "Serie de destinos"
+ ],
+ "Explore the edit": [
+  "Lihat pilihan",
+  "浏览精选",
+  "瀏覽精選",
+  "おすすめを見る",
+  "추천 장소 보기",
+  "Voir la sélection",
+  "استكشف المختارات",
+  "Ver la selección"
+ ],
+ "All articles": [
+  "Semua artikel",
+  "全部文章",
+  "所有文章",
+  "すべての記事",
+  "모든 글",
+  "Tous les articles",
+  "كل المقالات",
+  "Todos los artículos"
+ ],
+ "All 15 editions": [
+  "Lihat 15 edisi",
+  "全部15期",
+  "全部15期",
+  "全15号を見る",
+  "전체 15편",
+  "Les 15 éditions",
+  "الأعداد الـ15",
+  "Las 15 ediciones"
+ ],
+ "Read the story": [
+  "Baca kisahnya",
+  "阅读故事",
+  "閱讀故事",
+  "記事を読む",
+  "이야기 읽기",
+  "Lire le récit",
+  "اقرأ القصة",
+  "Leer la historia"
+ ],
+ "Read the comparison": [
+  "Baca perbandingan",
+  "查看对比",
+  "比較兩間酒店",
+  "比較記事を読む",
+  "비교 글 읽기",
+  "Lire le comparatif",
+  "اقرأ المقارنة",
+  "Leer la comparativa"
+ ],
+ "Read next": [
+  "Baca juga",
+  "继续阅读",
+  "延伸閱讀",
+  "次に読む",
+  "다음 글",
+  "À lire ensuite",
+  "اقرأ أيضاً",
+  "Sigue leyendo"
+ ],
+ "In the archive": [
+  "Di arsip",
+  "相关档案",
+  "相關內容",
+  "アーカイブから",
+  "아카이브에서",
+  "Dans les archives",
+  "من الأرشيف",
+  "En el archivo"
+ ],
+ "Sources and booking information": [
+  "Sumber dan informasi reservasi",
+  "资料来源与预订信息",
+  "資料來源及預訂資訊",
+  "参考資料と予約情報",
+  "출처 및 예약 정보",
+  "Sources et réservations",
+  "المصادر ومعلومات الحجز",
+  "Fuentes e información de reservas"
+ ],
+ "This guide draws on the Sourmimosa archive, which includes hosted stays and meals.": [
+  "Panduan ini disusun dari arsip Sourmimosa, termasuk pengalaman menginap dan bersantap atas undangan.",
+  "本指南取材于 Sourmimosa 的旅行档案，其中包括受邀住宿和用餐的经历。",
+  "這份指南取材自 Sourmimosa 的旅遊紀錄，當中包括獲邀入住酒店及用餐的體驗。",
+  "このガイドは、宿泊や食事の招待を受けた際の記録を含む、Sourmimosaのアーカイブをもとにしています。",
+  "이 가이드는 초청 숙박과 식사 경험을 포함한 Sourmimosa의 기록을 바탕으로 작성했습니다.",
+  "Ce guide s’appuie sur les archives de Sourmimosa, qui comprennent des séjours et des repas sur invitation.",
+  "يستند هذا الدليل إلى أرشيف Sourmimosa، ويشمل إقامات ووجبات بدعوة من الجهات المضيفة.",
+  "Esta guía se basa en el archivo de Sourmimosa, que incluye estancias y comidas por invitación."
+ ],
+ "By": [
+  "Oleh",
+  "作者",
+  "作者",
+  "文",
+  "글",
+  "Par",
+  "بقلم",
+  "Por"
+ ],
+ "By Genta Mansyur": [
+  "Oleh Genta Mansyur",
+  "作者 Genta Mansyur",
+  "作者 Genta Mansyur",
+  "文 Genta Mansyur",
+  "글 Genta Mansyur",
+  "Par Genta Mansyur",
+  "بقلم Genta Mansyur",
+  "Por Genta Mansyur"
+ ],
+ "Behind Sourmimosa": [
+  "Di Balik Sourmimosa",
+  "Sourmimosa 幕后",
+  "Sourmimosa 幕後",
+  "Sourmimosaの舞台裏",
+  "Sourmimosa 이야기",
+  "Les coulisses de Sourmimosa",
+  "خلف كواليس Sourmimosa",
+  "Detrás de Sourmimosa"
+ ],
+ "More about me": [
+  "Tentang saya",
+  "了解更多",
+  "認識我",
+  "自己紹介を読む",
+  "더 알아보기",
+  "En savoir plus sur moi",
+  "المزيد عني",
+  "Más sobre mí"
+ ],
+ "I’m an Indonesian travel creator based in London. My camera takes me inside hotels and restaurants around the world, from the first glimpse of a suite to the last course at dinner.": [
+  "Saya kreator perjalanan asal Indonesia yang tinggal di London. Lewat kamera, saya menjelajahi hotel dan restoran di seluruh dunia, dari kesan pertama saat memasuki suite hingga hidangan terakhir saat makan malam.",
+  "我是来自印度尼西亚、现居伦敦的旅行创作者。我带着相机走进世界各地的酒店与餐厅，从推开套房门的那一刻，一直记录到晚餐的最后一道菜。",
+  "我來自印尼，現居倫敦，是一名旅遊創作者。我帶着相機走進世界各地的酒店和餐廳，從推開套房門的一刻，記錄到晚餐最後一道菜。",
+  "ロンドンを拠点に活動するインドネシア出身のトラベルクリエイターです。スイートルームに足を踏み入れた瞬間からディナーの最後の一皿まで、世界各地のホテルやレストランをカメラに収めています。",
+  "런던에서 활동하는 인도네시아 출신 여행 크리에이터입니다. 스위트룸에 들어선 첫 순간부터 저녁 식사의 마지막 요리까지, 세계 곳곳의 호텔과 레스토랑을 카메라에 담습니다.",
+  "Je suis un créateur de contenu voyage indonésien installé à Londres. Mon appareil photo m’emmène dans les hôtels et les restaurants du monde entier, du premier regard sur une suite au dernier plat du dîner.",
+  "أنا صانع محتوى سفر إندونيسي أعيش في لندن. تأخذني كاميرتي إلى فنادق ومطاعم حول العالم، من النظرة الأولى إلى الجناح حتى آخر أطباق العشاء.",
+  "Soy un creador de contenido de viajes indonesio afincado en Londres. Con mi cámara recorro hoteles y restaurantes de todo el mundo, desde el primer vistazo a una suite hasta el último plato de la cena."
+ ],
+ "Sourmimosa archive": [
+  "Arsip Sourmimosa",
+  "Sourmimosa 档案",
+  "Sourmimosa 紀錄",
+  "Sourmimosa アーカイブ",
+  "Sourmimosa 아카이브",
+  "Archives de Sourmimosa",
+  "أرشيف Sourmimosa",
+  "Archivo de Sourmimosa"
+ ],
+ "Search portfolio": [
+  "Cari di portofolio",
+  "搜索作品集",
+  "搜尋作品集",
+  "作品集を検索",
+  "포트폴리오 검색",
+  "Rechercher dans le portfolio",
+  "البحث في أعمالي",
+  "Buscar en el portafolio"
+ ],
+ "Search by name or place": [
+  "Cari nama atau tempat",
+  "按名称或地点搜索",
+  "按名稱或地點搜尋",
+  "名前や場所で検索",
+  "이름 또는 장소로 검색",
+  "Rechercher un nom ou un lieu",
+  "البحث بالاسم أو المكان",
+  "Buscar por nombre o lugar"
+ ],
+ "Destination": [
+  "Destinasi",
+  "目的地",
+  "目的地",
+  "旅先",
+  "여행지",
+  "Destination",
+  "الوجهة",
+  "Destino"
+ ],
+ "All destinations": [
+  "Semua destinasi",
+  "全部目的地",
+  "所有目的地",
+  "すべての旅先",
+  "모든 여행지",
+  "Toutes les destinations",
+  "كل الوجهات",
+  "Todos los destinos"
+ ],
+ "Category": [
+  "Kategori",
+  "类别",
+  "類別",
+  "カテゴリー",
+  "분류",
+  "Catégorie",
+  "الفئة",
+  "Categoría"
+ ],
+ "All categories": [
+  "Semua kategori",
+  "全部类别",
+  "所有類別",
+  "すべてのカテゴリー",
+  "모든 분류",
+  "Toutes les catégories",
+  "كل الفئات",
+  "Todas las categorías"
+ ],
+ "Clear filters": [
+  "Hapus filter",
+  "清除筛选条件",
+  "清除篩選條件",
+  "絞り込みを解除",
+  "필터 초기화",
+  "Effacer les filtres",
+  "مسح عوامل التصفية",
+  "Borrar filtros"
+ ],
+ "Show more": [
+  "Tampilkan lainnya",
+  "显示更多",
+  "顯示更多",
+  "もっと見る",
+  "더 보기",
+  "Voir plus",
+  "عرض المزيد",
+  "Ver más"
+ ],
+ "No matches": [
+  "Tidak ada hasil",
+  "未找到结果",
+  "找不到相符結果",
+  "該当なし",
+  "검색 결과 없음",
+  "Aucun résultat",
+  "لا توجد نتائج",
+  "Sin resultados"
+ ],
+ "No matches. Try another name or destination.": [
+  "Tidak ada hasil. Coba nama atau destinasi lain.",
+  "未找到结果。请尝试其他名称或目的地。",
+  "找不到相符結果。請試試其他名稱或目的地。",
+  "該当する結果がありません。別の名前や旅先でお試しください。",
+  "검색 결과가 없습니다. 다른 이름이나 여행지를 검색해 보세요.",
+  "Aucun résultat. Essayez un autre nom ou une autre destination.",
+  "لا توجد نتائج. جرّب اسماً أو وجهة أخرى.",
+  "No hay resultados. Prueba con otro nombre o destino."
+ ],
+ "Try again": [
+  "Coba lagi",
+  "重试",
+  "再試一次",
+  "再試行",
+  "다시 시도",
+  "Réessayer",
+  "إعادة المحاولة",
+  "Volver a intentarlo"
+ ],
+ "Opening the story…": [
+  "Memuat kisah…",
+  "正在加载故事…",
+  "正在載入故事…",
+  "記事を読み込んでいます…",
+  "이야기를 불러오는 중…",
+  "Chargement du récit…",
+  "جارٍ تحميل القصة…",
+  "Cargando la historia…"
+ ],
+ "Opening the list…": [
+  "Memuat daftar…",
+  "正在加载列表…",
+  "正在載入清單…",
+  "一覧を読み込んでいます…",
+  "목록을 불러오는 중…",
+  "Chargement de la liste…",
+  "جارٍ تحميل القائمة…",
+  "Cargando la lista…"
+ ],
+ "This list couldn’t load.": [
+  "Daftar gagal dimuat.",
+  "无法加载列表。",
+  "未能載入清單。",
+  "一覧を読み込めませんでした。",
+  "목록을 불러오지 못했습니다.",
+  "Impossible de charger la liste.",
+  "تعذّر تحميل القائمة.",
+  "No se pudo cargar la lista."
+ ],
+ "This story couldn’t load. Please try again.": [
+  "Kisah ini gagal dimuat. Silakan coba lagi.",
+  "无法加载故事。请重试。",
+  "未能載入故事，請再試。",
+  "記事を読み込めませんでした。もう一度お試しください。",
+  "이야기를 불러오지 못했습니다. 다시 시도해 주세요.",
+  "Impossible de charger ce récit. Veuillez réessayer.",
+  "تعذّر تحميل القصة. يُرجى إعادة المحاولة.",
+  "No se pudo cargar la historia. Vuelve a intentarlo."
+ ],
+ "The archive could not load. Please refresh the page.": [
+  "Arsip gagal dimuat. Silakan muat ulang halaman.",
+  "无法加载档案。请刷新页面。",
+  "未能載入紀錄，請重新整理頁面。",
+  "アーカイブを読み込めませんでした。ページを再読み込みしてください。",
+  "아카이브를 불러오지 못했습니다. 페이지를 새로고침해 주세요.",
+  "Impossible de charger les archives. Actualisez la page.",
+  "تعذّر تحميل الأرشيف. يُرجى تحديث الصفحة.",
+  "No se pudo cargar el archivo. Actualiza la página."
+ ],
+ "Previous destination": [
+  "Destinasi sebelumnya",
+  "上一个目的地",
+  "上一個目的地",
+  "前の旅先",
+  "이전 여행지",
+  "Destination précédente",
+  "الوجهة السابقة",
+  "Destino anterior"
+ ],
+ "Next destination": [
+  "Destinasi berikutnya",
+  "下一个目的地",
+  "下一個目的地",
+  "次の旅先",
+  "다음 여행지",
+  "Destination suivante",
+  "الوجهة التالية",
+  "Siguiente destino"
+ ],
+ "Previous film": [
+  "Film sebelumnya",
+  "上一部短片",
+  "上一段短片",
+  "前の映像",
+  "이전 영상",
+  "Film précédent",
+  "الفيلم السابق",
+  "Vídeo anterior"
+ ],
+ "Next film": [
+  "Film berikutnya",
+  "下一部短片",
+  "下一段短片",
+  "次の映像",
+  "다음 영상",
+  "Film suivant",
+  "الفيلم التالي",
+  "Siguiente vídeo"
+ ],
+ "The Year in Film": [
+  "Setahun dalam Film",
+  "年度影像",
+  "年度影像",
+  "映像で振り返る一年",
+  "영상으로 보는 한 해",
+  "L’année en images",
+  "العام في أفلام",
+  "El año en imágenes"
+ ],
+ "The Year in Film / 2026": [
+  "Setahun dalam Film / 2026",
+  "年度影像 / 2026",
+  "年度影像 / 2026",
+  "映像で振り返る一年 / 2026",
+  "영상으로 보는 한 해 / 2026",
+  "L’année en images / 2026",
+  "العام في أفلام / 2026",
+  "El año en imágenes / 2026"
+ ],
+ "The Year": [
+  "Setahun",
+  "年度",
+  "年度",
+  "一年の",
+  "한 해의",
+  "L’année",
+  "العام",
+  "El año"
+ ],
+ "in Film": [
+  "dalam Film",
+  "影像",
+  "影像",
+  "映像記録",
+  "기록 영상",
+  "en images",
+  "في أفلام",
+  "en imágenes"
+ ],
+ "2026 Edition": [
+  "Edisi 2026",
+  "2026 年版",
+  "2026 年版",
+  "2026年版",
+  "2026년판",
+  "Édition 2026",
+  "إصدار 2026",
+  "Edición 2026"
+ ],
+ "Watch film": [
+  "Tonton film",
+  "观看短片",
+  "觀看短片",
+  "映像を見る",
+  "영상 보기",
+  "Voir le film",
+  "شاهد الفيلم",
+  "Ver vídeo"
+ ],
+ "Hotels in the film": [
+  "Hotel dalam film",
+  "片中酒店",
+  "片中酒店",
+  "映像に登場するホテル",
+  "영상 속 호텔",
+  "Hôtels du film",
+  "فنادق الفيلم",
+  "Hoteles del vídeo"
+ ],
+ "Restaurants in the film": [
+  "Restoran dalam film",
+  "片中餐厅",
+  "片中餐廳",
+  "映像に登場するレストラン",
+  "영상 속 레스토랑",
+  "Restaurants du film",
+  "مطاعم الفيلم",
+  "Restaurantes del vídeo"
+ ],
+ "The Hotel Edit": [
+  "Pilihan Hotel",
+  "酒店精选",
+  "酒店精選",
+  "厳選ホテル",
+  "추천 호텔",
+  "Sélection d’hôtels",
+  "فنادق مختارة",
+  "Hoteles seleccionados"
+ ],
+ "The Dining Edit": [
+  "Pilihan Kuliner",
+  "餐厅精选",
+  "餐廳精選",
+  "厳選レストラン",
+  "추천 레스토랑",
+  "Sélection de restaurants",
+  "مطاعم مختارة",
+  "Restaurantes seleccionados"
+ ],
+ "Hotel archive": [
+  "Arsip hotel",
+  "酒店档案",
+  "酒店紀錄",
+  "ホテル一覧",
+  "호텔 아카이브",
+  "Archives des hôtels",
+  "أرشيف الفنادق",
+  "Archivo de hoteles"
+ ],
+ "Dining archive": [
+  "Arsip kuliner",
+  "餐饮档案",
+  "餐飲紀錄",
+  "レストラン一覧",
+  "미식 아카이브",
+  "Archives des restaurants",
+  "أرشيف المطاعم",
+  "Archivo gastronómico"
+ ],
+ "Watch on Instagram": [
+  "Tonton di Instagram",
+  "在 Instagram 观看",
+  "在 Instagram 觀看",
+  "Instagramで見る",
+  "Instagram에서 보기",
+  "Voir sur Instagram",
+  "شاهد على Instagram",
+  "Ver en Instagram"
+ ],
+ "Instagram post": [
+  "Unggahan Instagram",
+  "Instagram 帖子",
+  "Instagram 帖文",
+  "Instagram投稿",
+  "Instagram 게시물",
+  "Publication Instagram",
+  "منشور Instagram",
+  "Publicación de Instagram"
+ ],
+ "Reel": [
+  "Reel",
+  "短视频",
+  "短片",
+  "リール",
+  "릴스",
+  "Reel",
+  "ريلز",
+  "Reel"
+ ],
+ "Story highlight": [
+  "Sorotan Story",
+  "精选快拍",
+  "精選限時動態",
+  "ハイライト",
+  "스토리 하이라이트",
+  "Story à la une",
+  "قصص مميزة",
+  "Historia destacada"
+ ],
+ "Read my Google Maps review": [
+  "Baca ulasan saya di Google Maps",
+  "查看我在 Google 地图上的点评",
+  "閱讀我在 Google 地圖上的評價",
+  "Google マップで私のクチコミを読む",
+  "Google 지도에서 내 리뷰 읽기",
+  "Lire mon avis sur Google Maps",
+  "اقرأ تقييمي على خرائط Google",
+  "Leer mi reseña en Google Maps"
+ ],
+ "Read the guide on Instagram": [
+  "Baca panduan di Instagram",
+  "在 Instagram 阅读指南",
+  "在 Instagram 閱讀指南",
+  "Instagramでガイドを読む",
+  "Instagram에서 가이드 읽기",
+  "Lire le guide sur Instagram",
+  "اقرأ الدليل على Instagram",
+  "Leer la guía en Instagram"
+ ],
+ "Explore on Instagram": [
+  "Lihat di Instagram",
+  "在 Instagram 查看",
+  "在 Instagram 查看",
+  "Instagramで見る",
+  "Instagram에서 보기",
+  "Voir sur Instagram",
+  "استكشف على Instagram",
+  "Ver en Instagram"
+ ],
+ "More from my portfolio": [
+  "Lainnya dari portofolio saya",
+  "更多作品",
+  "更多作品",
+  "その他の作品",
+  "다른 작품 보기",
+  "Autres réalisations",
+  "المزيد من أعمالي",
+  "Más de mi portafolio"
+ ],
+ "Other editions": [
+  "Edisi lainnya",
+  "其他各期",
+  "其他期數",
+  "その他の号",
+  "다른 편",
+  "Autres éditions",
+  "أعداد أخرى",
+  "Otras ediciones"
+ ],
+ "All guides": [
+  "Semua panduan",
+  "全部指南",
+  "所有指南",
+  "すべてのガイド",
+  "모든 가이드",
+  "Tous les guides",
+  "كل الأدلة",
+  "Todas las guías"
+ ],
+ "Choose a destination for its hotels, restaurants and experiences.": [
+  "Pilih destinasi untuk menjelajahi hotel, restoran, dan pengalaman di sana.",
+  "选择目的地，探索当地酒店、餐厅和旅行体验。",
+  "選擇目的地，探索當地酒店、餐廳及旅遊體驗。",
+  "旅先を選んで、ホテルやレストラン、現地での体験を探してみてください。",
+  "여행지를 선택하고 현지 호텔과 레스토랑, 즐길 거리를 살펴보세요.",
+  "Choisissez une destination pour découvrir ses hôtels, ses restaurants et ses expériences.",
+  "اختر وجهة لاكتشاف فنادقها ومطاعمها وتجاربها.",
+  "Elige un destino para descubrir sus hoteles, restaurantes y experiencias."
+ ],
+ "Privacy & cookies": [
+  "Privasi & cookie",
+  "隐私与 Cookie",
+  "私隱與 Cookie",
+  "プライバシーとCookie",
+  "개인정보 및 쿠키",
+  "Confidentialité et cookies",
+  "الخصوصية وملفات الارتباط",
+  "Privacidad y cookies"
+ ],
+ "Privacy &": [
+  "Privasi &",
+  "隐私与",
+  "私隱與",
+  "プライバシーと",
+  "개인정보 및",
+  "Confidentialité et",
+  "الخصوصية و",
+  "Privacidad y"
+ ],
+ "cookies": [
+  "cookie",
+  "Cookie",
+  "Cookie",
+  "Cookie",
+  "쿠키",
+  "cookies",
+  "ملفات الارتباط",
+  "cookies"
+ ],
+ "Symbol credits": [
+  "Kredit simbol",
+  "图标来源",
+  "圖示來源",
+  "シンボルの出典",
+  "기호 출처",
+  "Crédits des symboles",
+  "مصادر الرموز",
+  "Créditos de los símbolos"
+ ],
+ "Close symbol credits": [
+  "Tutup kredit simbol",
+  "关闭图标来源",
+  "關閉圖示來源",
+  "シンボルの出典を閉じる",
+  "기호 출처 닫기",
+  "Fermer les crédits",
+  "إغلاق مصادر الرموز",
+  "Cerrar los créditos"
+ ],
+ "Keys & Stars": [
+  "Kunci & Bintang",
+  "钥匙与星级",
+  "星鑰與星級",
+  "キーと星",
+  "키와 스타",
+  "Clefs et étoiles",
+  "المفاتيح والنجوم",
+  "Llaves y estrellas"
+ ],
+ "Keys &": [
+  "Kunci &",
+  "钥匙与",
+  "星鑰與",
+  "キーと",
+  "키와",
+  "Clefs et",
+  "المفاتيح و",
+  "Llaves y"
+ ],
+ "Stars": [
+  "Bintang",
+  "星级",
+  "星級",
+  "星",
+  "스타",
+  "Étoiles",
+  "النجوم",
+  "Estrellas"
+ ],
+ "MICHELIN distinction": [
+  "Penghargaan MICHELIN",
+  "米其林评级",
+  "米芝蓮評級",
+  "ミシュランの評価",
+  "미쉐린 등급",
+  "Distinction MICHELIN",
+  "تصنيف ميشلان",
+  "Distinción MICHELIN"
+ ],
+ "All Keys": [
+  "Semua tingkat Kunci",
+  "全部钥匙等级",
+  "所有星鑰級別",
+  "すべてのミシュランキー",
+  "모든 키 등급",
+  "Toutes les Clefs",
+  "كل فئات المفاتيح",
+  "Todas las Llaves"
+ ],
+ "All Stars": [
+  "Semua tingkat Bintang",
+  "全部星级",
+  "所有星級",
+  "すべての星",
+  "모든 스타 등급",
+  "Toutes les étoiles",
+  "كل فئات النجوم",
+  "Todas las estrellas"
+ ],
+ "Green Star": [
+  "Bintang Hijau",
+  "绿星",
+  "綠星",
+  "グリーンスター",
+  "그린 스타",
+  "Étoile verte",
+  "النجمة الخضراء",
+  "Estrella Verde"
+ ],
+ "Optional cookies": [
+  "Cookie opsional",
+  "可选 Cookie",
+  "可選 Cookie",
+  "任意のCookie",
+  "선택 쿠키",
+  "Cookies facultatifs",
+  "ملفات ارتباط اختيارية",
+  "Cookies opcionales"
+ ],
+ "May I use Google Analytics cookies to see how you found the site and which stories you read?": [
+  "Boleh saya menggunakan cookie Google Analytics untuk melihat bagaimana Anda menemukan situs ini dan kisah apa saja yang Anda baca?",
+  "可以使用 Google Analytics 的 Cookie 来了解您如何找到本站及阅读了哪些文章吗？",
+  "我可以使用 Google Analytics 的 Cookie，了解你如何找到本網站及閱讀過哪些文章嗎？",
+  "Google アナリティクスのCookieを使って、サイトを知ったきっかけや閲覧した記事を調べてもよろしいですか？",
+  "이 사이트를 어떻게 찾았는지, 어떤 글을 읽었는지 확인하기 위해 Google 애널리틱스 쿠키를 사용해도 될까요?",
+  "Puis-je utiliser les cookies de Google Analytics pour savoir comment vous avez trouvé le site et quels récits vous lisez ?",
+  "هل تسمح لي باستخدام ملفات تعريف الارتباط في Google Analytics لمعرفة كيف وصلت إلى الموقع وأي قصص تقرأ؟",
+  "¿Puedo usar cookies de Google Analytics para saber cómo encontraste el sitio y qué historias lees?"
+ ],
+ "Privacy details": [
+  "Detail privasi",
+  "隐私详情",
+  "私隱詳情",
+  "プライバシーの詳細",
+  "개인정보 처리 안내",
+  "Détails sur la confidentialité",
+  "تفاصيل الخصوصية",
+  "Detalles de privacidad"
+ ],
+ "Decline": [
+  "Tolak",
+  "拒绝",
+  "拒絕",
+  "拒否",
+  "거부",
+  "Refuser",
+  "رفض",
+  "Rechazar"
+ ],
+ "Allow": [
+  "Izinkan",
+  "允许",
+  "允許",
+  "許可",
+  "허용",
+  "Autoriser",
+  "السماح",
+  "Permitir"
+ ],
+ "Close privacy settings": [
+  "Tutup pengaturan privasi",
+  "关闭隐私设置",
+  "關閉私隱設定",
+  "プライバシー設定を閉じる",
+  "개인정보 설정 닫기",
+  "Fermer les paramètres de confidentialité",
+  "إغلاق إعدادات الخصوصية",
+  "Cerrar los ajustes de privacidad"
+ ],
+ "Analytics allowed": [
+  "Analitik diizinkan",
+  "已允许分析",
+  "已允許分析",
+  "アクセス解析を許可済み",
+  "분석 허용됨",
+  "Analyse autorisée",
+  "التحليلات مسموح بها",
+  "Analítica permitida"
+ ],
+ "Analytics off": [
+  "Analitik nonaktif",
+  "分析已关闭",
+  "分析已關閉",
+  "アクセス解析はオフ",
+  "분석 사용 안 함",
+  "Analyse désactivée",
+  "التحليلات معطّلة",
+  "Analítica desactivada"
+ ],
+ "I’m Genta Mansyur, the creator of Sourmimosa. You can use the whole site with analytics off. I store your choice in this browser for 180 days. You can change it at any time under Privacy & cookies in the footer.": [
+  "Saya Genta Mansyur, kreator Sourmimosa. Anda tetap bisa menggunakan seluruh situs saat analitik dinonaktifkan. Saya menyimpan pilihan Anda di peramban ini selama 180 hari. Anda bisa mengubahnya kapan saja di bagian Privasi & cookie di bagian bawah halaman.",
+  "我是 Sourmimosa 的创作者 Genta Mansyur。关闭分析功能后，您仍可使用本站的全部功能。我会在此浏览器中保存您的选择 180 天。您随时可以在页脚的“隐私与 Cookie”中更改选择。",
+  "我是 Sourmimosa 的創作者 Genta Mansyur。即使關閉分析功能，你仍可使用網站的所有功能。我會在此瀏覽器儲存你的選擇 180 天。你可隨時在頁尾的「私隱與 Cookie」更改選擇。",
+  "Sourmimosaの運営者、Genta Mansyurです。アクセス解析をオフにしても、サイトのすべての機能を利用できます。選択内容はこのブラウザに180日間保存されます。ページ下部の「プライバシーとCookie」からいつでも変更できます。",
+  "저는 Sourmimosa를 운영하는 Genta Mansyur입니다. 분석을 꺼도 사이트의 모든 기능을 이용할 수 있습니다. 선택한 설정은 이 브라우저에 180일 동안 저장되며 하단의 ‘개인정보 및 쿠키’에서 언제든 변경할 수 있습니다.",
+  "Je suis Genta Mansyur, créateur de Sourmimosa. Tout le site reste accessible sans analyse d’audience. Je conserve votre choix dans ce navigateur pendant 180 jours. Vous pouvez le modifier à tout moment sous « Confidentialité et cookies » en bas de page.",
+  "أنا Genta Mansyur، مؤسس Sourmimosa. يمكنك استخدام الموقع بالكامل مع تعطيل التحليلات. أحتفظ باختيارك في هذا المتصفح لمدة 180 يوماً، ويمكنك تغييره في أي وقت من قسم «الخصوصية وملفات الارتباط» أسفل الصفحة.",
+  "Soy Genta Mansyur, creador de Sourmimosa. Puedes usar todo el sitio con la analítica desactivada. Guardo tu elección en este navegador durante 180 días. Puedes cambiarla en cualquier momento en «Privacidad y cookies», al pie de la página."
+ ],
+ "If you allow analytics, Google Analytics sets first-party cookies (": [
+  "Jika Anda mengizinkan analitik, Google Analytics akan memasang cookie pihak pertama (",
+  "如果您允许分析，Google Analytics 将设置第一方 Cookie（",
+  "如你允許分析，Google Analytics 會設定第一方 Cookie（",
+  "アクセス解析を許可すると、Google アナリティクスがファーストパーティCookie（",
+  "분석을 허용하면 Google 애널리틱스는 자사 쿠키(",
+  "Si vous autorisez l’analyse, Google Analytics dépose des cookies internes (",
+  "إذا سمحت بالتحليلات، يضع Google Analytics ملفات تعريف ارتباط تابعة للطرف الأول (",
+  "Si permites la analítica, Google Analytics establece cookies propias ("
+ ],
+ "and": [
+  "dan",
+  "和",
+  "及",
+  "と",
+  "및",
+  "et",
+  "و",
+  "y"
+ ],
+ ") for up to 180 days to distinguish visits. I use the reports to see how readers arrive, the stories and guides they open, time spent and clicks on Instagram or email links. The site does not send your search text or email content to Analytics.": [
+  ") selama maksimal 180 hari untuk membedakan kunjungan. Saya menggunakan laporan untuk melihat asal kunjungan, kisah dan panduan yang dibuka, waktu yang dihabiskan, serta klik pada tautan Instagram atau email. Situs ini tidak mengirim teks pencarian atau isi email Anda ke Analytics.",
+  "），保留时间最长为 180 天，用于区分访问。我会通过报告了解读者的访问来源、打开的文章和指南、停留时间以及对 Instagram 或电子邮件链接的点击情况。本站不会将搜索词或电子邮件内容发送给 Analytics。",
+  "），最長保留 180 天，用以區分各次瀏覽。我會透過報告了解讀者來自哪裏、開啟過哪些文章及指南、停留時間，以及點擊 Instagram 或電郵連結的情況。本站不會將你的搜尋字詞或電郵內容傳送至 Analytics。",
+  "）を最長180日間設定し、訪問を区別します。レポートで流入元、閲覧された記事やガイド、滞在時間、Instagramやメールへのリンクのクリックを確認します。検索語やメールの内容をアナリティクスに送信することはありません。",
+  ")를 최대 180일 동안 설정해 방문을 구분합니다. 보고서를 통해 유입 경로, 열어 본 글과 가이드, 체류 시간, Instagram 또는 이메일 링크 클릭을 확인합니다. 사이트는 검색어나 이메일 내용을 애널리틱스에 전송하지 않습니다.",
+  ") pour une durée maximale de 180 jours afin de distinguer les visites. Les rapports m’indiquent comment les lecteurs arrivent, les récits et guides consultés, le temps passé et les clics sur les liens Instagram ou de messagerie. Le site ne transmet à Analytics ni vos termes de recherche ni le contenu de vos e-mails.",
+  ") لمدة تصل إلى 180 يوماً للتمييز بين الزيارات. أستخدم التقارير لمعرفة مصادر الزيارات والقصص والأدلة التي يفتحها القراء والوقت الذي يقضونه والنقرات على روابط Instagram والبريد الإلكتروني. لا يرسل الموقع نص بحثك أو محتوى بريدك الإلكتروني إلى Analytics.",
+  ") durante un máximo de 180 días para distinguir las visitas. Los informes me indican cómo llegan los lectores, qué historias y guías abren, cuánto tiempo pasan y si hacen clic en enlaces de Instagram o de correo electrónico. El sitio no envía a Analytics tus búsquedas ni el contenido de tus correos."
+ ],
+ "Google processes device and browser details, approximate location, referral sources, campaign labels and interactions. This may involve processing outside the UK. I don’t use these reports for personalised advertising. See": [
+  "Google memproses detail perangkat dan peramban, perkiraan lokasi, sumber rujukan, label kampanye, dan interaksi. Data dapat diproses di luar Britania Raya. Saya tidak menggunakan laporan ini untuk iklan personal. Pelajari",
+  "Google 会处理设备和浏览器信息、大致位置、引荐来源、广告系列标签及互动数据。这些数据可能在英国境外处理。我不会将这些报告用于个性化广告。请了解",
+  "Google 會處理裝置及瀏覽器詳情、大概位置、引薦來源、活動標籤及互動資料。資料可能在英國境外處理。我不會將報告用於個人化廣告。請參閱",
+  "Googleはデバイスとブラウザの情報、おおよその位置、参照元、キャンペーンのラベル、操作内容を処理します。処理は英国外で行われる場合があります。このレポートを広告のパーソナライズに使うことはありません。詳しくは次のリンクをご覧ください。",
+  "Google은 기기 및 브라우저 정보, 대략적인 위치, 유입 경로, 캠페인 라벨과 상호작용 정보를 처리합니다. 영국 외 지역에서 처리할 수도 있습니다. 이 보고서를 개인 맞춤 광고에 사용하지 않습니다. 자세한 내용은 다음 링크에서 확인하세요.",
+  "Google traite les informations sur l’appareil et le navigateur, la localisation approximative, les sources de trafic, les libellés de campagne et les interactions. Ce traitement peut avoir lieu hors du Royaume-Uni. Je n’utilise pas ces rapports à des fins de publicité personnalisée. Découvrez",
+  "تعالج Google تفاصيل الجهاز والمتصفح والموقع التقريبي ومصادر الإحالة وتسميات الحملات والتفاعلات. وقد تتم المعالجة خارج المملكة المتحدة. لا أستخدم هذه التقارير للإعلانات المخصصة. تعرّف على",
+  "Google trata los datos del dispositivo y del navegador, la ubicación aproximada, las fuentes de tráfico, las etiquetas de campaña y las interacciones. Este tratamiento puede realizarse fuera del Reino Unido. No utilizo estos informes para publicidad personalizada. Consulta"
+ ],
+ "how Google uses this data": [
+  "cara Google menggunakan data ini",
+  "Google 如何使用这些数据",
+  "Google 如何使用這些資料",
+  "Googleによるデータの使用方法",
+  "Google의 데이터 사용 방식",
+  "comment Google utilise ces données",
+  "كيفية استخدام Google لهذه البيانات",
+  "cómo utiliza Google estos datos"
+ ],
+ "Choose Decline to stop future analytics and clear the analytics cookies on this browser. This won’t remove previously collected information. For privacy questions or requests, contact": [
+  "Pilih Tolak untuk menghentikan analitik selanjutnya dan menghapus cookie analitik dari peramban ini. Informasi yang sudah dikumpulkan tidak akan terhapus. Untuk pertanyaan atau permintaan terkait privasi, hubungi",
+  "选择“拒绝”将停止日后的分析并清除此浏览器中的分析 Cookie。此前收集的信息不会被删除。如有隐私方面的问题或请求，请联系",
+  "選擇「拒絕」即可停止日後的分析，並清除此瀏覽器內的分析 Cookie。先前收集的資料不會被刪除。如有私隱疑問或要求，請聯絡",
+  "「拒否」を選択すると、以降の解析を停止し、このブラウザの解析用Cookieを削除します。すでに収集した情報は削除されません。プライバシーに関するお問い合わせ先は",
+  "‘거부’를 선택하면 이후 분석이 중단되고 이 브라우저의 분석 쿠키가 삭제됩니다. 이전에 수집한 정보는 삭제되지 않습니다. 개인정보 관련 질문이나 요청은 다음 주소로 보내주세요.",
+  "Choisissez « Refuser » pour arrêter les analyses futures et effacer les cookies de mesure d’audience de ce navigateur. Les informations déjà collectées ne seront pas supprimées. Pour toute question ou demande relative à la confidentialité, écrivez à",
+  "اختر «رفض» لإيقاف التحليلات مستقبلاً ومسح ملفات تعريف الارتباط الخاصة بها من هذا المتصفح. لن تُحذف المعلومات التي جُمعت سابقاً. للأسئلة أو الطلبات المتعلقة بالخصوصية، يُرجى التواصل عبر",
+  "Elige «Rechazar» para detener la analítica en adelante y borrar sus cookies de este navegador. No se eliminará la información ya recopilada. Para consultas o solicitudes sobre privacidad, escribe a"
+ ],
+ "Hotel comparison": [
+  "Perbandingan hotel",
+  "酒店对比",
+  "酒店比較",
+  "ホテル比較",
+  "호텔 비교",
+  "Comparatif d’hôtels",
+  "مقارنة الفنادق",
+  "Comparativa de hoteles"
+ ],
+ "City guide": [
+  "Panduan kota",
+  "城市指南",
+  "城市指南",
+  "街歩きガイド",
+  "도시 가이드",
+  "Guide de la ville",
+  "دليل المدينة",
+  "Guía de la ciudad"
+ ],
+ "First visit": [
+  "Kunjungan pertama",
+  "初次到访",
+  "初次到訪",
+  "初めての旅",
+  "첫 방문",
+  "Première visite",
+  "الزيارة الأولى",
+  "Primera visita"
+ ],
+ "Itinerary": [
+  "Rencana perjalanan",
+  "旅行路线",
+  "旅遊行程",
+  "モデルコース",
+  "여행 일정",
+  "Itinéraire",
+  "برنامج الرحلة",
+  "Itinerario"
+ ],
+ "Hotels, tables and weekends worth planning a trip around.": [
+  "Hotel, restoran, dan akhir pekan yang layak dijadikan alasan untuk bepergian.",
+  "值得专程前往的酒店、餐厅与周末体验。",
+  "值得專程出發的酒店、餐廳與週末行程。",
+  "旅のきっかけになるホテル、食事、週末の過ごし方。",
+  "일부러 여행을 떠날 만한 호텔과 식당, 주말 여행을 소개합니다.",
+  "Des hôtels, des tables et des escapades qui valent le voyage.",
+  "فنادق ومطاعم وعطلات نهاية أسبوع تستحق أن تخطط لرحلة من أجلها.",
+  "Hoteles, restaurantes y escapadas de fin de semana que bien valen un viaje."
+ ],
+ "Partnerships": [
+  "Kemitraan",
+  "商务合作",
+  "合作項目",
+  "パートナーシップ",
+  "파트너십",
+  "Partenariats",
+  "الشراكات",
+  "Colaboraciones"
+ ],
+ "Work with": [
+  "Berkolaborasi dengan",
+  "合作邀约",
+  "合作邀約",
+  "お仕事のご依頼",
+  "협업 문의",
+  "Collaborer avec",
+  "تعاون مع",
+  "Colabora con"
+ ],
+ "Start an enquiry": [
+  "Hubungi saya",
+  "联系咨询",
+  "提交查詢",
+  "問い合わせる",
+  "문의하기",
+  "Me contacter",
+  "أرسل استفساراً",
+  "Enviar consulta"
+ ],
+ "Request media kit": [
+  "Minta media kit",
+  "索取媒体资料",
+  "索取媒體資料",
+  "媒体資料を請求",
+  "미디어 키트 요청",
+  "Demander le dossier média",
+  "اطلب الملف الإعلامي",
+  "Solicitar dossier de prensa"
+ ],
+ "Selected work": [
+  "Karya pilihan",
+  "精选作品",
+  "精選作品",
+  "主な作品",
+  "주요 작업",
+  "Projets choisis",
+  "أعمال مختارة",
+  "Proyectos destacados"
+ ],
+ "Full portfolio": [
+  "Portofolio lengkap",
+  "完整作品集",
+  "完整作品集",
+  "すべての作品",
+  "전체 포트폴리오",
+  "Portfolio complet",
+  "كل أعمالي",
+  "Portafolio completo"
+ ],
+ "Full archive": [
+  "Arsip lengkap",
+  "全部档案",
+  "完整紀錄",
+  "アーカイブ一覧",
+  "전체 아카이브",
+  "Toutes les archives",
+  "الأرشيف الكامل",
+  "Archivo completo"
+ ],
+ "Explore the portfolio": [
+  "Jelajahi portofolio",
+  "浏览作品集",
+  "瀏覽作品集",
+  "作品集を見る",
+  "포트폴리오 보기",
+  "Découvrir le portfolio",
+  "استكشف أعمالي",
+  "Explorar el portafolio"
+ ],
+ "Browse by destination, property or restaurant.": [
+  "Cari berdasarkan destinasi, hotel, atau restoran.",
+  "按目的地、酒店或餐厅浏览。",
+  "按目的地、酒店或餐廳瀏覽。",
+  "旅先、ホテル、レストラン別にご覧いただけます。",
+  "여행지, 숙소 또는 레스토랑별로 살펴보세요.",
+  "Parcourez les destinations, hôtels ou restaurants.",
+  "تصفّح حسب الوجهة أو الفندق أو المطعم.",
+  "Busca por destino, alojamiento o restaurante."
+ ],
+ "Selected past partners": [
+  "Mitra terdahulu pilihan",
+  "部分合作伙伴",
+  "部分合作夥伴",
+  "主な提携先",
+  "주요 협업 파트너",
+  "Partenaires précédents",
+  "شركاء سابقون مختارون",
+  "Colaboraciones anteriores"
+ ],
+ "Selected past": [
+  "Beberapa",
+  "部分",
+  "部分",
+  "主な",
+  "주요",
+  "Nos anciens",
+  "مجموعة من",
+  "Algunos de nuestros"
+ ],
+ "partners": [
+  "mitra terdahulu",
+  "合作伙伴",
+  "合作夥伴",
+  "提携先",
+  "협업 파트너",
+  "partenaires",
+  "الشركاء السابقين",
+  "colaboradores"
+ ],
+ "Instagram results from the August 2026 portfolio.": [
+  "Hasil Instagram dari portofolio Agustus 2026.",
+  "2026 年 8 月作品集中的 Instagram 数据。",
+  "2026 年 8 月作品集的 Instagram 數據。",
+  "2026年8月のポートフォリオに掲載したInstagramの実績です。",
+  "2026년 8월 포트폴리오에 수록된 Instagram 성과입니다.",
+  "Résultats Instagram issus du portfolio d’août 2026.",
+  "نتائج Instagram من ملف أعمال أغسطس 2026.",
+  "Resultados de Instagram del portafolio de agosto de 2026."
+ ],
+ "For a proposal, include your location, dates, intended channels and budget.": [
+  "Untuk mendapatkan proposal, sertakan lokasi, tanggal, kanal yang akan digunakan, dan anggaran Anda.",
+  "如需合作方案，请提供地点、日期、计划发布的渠道和预算。",
+  "如需合作方案，請提供地點、日期、擬使用的平台及預算。",
+  "ご提案をご希望の方は、場所、日程、掲載予定の媒体、ご予算をお知らせください。",
+  "제안서를 원하시면 장소와 일정, 게시할 채널, 예산을 알려주세요.",
+  "Pour que je puisse vous faire une proposition, précisez le lieu, les dates, les canaux de diffusion et votre budget.",
+  "للحصول على عرض، يرجى تحديد الموقع والتواريخ وقنوات النشر المقترحة والميزانية.",
+  "Para recibir una propuesta, indica el lugar, las fechas, los canales de difusión previstos y el presupuesto."
+ ],
+ "I create short films and photography for hotels, restaurants and destinations. Commission a stay, a dining story or a destination series, or license existing footage for your own channels.": [
+  "Saya membuat film pendek dan foto untuk hotel, restoran, dan destinasi. Anda bisa memesan liputan menginap, cerita kuliner, atau seri destinasi, atau membeli lisensi video yang sudah ada untuk kanal Anda.",
+  "我为酒店、餐厅和旅行目的地拍摄短片与照片。您可以委托我记录一次住宿、一场用餐体验或一系列目的地故事，也可以取得现有影像的授权，用于自己的渠道。",
+  "我為酒店、餐廳及旅遊目的地拍攝短片和相片。你可以委託我記錄住宿體驗、美食故事或目的地系列，亦可申請授權，在自家平台使用現有影片。",
+  "ホテルやレストラン、旅先の魅力を写真と短編映像で伝えています。宿泊や食事の取材、旅先を巡るシリーズの制作、既存映像のライセンスについてご相談ください。",
+  "호텔, 레스토랑, 여행지를 위한 단편 영상과 사진을 제작합니다. 숙박기와 미식 이야기, 여행지 시리즈 제작을 의뢰하거나 기존 영상을 라이선스로 이용하실 수 있습니다.",
+  "Je réalise des courts métrages et des photographies pour les hôtels, restaurants et destinations. Vous pouvez me confier un reportage sur un séjour, une table ou une série de destinations, ou obtenir une licence pour diffuser mes vidéos existantes.",
+  "أنتج أفلاماً قصيرة وصوراً للفنادق والمطاعم والوجهات السياحية. يمكنك تكليفي بتغطية إقامة أو تجربة طعام أو سلسلة عن وجهة، أو الحصول على ترخيص لاستخدام لقطات سابقة على قنواتك.",
+  "Creo cortometrajes y fotografías para hoteles, restaurantes y destinos. Puedes encargarme la cobertura de una estancia, una experiencia gastronómica o una serie de viajes, o adquirir una licencia para usar mis vídeos en tus canales."
+ ],
+ "Raffles Singapore or Raffles Sentosa? Two Ways to Spend a Weekend": [
+  "Raffles Singapore atau Raffles Sentosa? Dua cara menikmati akhir pekan",
+  "新加坡莱佛士还是圣淘沙莱佛士？两种周末过法",
+  "新加坡萊佛士還是聖淘沙萊佛士？兩種週末過法",
+  "ラッフルズ・シンガポールかセントーサか、週末の二つの過ごし方",
+  "래플스 싱가포르와 래플스 센토사, 주말을 즐기는 두 가지 방법",
+  "Raffles Singapore ou Raffles Sentosa ? Deux façons de passer le week-end",
+  "رافلز سنغافورة أم رافلز سنتوسا؟ طريقتان لقضاء عطلة نهاية الأسبوع",
+  "¿Raffles Singapore o Raffles Sentosa? Dos formas de pasar el fin de semana"
+ ],
+ "Historic verandahs in the heart of the city or a private pool villa on Sentosa? Choose the Raffles that suits the weekend you have in mind.": [
+  "Beranda bersejarah di pusat kota atau vila dengan kolam renang pribadi di Sentosa? Pilih Raffles yang sesuai dengan akhir pekan impianmu.",
+  "在市中心的历史长廊漫步，还是住进圣淘沙的私人泳池别墅？选一家适合你周末计划的莱佛士酒店。",
+  "想漫步市中心的歷史長廊，還是入住聖淘沙的私人泳池別墅？看看哪間萊佛士更適合你的週末計劃。",
+  "街の中心にある歴史的なベランダか、セントーサ島のプライベートプール付きヴィラか。理想の週末に合うラッフルズを選びましょう。",
+  "도심의 유서 깊은 베란다와 센토사의 전용 수영장이 딸린 빌라 중 어떤 주말을 꿈꾸시나요? 취향에 맞는 래플스를 골라보세요.",
+  "Vérandas historiques en centre-ville ou villa avec piscine privée à Sentosa ? Choisissez le Raffles qui vous ressemble pour le week-end.",
+  "شرفات تاريخية في قلب المدينة أم فيلا بمسبح خاص في سنتوسا؟ اختر فندق رافلز الذي يناسب خططك لعطلة نهاية الأسبوع.",
+  "¿Verandas históricas en el centro o una villa con piscina privada en Sentosa? Elige el Raffles que mejor encaje con tus planes de fin de semana."
+ ],
+ "The Tokyo EDITION, Ginza or Toranomon? Street Level or Skyline": [
+  "The Tokyo EDITION, Ginza atau Toranomon? Menyusuri jalanan atau menikmati cakrawala kota",
+  "东京艾迪逊酒店，银座还是虎之门？街巷漫步与高空远眺",
+  "東京 EDITION，銀座還是虎之門？漫步街頭還是俯瞰天際線",
+  "東京エディション銀座と虎ノ門、街歩きか高層階からの眺めか",
+  "도쿄 에디션 긴자와 도라노몬, 골목 산책과 스카이라인 사이",
+  "The Tokyo EDITION, Ginza ou Toranomon ? Au fil des rues ou au-dessus des toits",
+  "طوكيو إديشن في غينزا أم تورانومون؟ نبض الشوارع أم إطلالة الأفق",
+  "The Tokyo EDITION, ¿Ginza o Toranomon? A pie de calle o sobre la ciudad"
+ ],
+ "Three MICHELIN Keys in Bangkok": [
+  "Tiga Kunci MICHELIN di Bangkok",
+  "曼谷的三家米其林三星钥酒店",
+  "曼谷三間米芝蓮三星鑰酒店，點揀好？",
+  "バンコクの3ミシュランキーホテル、3軒の選び方",
+  "방콕의 미쉐린 3키 호텔 세 곳",
+  "Les trois hôtels aux Trois Clefs MICHELIN de Bangkok",
+  "ثلاثة فنادق في بانكوك يحمل كل منها ثلاثة مفاتيح ميشلان",
+  "Los tres hoteles con Tres Llaves MICHELIN de Bangkok"
+ ],
+ "Ten Singapore hotels for ten different trips": [
+  "Sepuluh hotel di Singapura untuk sepuluh gaya perjalanan",
+  "新加坡十家酒店，十种旅行方式",
+  "新加坡十間酒店，十種旅遊方式",
+  "旅の目的別に選ぶシンガポールのホテル10軒",
+  "열 가지 여행을 위한 싱가포르 호텔 열 곳",
+  "Dix hôtels à Singapour pour dix voyages différents",
+  "عشرة فنادق في سنغافورة لعشر رحلات مختلفة",
+  "Diez hoteles de Singapur para diez viajes distintos"
+ ],
+ "Mandapa, Capella Ubud or Buahan? Where to stay near Ubud": [
+  "Mandapa, Capella Ubud, atau Buahan? Pilihan menginap di sekitar Ubud",
+  "Mandapa、Capella Ubud 还是 Buahan？乌布周边住宿指南",
+  "Mandapa、Capella Ubud 還是 Buahan？烏布周邊住宿指南",
+  "マンダパ、カペラ ウブド、ブアハン。ウブド近郊ならどこに泊まる？",
+  "만다파, 카펠라 우붓, 부아한 중 우붓 근교 숙소는 어디로 할까?",
+  "Mandapa, Capella Ubud ou Buahan ? Où dormir près d’Ubud",
+  "ماندابا أم كابيلا أوبود أم بواهان؟ أين تقيم قرب أوبود؟",
+  "¿Mandapa, Capella Ubud o Buahan? Dónde alojarse cerca de Ubud"
+ ],
+ "Where to stay on a first trip to Bangkok": [
+  "Pilihan menginap untuk kunjungan pertama ke Bangkok",
+  "初到曼谷，住在哪里？",
+  "第一次去曼谷，住哪裏好？",
+  "初めてのバンコク、どこに泊まる？",
+  "첫 방콕 여행, 어디에 묵을까?",
+  "Où dormir pour un premier séjour à Bangkok",
+  "أين تقيم في رحلتك الأولى إلى بانكوك؟",
+  "Dónde alojarse en tu primer viaje a Bangkok"
+ ],
+ "A Bali honeymoon from the cliffs of Uluwatu to Jimbaran Bay": [
+  "Bulan madu di Bali dari tebing Uluwatu hingga Teluk Jimbaran",
+  "巴厘岛蜜月之旅，从乌鲁瓦图悬崖到金巴兰湾",
+  "峇里島蜜月之旅，從烏魯瓦圖懸崖到金巴蘭灣",
+  "ウルワツの断崖からジンバラン湾へ、バリ島のハネムーン",
+  "울루와투 절벽에서 짐바란 만까지, 발리 신혼여행",
+  "Lune de miel à Bali, des falaises d’Uluwatu à la baie de Jimbaran",
+  "شهر عسل في بالي من منحدرات أولواتو إلى خليج جيمباران",
+  "Luna de miel en Bali, de los acantilados de Uluwatu a la bahía de Jimbaran"
+ ],
+ "One night on Bangkok’s Chao Phraya River": [
+  "Semalam di Sungai Chao Phraya, Bangkok",
+  "曼谷湄南河畔的一夜",
+  "曼谷昭披耶河畔的一夜",
+  "バンコク、チャオプラヤー川のほとりで過ごす一夜",
+  "방콕 짜오프라야강에서 보내는 하룻밤",
+  "Une nuit sur le Chao Phraya à Bangkok",
+  "ليلة على نهر تشاو فرايا في بانكوك",
+  "Una noche en el río Chao Phraya de Bangkok"
+ ],
+ "Where to stay in Tokyo, neighbourhood by neighbourhood": [
+  "Panduan menginap di Tokyo menurut kawasan",
+  "东京分区住宿指南",
+  "東京各區住宿指南",
+  "エリア別に選ぶ東京の宿",
+  "도쿄 지역별 숙소 가이드",
+  "Où dormir à Tokyo, quartier par quartier",
+  "أين تقيم في طوكيو؟ دليل الأحياء",
+  "Dónde alojarse en Tokio, barrio por barrio"
+ ],
+ "Four MICHELIN-starred tables in Hong Kong, by occasion": [
+  "Empat restoran berbintang MICHELIN di Hong Kong untuk berbagai acara",
+  "香港四家米其林星级餐厅，按场合挑选",
+  "按場合揀選四間香港米芝蓮星級餐廳",
+  "シーン別に選ぶ香港のミシュラン星付きレストラン4軒",
+  "상황에 맞춰 고르는 홍콩 미쉐린 스타 레스토랑 네 곳",
+  "Quatre tables étoilées MICHELIN à Hong Kong selon l’occasion",
+  "أربعة مطاعم حائزة على نجوم ميشلان في هونغ كونغ لكل مناسبة",
+  "Cuatro restaurantes con estrellas MICHELIN en Hong Kong según la ocasión"
+ ],
+ "Five London stays with a distinctly British character": [
+  "Lima hotel di London dengan pesona khas Inggris",
+  "伦敦五家英伦风情酒店",
+  "倫敦五間充滿英倫風情的酒店",
+  "英国らしさが息づくロンドンのホテル5軒",
+  "영국의 개성이 살아 있는 런던 호텔 다섯 곳",
+  "Cinq hôtels londoniens au charme résolument britannique",
+  "خمسة فنادق في لندن بطابع بريطاني أصيل",
+  "Cinco hoteles londinenses con un marcado carácter británico"
+ ],
+ "A romantic weekend in Paris, from the rooftops to the Seine": [
+  "Akhir pekan romantis di Paris, dari atap kota hingga Sungai Seine",
+  "巴黎浪漫周末，从屋顶到塞纳河畔",
+  "巴黎浪漫週末，從天台到塞納河畔",
+  "屋上からセーヌ川まで、パリで過ごすロマンチックな週末",
+  "루프톱에서 센강까지, 파리에서 보내는 로맨틱한 주말",
+  "Un week-end romantique à Paris, des toits à la Seine",
+  "عطلة رومانسية في باريس من أسطح المباني إلى نهر السين",
+  "Un fin de semana romántico en París, de las azoteas al Sena"
+ ],
+ "Paris in December": [
+  "Paris di bulan Desember",
+  "十二月的巴黎",
+  "十二月的巴黎",
+  "12月のパリ",
+  "12월의 파리",
+  "Paris en décembre",
+  "باريس في ديسمبر",
+  "París en diciembre"
+ ],
+ "Beneath the frescoes of Le Train Bleu": [
+  "Di bawah lukisan dinding Le Train Bleu",
+  "在 Le Train Bleu 的壁画下",
+  "在 Le Train Bleu 的壁畫下",
+  "ル・トラン・ブルーのフレスコ画の下で",
+  "르 트랭 블루의 프레스코화 아래에서",
+  "Sous les fresques du Train Bleu",
+  "تحت جداريات Le Train Bleu",
+  "Bajo los frescos de Le Train Bleu"
+ ],
+ "A corner suite at Grand Hôtel du Louvre": [
+  "Suite sudut di Grand Hôtel du Louvre",
+  "Grand Hôtel du Louvre 的转角套房",
+  "Grand Hôtel du Louvre 的轉角套房",
+  "グラン オテル デュ ルーヴルのコーナースイート",
+  "그랑 호텔 뒤 루브르의 코너 스위트",
+  "Une suite d’angle au Grand Hôtel du Louvre",
+  "جناح زاوية في Grand Hôtel du Louvre",
+  "Una suite de esquina en el Grand Hôtel du Louvre"
+ ],
+ "Guide": [
+  "Panduan",
+  "指南",
+  "指南",
+  "ガイド",
+  "가이드",
+  "Guide",
+  "دليل",
+  "Guía"
+ ],
+ "Elite Luxury": [
+  "Wisata Mewah",
+  "奢华旅行",
+  "奢華旅遊",
+  "ラグジュアリー",
+  "럭셔리 여행",
+  "Luxe",
+  "السفر الفاخر",
+  "Lujo"
+ ],
+ "Hotel Edit": [
+  "Pilihan Hotel",
+  "酒店精选",
+  "酒店精選",
+  "ホテル特集",
+  "호텔 추천",
+  "Sélection d’hôtels",
+  "فنادق مختارة",
+  "Hoteles seleccionados"
+ ],
+ "Dining Edit": [
+  "Pilihan Kuliner",
+  "餐厅精选",
+  "餐廳精選",
+  "レストラン特集",
+  "맛집 추천",
+  "Sélection de restaurants",
+  "مطاعم مختارة",
+  "Restaurantes seleccionados"
+ ],
+ "From my camera roll": [
+  "Dari galeri foto saya",
+  "我的相册",
+  "我的相簿",
+  "私のカメラロールから",
+  "내 사진첩에서",
+  "Dans ma pellicule",
+  "من ألبوم صوري",
+  "De mi galería"
+ ],
+ "From my": [
+  "Dari",
+  "我的",
+  "我的",
+  "私の",
+  "나의",
+  "Dans ma",
+  "من",
+  "De mi"
+ ],
+ "camera roll": [
+  "galeri foto saya",
+  "相册",
+  "相簿",
+  "カメラロール",
+  "사진첩",
+  "pellicule",
+  "ألبوم صوري",
+  "galería"
+ ],
+ "Off camera, I’m into weight training and melodic techno. My cat takes up a surprising amount of my camera roll.": [
+  "Di luar kegiatan memotret, saya suka latihan beban dan musik melodic techno. Galeri ponsel saya ternyata penuh dengan foto kucing saya.",
+  "放下相机后，我喜欢力量训练和旋律科技舞曲。我的猫在手机相册里占了惊人的篇幅。",
+  "放下相機後，我喜歡重量訓練和旋律科技舞曲。手機相簿裏有多得令人意想不到的貓相。",
+  "カメラを置いたら、筋トレとメロディックテクノに夢中です。カメラロールは驚くほど愛猫の写真で埋まっています。",
+  "촬영을 쉬는 날에는 웨이트 트레이닝과 멜로딕 테크노를 즐깁니다. 사진첩에는 놀랄 만큼 고양이 사진이 많아요.",
+  "Loin de l’objectif, j’aime la musculation et la techno mélodique. Mon chat occupe une place étonnante dans ma pellicule.",
+  "بعيداً عن الكاميرا، أحب تمارين الأثقال وموسيقى التكنو الميلودية. وتشغل صور قطتي مساحة مدهشة من ألبوم صوري.",
+  "Cuando dejo la cámara, me gustan las pesas y el techno melódico. Mi gato ocupa un espacio sorprendente en mi galería de fotos."
+ ],
+ "I’m from West Java, Indonesia, and now live in London, where I work in social media strategy. I’m also the photographer, filmmaker and writer behind Sourmimosa, my journal of luxury hotels and fine dining.": [
+  "Saya berasal dari Jawa Barat, Indonesia, dan kini tinggal di London, tempat saya bekerja di bidang strategi media sosial. Saya juga fotografer, pembuat film, dan penulis di balik Sourmimosa, jurnal saya tentang hotel mewah dan kuliner kelas atas.",
+  "我来自印度尼西亚西爪哇省，现居伦敦，从事社交媒体策略工作。我也是 Sourmimosa 的摄影师、影片制作人和作者，在这里记录奢华酒店与精致餐饮。",
+  "我來自印尼西爪哇，現居倫敦，從事社交媒體策略工作。我亦是 Sourmimosa 的攝影師、影片製作人和作者，記錄奢華酒店及精緻餐飲體驗。",
+  "インドネシアの西ジャワ州出身で、現在はロンドンでSNS戦略の仕事をしています。高級ホテルと美食を綴るSourmimosaでは、写真、映像、執筆を手がけています。",
+  "인도네시아 서자바 출신으로 지금은 런던에서 소셜 미디어 전략을 담당합니다. 럭셔리 호텔과 파인 다이닝을 기록하는 Sourmimosa에서 사진과 영상을 찍고 글을 씁니다.",
+  "Originaire de Java occidental, en Indonésie, je vis aujourd’hui à Londres où je travaille dans la stratégie des réseaux sociaux. Je signe aussi les photos, les films et les textes de Sourmimosa, mon journal consacré aux hôtels de luxe et à la gastronomie.",
+  "أنا من جاوة الغربية في إندونيسيا وأعيش الآن في لندن حيث أعمل في مجال استراتيجيات التواصل الاجتماعي. وأنا أيضاً المصور وصانع الأفلام والكاتب وراء Sourmimosa، مجلتي عن الفنادق الفاخرة وفنون الطهي.",
+  "Soy de Java Occidental, Indonesia, y vivo en Londres, donde trabajo en estrategia de redes sociales. También soy el fotógrafo, cineasta y autor de Sourmimosa, mi revista de hoteles de lujo y alta cocina."
+ ],
+ "Paris": [
+  "Paris",
+  "巴黎",
+  "巴黎",
+  "パリ",
+  "파리",
+  "Paris",
+  "باريس",
+  "París"
+ ],
+ "The Paris Edit": [
+  "Pilihan di Paris",
+  "巴黎精选",
+  "巴黎精選",
+  "パリ特集",
+  "파리 추천",
+  "Sélection à Paris",
+  "مختارات باريس",
+  "Selección de París"
+ ],
+ "Explore Paris": [
+  "Jelajahi Paris",
+  "探索巴黎",
+  "探索巴黎",
+  "パリを巡る",
+  "파리 둘러보기",
+  "Explorer Paris",
+  "استكشف باريس",
+  "Descubre París"
+ ],
+ "All places in Paris": [
+  "Semua tempat di Paris",
+  "巴黎的所有地点",
+  "巴黎所有地點",
+  "パリの全スポット",
+  "파리의 모든 장소",
+  "Toutes les adresses à Paris",
+  "كل الأماكن في باريس",
+  "Todos los lugares de París"
+ ],
+ "More in Paris": [
+  "Lainnya di Paris",
+  "更多巴黎精选",
+  "更多巴黎精選",
+  "パリのおすすめ",
+  "파리 더 보기",
+  "À voir aussi à Paris",
+  "المزيد في باريس",
+  "Más en París"
+ ],
+ "Paris guide": [
+  "Panduan Paris",
+  "巴黎指南",
+  "巴黎指南",
+  "パリガイド",
+  "파리 가이드",
+  "Guide de Paris",
+  "دليل باريس",
+  "Guía de París"
+ ],
+ "Paris / Hotels": [
+  "Paris / Hotel",
+  "巴黎 / 酒店",
+  "巴黎 / 酒店",
+  "パリ / ホテル",
+  "파리 / 호텔",
+  "Paris / Hôtels",
+  "باريس / الفنادق",
+  "París / Hoteles"
+ ],
+ "Hotels / Paris": [
+  "Hotel / Paris",
+  "酒店 / 巴黎",
+  "酒店 / 巴黎",
+  "ホテル / パリ",
+  "호텔 / 파리",
+  "Hôtels / Paris",
+  "الفنادق / باريس",
+  "Hoteles / París"
+ ],
+ "Hotels in Paris": [
+  "Hotel di Paris",
+  "巴黎酒店",
+  "巴黎酒店",
+  "パリのホテル",
+  "파리 호텔",
+  "Hôtels à Paris",
+  "الفنادق في باريس",
+  "Hoteles en París"
+ ],
+ "Paris / Dining": [
+  "Paris / Kuliner",
+  "巴黎 / 餐饮",
+  "巴黎 / 餐飲",
+  "パリ / グルメ",
+  "파리 / 미식",
+  "Paris / Restaurants",
+  "باريس / المطاعم",
+  "París / Gastronomía"
+ ],
+ "Dining / Paris": [
+  "Kuliner / Paris",
+  "餐饮 / 巴黎",
+  "餐飲 / 巴黎",
+  "グルメ / パリ",
+  "미식 / 파리",
+  "Restaurants / Paris",
+  "المطاعم / باريس",
+  "Gastronomía / París"
+ ],
+ "Dining in Paris": [
+  "Kuliner di Paris",
+  "巴黎餐饮",
+  "巴黎餐飲",
+  "パリのグルメ",
+  "파리 미식",
+  "Restaurants à Paris",
+  "المطاعم في باريس",
+  "Gastronomía en París"
+ ],
+ "Paris / Experiences": [
+  "Paris / Pengalaman",
+  "巴黎 / 旅行体验",
+  "巴黎 / 旅遊體驗",
+  "パリ / 体験",
+  "파리 / 체험",
+  "Paris / Expériences",
+  "باريس / التجارب",
+  "París / Experiencias"
+ ],
+ "Experiences / Paris": [
+  "Pengalaman / Paris",
+  "旅行体验 / 巴黎",
+  "旅遊體驗 / 巴黎",
+  "体験 / パリ",
+  "체험 / 파리",
+  "Expériences / Paris",
+  "التجارب / باريس",
+  "Experiencias / París"
+ ],
+ "Experiences in Paris": [
+  "Pengalaman di Paris",
+  "巴黎旅行体验",
+  "巴黎旅遊體驗",
+  "パリの体験",
+  "파리 체험",
+  "Expériences à Paris",
+  "التجارب في باريس",
+  "Experiencias en París"
+ ],
+ "Paris / Hotel comparison": [
+  "Paris / Perbandingan hotel",
+  "巴黎 / 酒店对比",
+  "巴黎 / 酒店比較",
+  "パリ / ホテル比較",
+  "파리 / 호텔 비교",
+  "Paris / Comparatif d’hôtels",
+  "باريس / مقارنة الفنادق",
+  "París / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Paris": [
+  "Perbandingan hotel / Paris",
+  "酒店对比 / 巴黎",
+  "酒店比較 / 巴黎",
+  "ホテル比較 / パリ",
+  "호텔 비교 / 파리",
+  "Comparatif d’hôtels / Paris",
+  "مقارنة الفنادق / باريس",
+  "Comparativa de hoteles / París"
+ ],
+ "Paris / City guide": [
+  "Paris / Panduan kota",
+  "巴黎 / 城市指南",
+  "巴黎 / 城市指南",
+  "パリ / 街歩きガイド",
+  "파리 / 도시 가이드",
+  "Paris / Guide de la ville",
+  "باريس / دليل المدينة",
+  "París / Guía de la ciudad"
+ ],
+ "City guide / Paris": [
+  "Panduan kota / Paris",
+  "城市指南 / 巴黎",
+  "城市指南 / 巴黎",
+  "街歩きガイド / パリ",
+  "도시 가이드 / 파리",
+  "Guide de la ville / Paris",
+  "دليل المدينة / باريس",
+  "Guía de la ciudad / París"
+ ],
+ "Paris / First visit": [
+  "Paris / Kunjungan pertama",
+  "巴黎 / 初次到访",
+  "巴黎 / 初次到訪",
+  "パリ / 初めての旅",
+  "파리 / 첫 방문",
+  "Paris / Première visite",
+  "باريس / الزيارة الأولى",
+  "París / Primera visita"
+ ],
+ "First visit / Paris": [
+  "Kunjungan pertama / Paris",
+  "初次到访 / 巴黎",
+  "初次到訪 / 巴黎",
+  "初めての旅 / パリ",
+  "첫 방문 / 파리",
+  "Première visite / Paris",
+  "الزيارة الأولى / باريس",
+  "Primera visita / París"
+ ],
+ "Paris / Itinerary": [
+  "Paris / Rencana perjalanan",
+  "巴黎 / 旅行路线",
+  "巴黎 / 旅遊行程",
+  "パリ / モデルコース",
+  "파리 / 여행 일정",
+  "Paris / Itinéraire",
+  "باريس / برنامج الرحلة",
+  "París / Itinerario"
+ ],
+ "Itinerary / Paris": [
+  "Rencana perjalanan / Paris",
+  "旅行路线 / 巴黎",
+  "旅遊行程 / 巴黎",
+  "モデルコース / パリ",
+  "여행 일정 / 파리",
+  "Itinéraire / Paris",
+  "برنامج الرحلة / باريس",
+  "Itinerario / París"
+ ],
+ "Paris / Portfolio": [
+  "Paris / Portofolio",
+  "巴黎 / 作品集",
+  "巴黎 / 作品集",
+  "パリ / 作品集",
+  "파리 / 포트폴리오",
+  "Paris / Portfolio",
+  "باريس / أعمالي",
+  "París / Portafolio"
+ ],
+ "Portfolio / Paris": [
+  "Portofolio / Paris",
+  "作品集 / 巴黎",
+  "作品集 / 巴黎",
+  "作品集 / パリ",
+  "포트폴리오 / 파리",
+  "Portfolio / Paris",
+  "أعمالي / باريس",
+  "Portafolio / París"
+ ],
+ "Paris / Destination": [
+  "Paris / Destinasi",
+  "巴黎 / 目的地",
+  "巴黎 / 目的地",
+  "パリ / 旅先",
+  "파리 / 여행지",
+  "Paris / Destination",
+  "باريس / الوجهة",
+  "París / Destino"
+ ],
+ "Destination / Paris": [
+  "Destinasi / Paris",
+  "目的地 / 巴黎",
+  "目的地 / 巴黎",
+  "旅先 / パリ",
+  "여행지 / 파리",
+  "Destination / Paris",
+  "الوجهة / باريس",
+  "Destino / París"
+ ],
+ "Paris / Instagram Reel": [
+  "Paris / Instagram Reel",
+  "巴黎 / Instagram Reel",
+  "巴黎 / Instagram Reel",
+  "パリ / Instagram Reel",
+  "파리 / Instagram Reel",
+  "Paris / Instagram Reel",
+  "باريس / Instagram Reel",
+  "París / Instagram Reel"
+ ],
+ "Instagram Reel / Paris": [
+  "Instagram Reel / Paris",
+  "Instagram Reel / 巴黎",
+  "Instagram Reel / 巴黎",
+  "Instagram Reel / パリ",
+  "Instagram Reel / 파리",
+  "Instagram Reel / Paris",
+  "Instagram Reel / باريس",
+  "Instagram Reel / París"
+ ],
+ "London": [
+  "London",
+  "伦敦",
+  "倫敦",
+  "ロンドン",
+  "런던",
+  "Londres",
+  "لندن",
+  "Londres"
+ ],
+ "The London Edit": [
+  "Pilihan di London",
+  "伦敦精选",
+  "倫敦精選",
+  "ロンドン特集",
+  "런던 추천",
+  "Sélection à Londres",
+  "مختارات لندن",
+  "Selección de Londres"
+ ],
+ "Explore London": [
+  "Jelajahi London",
+  "探索伦敦",
+  "探索倫敦",
+  "ロンドンを巡る",
+  "런던 둘러보기",
+  "Explorer Londres",
+  "استكشف لندن",
+  "Descubre Londres"
+ ],
+ "All places in London": [
+  "Semua tempat di London",
+  "伦敦的所有地点",
+  "倫敦所有地點",
+  "ロンドンの全スポット",
+  "런던의 모든 장소",
+  "Toutes les adresses à Londres",
+  "كل الأماكن في لندن",
+  "Todos los lugares de Londres"
+ ],
+ "More in London": [
+  "Lainnya di London",
+  "更多伦敦精选",
+  "更多倫敦精選",
+  "ロンドンのおすすめ",
+  "런던 더 보기",
+  "À voir aussi à Londres",
+  "المزيد في لندن",
+  "Más en Londres"
+ ],
+ "London guide": [
+  "Panduan London",
+  "伦敦指南",
+  "倫敦指南",
+  "ロンドンガイド",
+  "런던 가이드",
+  "Guide de Londres",
+  "دليل لندن",
+  "Guía de Londres"
+ ],
+ "London / Hotels": [
+  "London / Hotel",
+  "伦敦 / 酒店",
+  "倫敦 / 酒店",
+  "ロンドン / ホテル",
+  "런던 / 호텔",
+  "Londres / Hôtels",
+  "لندن / الفنادق",
+  "Londres / Hoteles"
+ ],
+ "Hotels / London": [
+  "Hotel / London",
+  "酒店 / 伦敦",
+  "酒店 / 倫敦",
+  "ホテル / ロンドン",
+  "호텔 / 런던",
+  "Hôtels / Londres",
+  "الفنادق / لندن",
+  "Hoteles / Londres"
+ ],
+ "Hotels in London": [
+  "Hotel di London",
+  "伦敦酒店",
+  "倫敦酒店",
+  "ロンドンのホテル",
+  "런던 호텔",
+  "Hôtels à Londres",
+  "الفنادق في لندن",
+  "Hoteles en Londres"
+ ],
+ "London / Dining": [
+  "London / Kuliner",
+  "伦敦 / 餐饮",
+  "倫敦 / 餐飲",
+  "ロンドン / グルメ",
+  "런던 / 미식",
+  "Londres / Restaurants",
+  "لندن / المطاعم",
+  "Londres / Gastronomía"
+ ],
+ "Dining / London": [
+  "Kuliner / London",
+  "餐饮 / 伦敦",
+  "餐飲 / 倫敦",
+  "グルメ / ロンドン",
+  "미식 / 런던",
+  "Restaurants / Londres",
+  "المطاعم / لندن",
+  "Gastronomía / Londres"
+ ],
+ "Dining in London": [
+  "Kuliner di London",
+  "伦敦餐饮",
+  "倫敦餐飲",
+  "ロンドンのグルメ",
+  "런던 미식",
+  "Restaurants à Londres",
+  "المطاعم في لندن",
+  "Gastronomía en Londres"
+ ],
+ "London / Experiences": [
+  "London / Pengalaman",
+  "伦敦 / 旅行体验",
+  "倫敦 / 旅遊體驗",
+  "ロンドン / 体験",
+  "런던 / 체험",
+  "Londres / Expériences",
+  "لندن / التجارب",
+  "Londres / Experiencias"
+ ],
+ "Experiences / London": [
+  "Pengalaman / London",
+  "旅行体验 / 伦敦",
+  "旅遊體驗 / 倫敦",
+  "体験 / ロンドン",
+  "체험 / 런던",
+  "Expériences / Londres",
+  "التجارب / لندن",
+  "Experiencias / Londres"
+ ],
+ "Experiences in London": [
+  "Pengalaman di London",
+  "伦敦旅行体验",
+  "倫敦旅遊體驗",
+  "ロンドンの体験",
+  "런던 체험",
+  "Expériences à Londres",
+  "التجارب في لندن",
+  "Experiencias en Londres"
+ ],
+ "London / Hotel comparison": [
+  "London / Perbandingan hotel",
+  "伦敦 / 酒店对比",
+  "倫敦 / 酒店比較",
+  "ロンドン / ホテル比較",
+  "런던 / 호텔 비교",
+  "Londres / Comparatif d’hôtels",
+  "لندن / مقارنة الفنادق",
+  "Londres / Comparativa de hoteles"
+ ],
+ "Hotel comparison / London": [
+  "Perbandingan hotel / London",
+  "酒店对比 / 伦敦",
+  "酒店比較 / 倫敦",
+  "ホテル比較 / ロンドン",
+  "호텔 비교 / 런던",
+  "Comparatif d’hôtels / Londres",
+  "مقارنة الفنادق / لندن",
+  "Comparativa de hoteles / Londres"
+ ],
+ "London / City guide": [
+  "London / Panduan kota",
+  "伦敦 / 城市指南",
+  "倫敦 / 城市指南",
+  "ロンドン / 街歩きガイド",
+  "런던 / 도시 가이드",
+  "Londres / Guide de la ville",
+  "لندن / دليل المدينة",
+  "Londres / Guía de la ciudad"
+ ],
+ "City guide / London": [
+  "Panduan kota / London",
+  "城市指南 / 伦敦",
+  "城市指南 / 倫敦",
+  "街歩きガイド / ロンドン",
+  "도시 가이드 / 런던",
+  "Guide de la ville / Londres",
+  "دليل المدينة / لندن",
+  "Guía de la ciudad / Londres"
+ ],
+ "London / First visit": [
+  "London / Kunjungan pertama",
+  "伦敦 / 初次到访",
+  "倫敦 / 初次到訪",
+  "ロンドン / 初めての旅",
+  "런던 / 첫 방문",
+  "Londres / Première visite",
+  "لندن / الزيارة الأولى",
+  "Londres / Primera visita"
+ ],
+ "First visit / London": [
+  "Kunjungan pertama / London",
+  "初次到访 / 伦敦",
+  "初次到訪 / 倫敦",
+  "初めての旅 / ロンドン",
+  "첫 방문 / 런던",
+  "Première visite / Londres",
+  "الزيارة الأولى / لندن",
+  "Primera visita / Londres"
+ ],
+ "London / Itinerary": [
+  "London / Rencana perjalanan",
+  "伦敦 / 旅行路线",
+  "倫敦 / 旅遊行程",
+  "ロンドン / モデルコース",
+  "런던 / 여행 일정",
+  "Londres / Itinéraire",
+  "لندن / برنامج الرحلة",
+  "Londres / Itinerario"
+ ],
+ "Itinerary / London": [
+  "Rencana perjalanan / London",
+  "旅行路线 / 伦敦",
+  "旅遊行程 / 倫敦",
+  "モデルコース / ロンドン",
+  "여행 일정 / 런던",
+  "Itinéraire / Londres",
+  "برنامج الرحلة / لندن",
+  "Itinerario / Londres"
+ ],
+ "London / Portfolio": [
+  "London / Portofolio",
+  "伦敦 / 作品集",
+  "倫敦 / 作品集",
+  "ロンドン / 作品集",
+  "런던 / 포트폴리오",
+  "Londres / Portfolio",
+  "لندن / أعمالي",
+  "Londres / Portafolio"
+ ],
+ "Portfolio / London": [
+  "Portofolio / London",
+  "作品集 / 伦敦",
+  "作品集 / 倫敦",
+  "作品集 / ロンドン",
+  "포트폴리오 / 런던",
+  "Portfolio / Londres",
+  "أعمالي / لندن",
+  "Portafolio / Londres"
+ ],
+ "London / Destination": [
+  "London / Destinasi",
+  "伦敦 / 目的地",
+  "倫敦 / 目的地",
+  "ロンドン / 旅先",
+  "런던 / 여행지",
+  "Londres / Destination",
+  "لندن / الوجهة",
+  "Londres / Destino"
+ ],
+ "Destination / London": [
+  "Destinasi / London",
+  "目的地 / 伦敦",
+  "目的地 / 倫敦",
+  "旅先 / ロンドン",
+  "여행지 / 런던",
+  "Destination / Londres",
+  "الوجهة / لندن",
+  "Destino / Londres"
+ ],
+ "London / Instagram Reel": [
+  "London / Instagram Reel",
+  "伦敦 / Instagram Reel",
+  "倫敦 / Instagram Reel",
+  "ロンドン / Instagram Reel",
+  "런던 / Instagram Reel",
+  "Londres / Instagram Reel",
+  "لندن / Instagram Reel",
+  "Londres / Instagram Reel"
+ ],
+ "Instagram Reel / London": [
+  "Instagram Reel / London",
+  "Instagram Reel / 伦敦",
+  "Instagram Reel / 倫敦",
+  "Instagram Reel / ロンドン",
+  "Instagram Reel / 런던",
+  "Instagram Reel / Londres",
+  "Instagram Reel / لندن",
+  "Instagram Reel / Londres"
+ ],
+ "Bali": [
+  "Bali",
+  "巴厘岛",
+  "峇里島",
+  "バリ島",
+  "발리",
+  "Bali",
+  "بالي",
+  "Bali"
+ ],
+ "The Bali Edit": [
+  "Pilihan di Bali",
+  "巴厘岛精选",
+  "峇里島精選",
+  "バリ島特集",
+  "발리 추천",
+  "Sélection à Bali",
+  "مختارات بالي",
+  "Selección de Bali"
+ ],
+ "Explore Bali": [
+  "Jelajahi Bali",
+  "探索巴厘岛",
+  "探索峇里島",
+  "バリ島を巡る",
+  "발리 둘러보기",
+  "Explorer Bali",
+  "استكشف بالي",
+  "Descubre Bali"
+ ],
+ "All places in Bali": [
+  "Semua tempat di Bali",
+  "巴厘岛的所有地点",
+  "峇里島所有地點",
+  "バリ島の全スポット",
+  "발리의 모든 장소",
+  "Toutes les adresses à Bali",
+  "كل الأماكن في بالي",
+  "Todos los lugares de Bali"
+ ],
+ "More in Bali": [
+  "Lainnya di Bali",
+  "更多巴厘岛精选",
+  "更多峇里島精選",
+  "バリ島のおすすめ",
+  "발리 더 보기",
+  "À voir aussi à Bali",
+  "المزيد في بالي",
+  "Más en Bali"
+ ],
+ "Bali guide": [
+  "Panduan Bali",
+  "巴厘岛指南",
+  "峇里島指南",
+  "バリ島ガイド",
+  "발리 가이드",
+  "Guide de Bali",
+  "دليل بالي",
+  "Guía de Bali"
+ ],
+ "Bali / Hotels": [
+  "Bali / Hotel",
+  "巴厘岛 / 酒店",
+  "峇里島 / 酒店",
+  "バリ島 / ホテル",
+  "발리 / 호텔",
+  "Bali / Hôtels",
+  "بالي / الفنادق",
+  "Bali / Hoteles"
+ ],
+ "Hotels / Bali": [
+  "Hotel / Bali",
+  "酒店 / 巴厘岛",
+  "酒店 / 峇里島",
+  "ホテル / バリ島",
+  "호텔 / 발리",
+  "Hôtels / Bali",
+  "الفنادق / بالي",
+  "Hoteles / Bali"
+ ],
+ "Hotels in Bali": [
+  "Hotel di Bali",
+  "巴厘岛酒店",
+  "峇里島酒店",
+  "バリ島のホテル",
+  "발리 호텔",
+  "Hôtels à Bali",
+  "الفنادق في بالي",
+  "Hoteles en Bali"
+ ],
+ "Bali / Dining": [
+  "Bali / Kuliner",
+  "巴厘岛 / 餐饮",
+  "峇里島 / 餐飲",
+  "バリ島 / グルメ",
+  "발리 / 미식",
+  "Bali / Restaurants",
+  "بالي / المطاعم",
+  "Bali / Gastronomía"
+ ],
+ "Dining / Bali": [
+  "Kuliner / Bali",
+  "餐饮 / 巴厘岛",
+  "餐飲 / 峇里島",
+  "グルメ / バリ島",
+  "미식 / 발리",
+  "Restaurants / Bali",
+  "المطاعم / بالي",
+  "Gastronomía / Bali"
+ ],
+ "Dining in Bali": [
+  "Kuliner di Bali",
+  "巴厘岛餐饮",
+  "峇里島餐飲",
+  "バリ島のグルメ",
+  "발리 미식",
+  "Restaurants à Bali",
+  "المطاعم في بالي",
+  "Gastronomía en Bali"
+ ],
+ "Bali / Experiences": [
+  "Bali / Pengalaman",
+  "巴厘岛 / 旅行体验",
+  "峇里島 / 旅遊體驗",
+  "バリ島 / 体験",
+  "발리 / 체험",
+  "Bali / Expériences",
+  "بالي / التجارب",
+  "Bali / Experiencias"
+ ],
+ "Experiences / Bali": [
+  "Pengalaman / Bali",
+  "旅行体验 / 巴厘岛",
+  "旅遊體驗 / 峇里島",
+  "体験 / バリ島",
+  "체험 / 발리",
+  "Expériences / Bali",
+  "التجارب / بالي",
+  "Experiencias / Bali"
+ ],
+ "Experiences in Bali": [
+  "Pengalaman di Bali",
+  "巴厘岛旅行体验",
+  "峇里島旅遊體驗",
+  "バリ島の体験",
+  "발리 체험",
+  "Expériences à Bali",
+  "التجارب في بالي",
+  "Experiencias en Bali"
+ ],
+ "Bali / Hotel comparison": [
+  "Bali / Perbandingan hotel",
+  "巴厘岛 / 酒店对比",
+  "峇里島 / 酒店比較",
+  "バリ島 / ホテル比較",
+  "발리 / 호텔 비교",
+  "Bali / Comparatif d’hôtels",
+  "بالي / مقارنة الفنادق",
+  "Bali / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Bali": [
+  "Perbandingan hotel / Bali",
+  "酒店对比 / 巴厘岛",
+  "酒店比較 / 峇里島",
+  "ホテル比較 / バリ島",
+  "호텔 비교 / 발리",
+  "Comparatif d’hôtels / Bali",
+  "مقارنة الفنادق / بالي",
+  "Comparativa de hoteles / Bali"
+ ],
+ "Bali / City guide": [
+  "Bali / Panduan kota",
+  "巴厘岛 / 城市指南",
+  "峇里島 / 城市指南",
+  "バリ島 / 街歩きガイド",
+  "발리 / 도시 가이드",
+  "Bali / Guide de la ville",
+  "بالي / دليل المدينة",
+  "Bali / Guía de la ciudad"
+ ],
+ "City guide / Bali": [
+  "Panduan kota / Bali",
+  "城市指南 / 巴厘岛",
+  "城市指南 / 峇里島",
+  "街歩きガイド / バリ島",
+  "도시 가이드 / 발리",
+  "Guide de la ville / Bali",
+  "دليل المدينة / بالي",
+  "Guía de la ciudad / Bali"
+ ],
+ "Bali / First visit": [
+  "Bali / Kunjungan pertama",
+  "巴厘岛 / 初次到访",
+  "峇里島 / 初次到訪",
+  "バリ島 / 初めての旅",
+  "발리 / 첫 방문",
+  "Bali / Première visite",
+  "بالي / الزيارة الأولى",
+  "Bali / Primera visita"
+ ],
+ "First visit / Bali": [
+  "Kunjungan pertama / Bali",
+  "初次到访 / 巴厘岛",
+  "初次到訪 / 峇里島",
+  "初めての旅 / バリ島",
+  "첫 방문 / 발리",
+  "Première visite / Bali",
+  "الزيارة الأولى / بالي",
+  "Primera visita / Bali"
+ ],
+ "Bali / Itinerary": [
+  "Bali / Rencana perjalanan",
+  "巴厘岛 / 旅行路线",
+  "峇里島 / 旅遊行程",
+  "バリ島 / モデルコース",
+  "발리 / 여행 일정",
+  "Bali / Itinéraire",
+  "بالي / برنامج الرحلة",
+  "Bali / Itinerario"
+ ],
+ "Itinerary / Bali": [
+  "Rencana perjalanan / Bali",
+  "旅行路线 / 巴厘岛",
+  "旅遊行程 / 峇里島",
+  "モデルコース / バリ島",
+  "여행 일정 / 발리",
+  "Itinéraire / Bali",
+  "برنامج الرحلة / بالي",
+  "Itinerario / Bali"
+ ],
+ "Bali / Portfolio": [
+  "Bali / Portofolio",
+  "巴厘岛 / 作品集",
+  "峇里島 / 作品集",
+  "バリ島 / 作品集",
+  "발리 / 포트폴리오",
+  "Bali / Portfolio",
+  "بالي / أعمالي",
+  "Bali / Portafolio"
+ ],
+ "Portfolio / Bali": [
+  "Portofolio / Bali",
+  "作品集 / 巴厘岛",
+  "作品集 / 峇里島",
+  "作品集 / バリ島",
+  "포트폴리오 / 발리",
+  "Portfolio / Bali",
+  "أعمالي / بالي",
+  "Portafolio / Bali"
+ ],
+ "Bali / Destination": [
+  "Bali / Destinasi",
+  "巴厘岛 / 目的地",
+  "峇里島 / 目的地",
+  "バリ島 / 旅先",
+  "발리 / 여행지",
+  "Bali / Destination",
+  "بالي / الوجهة",
+  "Bali / Destino"
+ ],
+ "Destination / Bali": [
+  "Destinasi / Bali",
+  "目的地 / 巴厘岛",
+  "目的地 / 峇里島",
+  "旅先 / バリ島",
+  "여행지 / 발리",
+  "Destination / Bali",
+  "الوجهة / بالي",
+  "Destino / Bali"
+ ],
+ "Bali / Instagram Reel": [
+  "Bali / Instagram Reel",
+  "巴厘岛 / Instagram Reel",
+  "峇里島 / Instagram Reel",
+  "バリ島 / Instagram Reel",
+  "발리 / Instagram Reel",
+  "Bali / Instagram Reel",
+  "بالي / Instagram Reel",
+  "Bali / Instagram Reel"
+ ],
+ "Instagram Reel / Bali": [
+  "Instagram Reel / Bali",
+  "Instagram Reel / 巴厘岛",
+  "Instagram Reel / 峇里島",
+  "Instagram Reel / バリ島",
+  "Instagram Reel / 발리",
+  "Instagram Reel / Bali",
+  "Instagram Reel / بالي",
+  "Instagram Reel / Bali"
+ ],
+ "Bangkok": [
+  "Bangkok",
+  "曼谷",
+  "曼谷",
+  "バンコク",
+  "방콕",
+  "Bangkok",
+  "بانكوك",
+  "Bangkok"
+ ],
+ "The Bangkok Edit": [
+  "Pilihan di Bangkok",
+  "曼谷精选",
+  "曼谷精選",
+  "バンコク特集",
+  "방콕 추천",
+  "Sélection à Bangkok",
+  "مختارات بانكوك",
+  "Selección de Bangkok"
+ ],
+ "Explore Bangkok": [
+  "Jelajahi Bangkok",
+  "探索曼谷",
+  "探索曼谷",
+  "バンコクを巡る",
+  "방콕 둘러보기",
+  "Explorer Bangkok",
+  "استكشف بانكوك",
+  "Descubre Bangkok"
+ ],
+ "All places in Bangkok": [
+  "Semua tempat di Bangkok",
+  "曼谷的所有地点",
+  "曼谷所有地點",
+  "バンコクの全スポット",
+  "방콕의 모든 장소",
+  "Toutes les adresses à Bangkok",
+  "كل الأماكن في بانكوك",
+  "Todos los lugares de Bangkok"
+ ],
+ "More in Bangkok": [
+  "Lainnya di Bangkok",
+  "更多曼谷精选",
+  "更多曼谷精選",
+  "バンコクのおすすめ",
+  "방콕 더 보기",
+  "À voir aussi à Bangkok",
+  "المزيد في بانكوك",
+  "Más en Bangkok"
+ ],
+ "Bangkok guide": [
+  "Panduan Bangkok",
+  "曼谷指南",
+  "曼谷指南",
+  "バンコクガイド",
+  "방콕 가이드",
+  "Guide de Bangkok",
+  "دليل بانكوك",
+  "Guía de Bangkok"
+ ],
+ "Bangkok / Hotels": [
+  "Bangkok / Hotel",
+  "曼谷 / 酒店",
+  "曼谷 / 酒店",
+  "バンコク / ホテル",
+  "방콕 / 호텔",
+  "Bangkok / Hôtels",
+  "بانكوك / الفنادق",
+  "Bangkok / Hoteles"
+ ],
+ "Hotels / Bangkok": [
+  "Hotel / Bangkok",
+  "酒店 / 曼谷",
+  "酒店 / 曼谷",
+  "ホテル / バンコク",
+  "호텔 / 방콕",
+  "Hôtels / Bangkok",
+  "الفنادق / بانكوك",
+  "Hoteles / Bangkok"
+ ],
+ "Hotels in Bangkok": [
+  "Hotel di Bangkok",
+  "曼谷酒店",
+  "曼谷酒店",
+  "バンコクのホテル",
+  "방콕 호텔",
+  "Hôtels à Bangkok",
+  "الفنادق في بانكوك",
+  "Hoteles en Bangkok"
+ ],
+ "Bangkok / Dining": [
+  "Bangkok / Kuliner",
+  "曼谷 / 餐饮",
+  "曼谷 / 餐飲",
+  "バンコク / グルメ",
+  "방콕 / 미식",
+  "Bangkok / Restaurants",
+  "بانكوك / المطاعم",
+  "Bangkok / Gastronomía"
+ ],
+ "Dining / Bangkok": [
+  "Kuliner / Bangkok",
+  "餐饮 / 曼谷",
+  "餐飲 / 曼谷",
+  "グルメ / バンコク",
+  "미식 / 방콕",
+  "Restaurants / Bangkok",
+  "المطاعم / بانكوك",
+  "Gastronomía / Bangkok"
+ ],
+ "Dining in Bangkok": [
+  "Kuliner di Bangkok",
+  "曼谷餐饮",
+  "曼谷餐飲",
+  "バンコクのグルメ",
+  "방콕 미식",
+  "Restaurants à Bangkok",
+  "المطاعم في بانكوك",
+  "Gastronomía en Bangkok"
+ ],
+ "Bangkok / Experiences": [
+  "Bangkok / Pengalaman",
+  "曼谷 / 旅行体验",
+  "曼谷 / 旅遊體驗",
+  "バンコク / 体験",
+  "방콕 / 체험",
+  "Bangkok / Expériences",
+  "بانكوك / التجارب",
+  "Bangkok / Experiencias"
+ ],
+ "Experiences / Bangkok": [
+  "Pengalaman / Bangkok",
+  "旅行体验 / 曼谷",
+  "旅遊體驗 / 曼谷",
+  "体験 / バンコク",
+  "체험 / 방콕",
+  "Expériences / Bangkok",
+  "التجارب / بانكوك",
+  "Experiencias / Bangkok"
+ ],
+ "Experiences in Bangkok": [
+  "Pengalaman di Bangkok",
+  "曼谷旅行体验",
+  "曼谷旅遊體驗",
+  "バンコクの体験",
+  "방콕 체험",
+  "Expériences à Bangkok",
+  "التجارب في بانكوك",
+  "Experiencias en Bangkok"
+ ],
+ "Bangkok / Hotel comparison": [
+  "Bangkok / Perbandingan hotel",
+  "曼谷 / 酒店对比",
+  "曼谷 / 酒店比較",
+  "バンコク / ホテル比較",
+  "방콕 / 호텔 비교",
+  "Bangkok / Comparatif d’hôtels",
+  "بانكوك / مقارنة الفنادق",
+  "Bangkok / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Bangkok": [
+  "Perbandingan hotel / Bangkok",
+  "酒店对比 / 曼谷",
+  "酒店比較 / 曼谷",
+  "ホテル比較 / バンコク",
+  "호텔 비교 / 방콕",
+  "Comparatif d’hôtels / Bangkok",
+  "مقارنة الفنادق / بانكوك",
+  "Comparativa de hoteles / Bangkok"
+ ],
+ "Bangkok / City guide": [
+  "Bangkok / Panduan kota",
+  "曼谷 / 城市指南",
+  "曼谷 / 城市指南",
+  "バンコク / 街歩きガイド",
+  "방콕 / 도시 가이드",
+  "Bangkok / Guide de la ville",
+  "بانكوك / دليل المدينة",
+  "Bangkok / Guía de la ciudad"
+ ],
+ "City guide / Bangkok": [
+  "Panduan kota / Bangkok",
+  "城市指南 / 曼谷",
+  "城市指南 / 曼谷",
+  "街歩きガイド / バンコク",
+  "도시 가이드 / 방콕",
+  "Guide de la ville / Bangkok",
+  "دليل المدينة / بانكوك",
+  "Guía de la ciudad / Bangkok"
+ ],
+ "Bangkok / First visit": [
+  "Bangkok / Kunjungan pertama",
+  "曼谷 / 初次到访",
+  "曼谷 / 初次到訪",
+  "バンコク / 初めての旅",
+  "방콕 / 첫 방문",
+  "Bangkok / Première visite",
+  "بانكوك / الزيارة الأولى",
+  "Bangkok / Primera visita"
+ ],
+ "First visit / Bangkok": [
+  "Kunjungan pertama / Bangkok",
+  "初次到访 / 曼谷",
+  "初次到訪 / 曼谷",
+  "初めての旅 / バンコク",
+  "첫 방문 / 방콕",
+  "Première visite / Bangkok",
+  "الزيارة الأولى / بانكوك",
+  "Primera visita / Bangkok"
+ ],
+ "Bangkok / Itinerary": [
+  "Bangkok / Rencana perjalanan",
+  "曼谷 / 旅行路线",
+  "曼谷 / 旅遊行程",
+  "バンコク / モデルコース",
+  "방콕 / 여행 일정",
+  "Bangkok / Itinéraire",
+  "بانكوك / برنامج الرحلة",
+  "Bangkok / Itinerario"
+ ],
+ "Itinerary / Bangkok": [
+  "Rencana perjalanan / Bangkok",
+  "旅行路线 / 曼谷",
+  "旅遊行程 / 曼谷",
+  "モデルコース / バンコク",
+  "여행 일정 / 방콕",
+  "Itinéraire / Bangkok",
+  "برنامج الرحلة / بانكوك",
+  "Itinerario / Bangkok"
+ ],
+ "Bangkok / Portfolio": [
+  "Bangkok / Portofolio",
+  "曼谷 / 作品集",
+  "曼谷 / 作品集",
+  "バンコク / 作品集",
+  "방콕 / 포트폴리오",
+  "Bangkok / Portfolio",
+  "بانكوك / أعمالي",
+  "Bangkok / Portafolio"
+ ],
+ "Portfolio / Bangkok": [
+  "Portofolio / Bangkok",
+  "作品集 / 曼谷",
+  "作品集 / 曼谷",
+  "作品集 / バンコク",
+  "포트폴리오 / 방콕",
+  "Portfolio / Bangkok",
+  "أعمالي / بانكوك",
+  "Portafolio / Bangkok"
+ ],
+ "Bangkok / Destination": [
+  "Bangkok / Destinasi",
+  "曼谷 / 目的地",
+  "曼谷 / 目的地",
+  "バンコク / 旅先",
+  "방콕 / 여행지",
+  "Bangkok / Destination",
+  "بانكوك / الوجهة",
+  "Bangkok / Destino"
+ ],
+ "Destination / Bangkok": [
+  "Destinasi / Bangkok",
+  "目的地 / 曼谷",
+  "目的地 / 曼谷",
+  "旅先 / バンコク",
+  "여행지 / 방콕",
+  "Destination / Bangkok",
+  "الوجهة / بانكوك",
+  "Destino / Bangkok"
+ ],
+ "Bangkok / Instagram Reel": [
+  "Bangkok / Instagram Reel",
+  "曼谷 / Instagram Reel",
+  "曼谷 / Instagram Reel",
+  "バンコク / Instagram Reel",
+  "방콕 / Instagram Reel",
+  "Bangkok / Instagram Reel",
+  "بانكوك / Instagram Reel",
+  "Bangkok / Instagram Reel"
+ ],
+ "Instagram Reel / Bangkok": [
+  "Instagram Reel / Bangkok",
+  "Instagram Reel / 曼谷",
+  "Instagram Reel / 曼谷",
+  "Instagram Reel / バンコク",
+  "Instagram Reel / 방콕",
+  "Instagram Reel / Bangkok",
+  "Instagram Reel / بانكوك",
+  "Instagram Reel / Bangkok"
+ ],
+ "Tokyo": [
+  "Tokyo",
+  "东京",
+  "東京",
+  "東京",
+  "도쿄",
+  "Tokyo",
+  "طوكيو",
+  "Tokio"
+ ],
+ "The Tokyo Edit": [
+  "Pilihan di Tokyo",
+  "东京精选",
+  "東京精選",
+  "東京特集",
+  "도쿄 추천",
+  "Sélection à Tokyo",
+  "مختارات طوكيو",
+  "Selección de Tokio"
+ ],
+ "Explore Tokyo": [
+  "Jelajahi Tokyo",
+  "探索东京",
+  "探索東京",
+  "東京を巡る",
+  "도쿄 둘러보기",
+  "Explorer Tokyo",
+  "استكشف طوكيو",
+  "Descubre Tokio"
+ ],
+ "All places in Tokyo": [
+  "Semua tempat di Tokyo",
+  "东京的所有地点",
+  "東京所有地點",
+  "東京の全スポット",
+  "도쿄의 모든 장소",
+  "Toutes les adresses à Tokyo",
+  "كل الأماكن في طوكيو",
+  "Todos los lugares de Tokio"
+ ],
+ "More in Tokyo": [
+  "Lainnya di Tokyo",
+  "更多东京精选",
+  "更多東京精選",
+  "東京のおすすめ",
+  "도쿄 더 보기",
+  "À voir aussi à Tokyo",
+  "المزيد في طوكيو",
+  "Más en Tokio"
+ ],
+ "Tokyo guide": [
+  "Panduan Tokyo",
+  "东京指南",
+  "東京指南",
+  "東京ガイド",
+  "도쿄 가이드",
+  "Guide de Tokyo",
+  "دليل طوكيو",
+  "Guía de Tokio"
+ ],
+ "Tokyo / Hotels": [
+  "Tokyo / Hotel",
+  "东京 / 酒店",
+  "東京 / 酒店",
+  "東京 / ホテル",
+  "도쿄 / 호텔",
+  "Tokyo / Hôtels",
+  "طوكيو / الفنادق",
+  "Tokio / Hoteles"
+ ],
+ "Hotels / Tokyo": [
+  "Hotel / Tokyo",
+  "酒店 / 东京",
+  "酒店 / 東京",
+  "ホテル / 東京",
+  "호텔 / 도쿄",
+  "Hôtels / Tokyo",
+  "الفنادق / طوكيو",
+  "Hoteles / Tokio"
+ ],
+ "Hotels in Tokyo": [
+  "Hotel di Tokyo",
+  "东京酒店",
+  "東京酒店",
+  "東京のホテル",
+  "도쿄 호텔",
+  "Hôtels à Tokyo",
+  "الفنادق في طوكيو",
+  "Hoteles en Tokio"
+ ],
+ "Tokyo / Dining": [
+  "Tokyo / Kuliner",
+  "东京 / 餐饮",
+  "東京 / 餐飲",
+  "東京 / グルメ",
+  "도쿄 / 미식",
+  "Tokyo / Restaurants",
+  "طوكيو / المطاعم",
+  "Tokio / Gastronomía"
+ ],
+ "Dining / Tokyo": [
+  "Kuliner / Tokyo",
+  "餐饮 / 东京",
+  "餐飲 / 東京",
+  "グルメ / 東京",
+  "미식 / 도쿄",
+  "Restaurants / Tokyo",
+  "المطاعم / طوكيو",
+  "Gastronomía / Tokio"
+ ],
+ "Dining in Tokyo": [
+  "Kuliner di Tokyo",
+  "东京餐饮",
+  "東京餐飲",
+  "東京のグルメ",
+  "도쿄 미식",
+  "Restaurants à Tokyo",
+  "المطاعم في طوكيو",
+  "Gastronomía en Tokio"
+ ],
+ "Tokyo / Experiences": [
+  "Tokyo / Pengalaman",
+  "东京 / 旅行体验",
+  "東京 / 旅遊體驗",
+  "東京 / 体験",
+  "도쿄 / 체험",
+  "Tokyo / Expériences",
+  "طوكيو / التجارب",
+  "Tokio / Experiencias"
+ ],
+ "Experiences / Tokyo": [
+  "Pengalaman / Tokyo",
+  "旅行体验 / 东京",
+  "旅遊體驗 / 東京",
+  "体験 / 東京",
+  "체험 / 도쿄",
+  "Expériences / Tokyo",
+  "التجارب / طوكيو",
+  "Experiencias / Tokio"
+ ],
+ "Experiences in Tokyo": [
+  "Pengalaman di Tokyo",
+  "东京旅行体验",
+  "東京旅遊體驗",
+  "東京の体験",
+  "도쿄 체험",
+  "Expériences à Tokyo",
+  "التجارب في طوكيو",
+  "Experiencias en Tokio"
+ ],
+ "Tokyo / Hotel comparison": [
+  "Tokyo / Perbandingan hotel",
+  "东京 / 酒店对比",
+  "東京 / 酒店比較",
+  "東京 / ホテル比較",
+  "도쿄 / 호텔 비교",
+  "Tokyo / Comparatif d’hôtels",
+  "طوكيو / مقارنة الفنادق",
+  "Tokio / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Tokyo": [
+  "Perbandingan hotel / Tokyo",
+  "酒店对比 / 东京",
+  "酒店比較 / 東京",
+  "ホテル比較 / 東京",
+  "호텔 비교 / 도쿄",
+  "Comparatif d’hôtels / Tokyo",
+  "مقارنة الفنادق / طوكيو",
+  "Comparativa de hoteles / Tokio"
+ ],
+ "Tokyo / City guide": [
+  "Tokyo / Panduan kota",
+  "东京 / 城市指南",
+  "東京 / 城市指南",
+  "東京 / 街歩きガイド",
+  "도쿄 / 도시 가이드",
+  "Tokyo / Guide de la ville",
+  "طوكيو / دليل المدينة",
+  "Tokio / Guía de la ciudad"
+ ],
+ "City guide / Tokyo": [
+  "Panduan kota / Tokyo",
+  "城市指南 / 东京",
+  "城市指南 / 東京",
+  "街歩きガイド / 東京",
+  "도시 가이드 / 도쿄",
+  "Guide de la ville / Tokyo",
+  "دليل المدينة / طوكيو",
+  "Guía de la ciudad / Tokio"
+ ],
+ "Tokyo / First visit": [
+  "Tokyo / Kunjungan pertama",
+  "东京 / 初次到访",
+  "東京 / 初次到訪",
+  "東京 / 初めての旅",
+  "도쿄 / 첫 방문",
+  "Tokyo / Première visite",
+  "طوكيو / الزيارة الأولى",
+  "Tokio / Primera visita"
+ ],
+ "First visit / Tokyo": [
+  "Kunjungan pertama / Tokyo",
+  "初次到访 / 东京",
+  "初次到訪 / 東京",
+  "初めての旅 / 東京",
+  "첫 방문 / 도쿄",
+  "Première visite / Tokyo",
+  "الزيارة الأولى / طوكيو",
+  "Primera visita / Tokio"
+ ],
+ "Tokyo / Itinerary": [
+  "Tokyo / Rencana perjalanan",
+  "东京 / 旅行路线",
+  "東京 / 旅遊行程",
+  "東京 / モデルコース",
+  "도쿄 / 여행 일정",
+  "Tokyo / Itinéraire",
+  "طوكيو / برنامج الرحلة",
+  "Tokio / Itinerario"
+ ],
+ "Itinerary / Tokyo": [
+  "Rencana perjalanan / Tokyo",
+  "旅行路线 / 东京",
+  "旅遊行程 / 東京",
+  "モデルコース / 東京",
+  "여행 일정 / 도쿄",
+  "Itinéraire / Tokyo",
+  "برنامج الرحلة / طوكيو",
+  "Itinerario / Tokio"
+ ],
+ "Tokyo / Portfolio": [
+  "Tokyo / Portofolio",
+  "东京 / 作品集",
+  "東京 / 作品集",
+  "東京 / 作品集",
+  "도쿄 / 포트폴리오",
+  "Tokyo / Portfolio",
+  "طوكيو / أعمالي",
+  "Tokio / Portafolio"
+ ],
+ "Portfolio / Tokyo": [
+  "Portofolio / Tokyo",
+  "作品集 / 东京",
+  "作品集 / 東京",
+  "作品集 / 東京",
+  "포트폴리오 / 도쿄",
+  "Portfolio / Tokyo",
+  "أعمالي / طوكيو",
+  "Portafolio / Tokio"
+ ],
+ "Tokyo / Destination": [
+  "Tokyo / Destinasi",
+  "东京 / 目的地",
+  "東京 / 目的地",
+  "東京 / 旅先",
+  "도쿄 / 여행지",
+  "Tokyo / Destination",
+  "طوكيو / الوجهة",
+  "Tokio / Destino"
+ ],
+ "Destination / Tokyo": [
+  "Destinasi / Tokyo",
+  "目的地 / 东京",
+  "目的地 / 東京",
+  "旅先 / 東京",
+  "여행지 / 도쿄",
+  "Destination / Tokyo",
+  "الوجهة / طوكيو",
+  "Destino / Tokio"
+ ],
+ "Tokyo / Instagram Reel": [
+  "Tokyo / Instagram Reel",
+  "东京 / Instagram Reel",
+  "東京 / Instagram Reel",
+  "東京 / Instagram Reel",
+  "도쿄 / Instagram Reel",
+  "Tokyo / Instagram Reel",
+  "طوكيو / Instagram Reel",
+  "Tokio / Instagram Reel"
+ ],
+ "Instagram Reel / Tokyo": [
+  "Instagram Reel / Tokyo",
+  "Instagram Reel / 东京",
+  "Instagram Reel / 東京",
+  "Instagram Reel / 東京",
+  "Instagram Reel / 도쿄",
+  "Instagram Reel / Tokyo",
+  "Instagram Reel / طوكيو",
+  "Instagram Reel / Tokio"
+ ],
+ "Hong Kong": [
+  "Hong Kong",
+  "香港",
+  "香港",
+  "香港",
+  "홍콩",
+  "Hong Kong",
+  "هونغ كونغ",
+  "Hong Kong"
+ ],
+ "The Hong Kong Edit": [
+  "Pilihan di Hong Kong",
+  "香港精选",
+  "香港精選",
+  "香港特集",
+  "홍콩 추천",
+  "Sélection à Hong Kong",
+  "مختارات هونغ كونغ",
+  "Selección de Hong Kong"
+ ],
+ "Explore Hong Kong": [
+  "Jelajahi Hong Kong",
+  "探索香港",
+  "探索香港",
+  "香港を巡る",
+  "홍콩 둘러보기",
+  "Explorer Hong Kong",
+  "استكشف هونغ كونغ",
+  "Descubre Hong Kong"
+ ],
+ "All places in Hong Kong": [
+  "Semua tempat di Hong Kong",
+  "香港的所有地点",
+  "香港所有地點",
+  "香港の全スポット",
+  "홍콩의 모든 장소",
+  "Toutes les adresses à Hong Kong",
+  "كل الأماكن في هونغ كونغ",
+  "Todos los lugares de Hong Kong"
+ ],
+ "More in Hong Kong": [
+  "Lainnya di Hong Kong",
+  "更多香港精选",
+  "更多香港精選",
+  "香港のおすすめ",
+  "홍콩 더 보기",
+  "À voir aussi à Hong Kong",
+  "المزيد في هونغ كونغ",
+  "Más en Hong Kong"
+ ],
+ "Hong Kong guide": [
+  "Panduan Hong Kong",
+  "香港指南",
+  "香港指南",
+  "香港ガイド",
+  "홍콩 가이드",
+  "Guide de Hong Kong",
+  "دليل هونغ كونغ",
+  "Guía de Hong Kong"
+ ],
+ "Hong Kong / Hotels": [
+  "Hong Kong / Hotel",
+  "香港 / 酒店",
+  "香港 / 酒店",
+  "香港 / ホテル",
+  "홍콩 / 호텔",
+  "Hong Kong / Hôtels",
+  "هونغ كونغ / الفنادق",
+  "Hong Kong / Hoteles"
+ ],
+ "Hotels / Hong Kong": [
+  "Hotel / Hong Kong",
+  "酒店 / 香港",
+  "酒店 / 香港",
+  "ホテル / 香港",
+  "호텔 / 홍콩",
+  "Hôtels / Hong Kong",
+  "الفنادق / هونغ كونغ",
+  "Hoteles / Hong Kong"
+ ],
+ "Hotels in Hong Kong": [
+  "Hotel di Hong Kong",
+  "香港酒店",
+  "香港酒店",
+  "香港のホテル",
+  "홍콩 호텔",
+  "Hôtels à Hong Kong",
+  "الفنادق في هونغ كونغ",
+  "Hoteles en Hong Kong"
+ ],
+ "Hong Kong / Dining": [
+  "Hong Kong / Kuliner",
+  "香港 / 餐饮",
+  "香港 / 餐飲",
+  "香港 / グルメ",
+  "홍콩 / 미식",
+  "Hong Kong / Restaurants",
+  "هونغ كونغ / المطاعم",
+  "Hong Kong / Gastronomía"
+ ],
+ "Dining / Hong Kong": [
+  "Kuliner / Hong Kong",
+  "餐饮 / 香港",
+  "餐飲 / 香港",
+  "グルメ / 香港",
+  "미식 / 홍콩",
+  "Restaurants / Hong Kong",
+  "المطاعم / هونغ كونغ",
+  "Gastronomía / Hong Kong"
+ ],
+ "Dining in Hong Kong": [
+  "Kuliner di Hong Kong",
+  "香港餐饮",
+  "香港餐飲",
+  "香港のグルメ",
+  "홍콩 미식",
+  "Restaurants à Hong Kong",
+  "المطاعم في هونغ كونغ",
+  "Gastronomía en Hong Kong"
+ ],
+ "Hong Kong / Experiences": [
+  "Hong Kong / Pengalaman",
+  "香港 / 旅行体验",
+  "香港 / 旅遊體驗",
+  "香港 / 体験",
+  "홍콩 / 체험",
+  "Hong Kong / Expériences",
+  "هونغ كونغ / التجارب",
+  "Hong Kong / Experiencias"
+ ],
+ "Experiences / Hong Kong": [
+  "Pengalaman / Hong Kong",
+  "旅行体验 / 香港",
+  "旅遊體驗 / 香港",
+  "体験 / 香港",
+  "체험 / 홍콩",
+  "Expériences / Hong Kong",
+  "التجارب / هونغ كونغ",
+  "Experiencias / Hong Kong"
+ ],
+ "Experiences in Hong Kong": [
+  "Pengalaman di Hong Kong",
+  "香港旅行体验",
+  "香港旅遊體驗",
+  "香港の体験",
+  "홍콩 체험",
+  "Expériences à Hong Kong",
+  "التجارب في هونغ كونغ",
+  "Experiencias en Hong Kong"
+ ],
+ "Hong Kong / Hotel comparison": [
+  "Hong Kong / Perbandingan hotel",
+  "香港 / 酒店对比",
+  "香港 / 酒店比較",
+  "香港 / ホテル比較",
+  "홍콩 / 호텔 비교",
+  "Hong Kong / Comparatif d’hôtels",
+  "هونغ كونغ / مقارنة الفنادق",
+  "Hong Kong / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Hong Kong": [
+  "Perbandingan hotel / Hong Kong",
+  "酒店对比 / 香港",
+  "酒店比較 / 香港",
+  "ホテル比較 / 香港",
+  "호텔 비교 / 홍콩",
+  "Comparatif d’hôtels / Hong Kong",
+  "مقارنة الفنادق / هونغ كونغ",
+  "Comparativa de hoteles / Hong Kong"
+ ],
+ "Hong Kong / City guide": [
+  "Hong Kong / Panduan kota",
+  "香港 / 城市指南",
+  "香港 / 城市指南",
+  "香港 / 街歩きガイド",
+  "홍콩 / 도시 가이드",
+  "Hong Kong / Guide de la ville",
+  "هونغ كونغ / دليل المدينة",
+  "Hong Kong / Guía de la ciudad"
+ ],
+ "City guide / Hong Kong": [
+  "Panduan kota / Hong Kong",
+  "城市指南 / 香港",
+  "城市指南 / 香港",
+  "街歩きガイド / 香港",
+  "도시 가이드 / 홍콩",
+  "Guide de la ville / Hong Kong",
+  "دليل المدينة / هونغ كونغ",
+  "Guía de la ciudad / Hong Kong"
+ ],
+ "Hong Kong / First visit": [
+  "Hong Kong / Kunjungan pertama",
+  "香港 / 初次到访",
+  "香港 / 初次到訪",
+  "香港 / 初めての旅",
+  "홍콩 / 첫 방문",
+  "Hong Kong / Première visite",
+  "هونغ كونغ / الزيارة الأولى",
+  "Hong Kong / Primera visita"
+ ],
+ "First visit / Hong Kong": [
+  "Kunjungan pertama / Hong Kong",
+  "初次到访 / 香港",
+  "初次到訪 / 香港",
+  "初めての旅 / 香港",
+  "첫 방문 / 홍콩",
+  "Première visite / Hong Kong",
+  "الزيارة الأولى / هونغ كونغ",
+  "Primera visita / Hong Kong"
+ ],
+ "Hong Kong / Itinerary": [
+  "Hong Kong / Rencana perjalanan",
+  "香港 / 旅行路线",
+  "香港 / 旅遊行程",
+  "香港 / モデルコース",
+  "홍콩 / 여행 일정",
+  "Hong Kong / Itinéraire",
+  "هونغ كونغ / برنامج الرحلة",
+  "Hong Kong / Itinerario"
+ ],
+ "Itinerary / Hong Kong": [
+  "Rencana perjalanan / Hong Kong",
+  "旅行路线 / 香港",
+  "旅遊行程 / 香港",
+  "モデルコース / 香港",
+  "여행 일정 / 홍콩",
+  "Itinéraire / Hong Kong",
+  "برنامج الرحلة / هونغ كونغ",
+  "Itinerario / Hong Kong"
+ ],
+ "Hong Kong / Portfolio": [
+  "Hong Kong / Portofolio",
+  "香港 / 作品集",
+  "香港 / 作品集",
+  "香港 / 作品集",
+  "홍콩 / 포트폴리오",
+  "Hong Kong / Portfolio",
+  "هونغ كونغ / أعمالي",
+  "Hong Kong / Portafolio"
+ ],
+ "Portfolio / Hong Kong": [
+  "Portofolio / Hong Kong",
+  "作品集 / 香港",
+  "作品集 / 香港",
+  "作品集 / 香港",
+  "포트폴리오 / 홍콩",
+  "Portfolio / Hong Kong",
+  "أعمالي / هونغ كونغ",
+  "Portafolio / Hong Kong"
+ ],
+ "Hong Kong / Destination": [
+  "Hong Kong / Destinasi",
+  "香港 / 目的地",
+  "香港 / 目的地",
+  "香港 / 旅先",
+  "홍콩 / 여행지",
+  "Hong Kong / Destination",
+  "هونغ كونغ / الوجهة",
+  "Hong Kong / Destino"
+ ],
+ "Destination / Hong Kong": [
+  "Destinasi / Hong Kong",
+  "目的地 / 香港",
+  "目的地 / 香港",
+  "旅先 / 香港",
+  "여행지 / 홍콩",
+  "Destination / Hong Kong",
+  "الوجهة / هونغ كونغ",
+  "Destino / Hong Kong"
+ ],
+ "Hong Kong / Instagram Reel": [
+  "Hong Kong / Instagram Reel",
+  "香港 / Instagram Reel",
+  "香港 / Instagram Reel",
+  "香港 / Instagram Reel",
+  "홍콩 / Instagram Reel",
+  "Hong Kong / Instagram Reel",
+  "هونغ كونغ / Instagram Reel",
+  "Hong Kong / Instagram Reel"
+ ],
+ "Instagram Reel / Hong Kong": [
+  "Instagram Reel / Hong Kong",
+  "Instagram Reel / 香港",
+  "Instagram Reel / 香港",
+  "Instagram Reel / 香港",
+  "Instagram Reel / 홍콩",
+  "Instagram Reel / Hong Kong",
+  "Instagram Reel / هونغ كونغ",
+  "Instagram Reel / Hong Kong"
+ ],
+ "Singapore": [
+  "Singapore",
+  "新加坡",
+  "新加坡",
+  "シンガポール",
+  "싱가포르",
+  "Singapour",
+  "سنغافورة",
+  "Singapur"
+ ],
+ "The Singapore Edit": [
+  "Pilihan di Singapore",
+  "新加坡精选",
+  "新加坡精選",
+  "シンガポール特集",
+  "싱가포르 추천",
+  "Sélection à Singapour",
+  "مختارات سنغافورة",
+  "Selección de Singapur"
+ ],
+ "Explore Singapore": [
+  "Jelajahi Singapore",
+  "探索新加坡",
+  "探索新加坡",
+  "シンガポールを巡る",
+  "싱가포르 둘러보기",
+  "Explorer Singapour",
+  "استكشف سنغافورة",
+  "Descubre Singapur"
+ ],
+ "All places in Singapore": [
+  "Semua tempat di Singapore",
+  "新加坡的所有地点",
+  "新加坡所有地點",
+  "シンガポールの全スポット",
+  "싱가포르의 모든 장소",
+  "Toutes les adresses à Singapour",
+  "كل الأماكن في سنغافورة",
+  "Todos los lugares de Singapur"
+ ],
+ "More in Singapore": [
+  "Lainnya di Singapore",
+  "更多新加坡精选",
+  "更多新加坡精選",
+  "シンガポールのおすすめ",
+  "싱가포르 더 보기",
+  "À voir aussi à Singapour",
+  "المزيد في سنغافورة",
+  "Más en Singapur"
+ ],
+ "Singapore guide": [
+  "Panduan Singapore",
+  "新加坡指南",
+  "新加坡指南",
+  "シンガポールガイド",
+  "싱가포르 가이드",
+  "Guide de Singapour",
+  "دليل سنغافورة",
+  "Guía de Singapur"
+ ],
+ "Singapore / Hotels": [
+  "Singapore / Hotel",
+  "新加坡 / 酒店",
+  "新加坡 / 酒店",
+  "シンガポール / ホテル",
+  "싱가포르 / 호텔",
+  "Singapour / Hôtels",
+  "سنغافورة / الفنادق",
+  "Singapur / Hoteles"
+ ],
+ "Hotels / Singapore": [
+  "Hotel / Singapore",
+  "酒店 / 新加坡",
+  "酒店 / 新加坡",
+  "ホテル / シンガポール",
+  "호텔 / 싱가포르",
+  "Hôtels / Singapour",
+  "الفنادق / سنغافورة",
+  "Hoteles / Singapur"
+ ],
+ "Hotels in Singapore": [
+  "Hotel di Singapore",
+  "新加坡酒店",
+  "新加坡酒店",
+  "シンガポールのホテル",
+  "싱가포르 호텔",
+  "Hôtels à Singapour",
+  "الفنادق في سنغافورة",
+  "Hoteles en Singapur"
+ ],
+ "Singapore / Dining": [
+  "Singapore / Kuliner",
+  "新加坡 / 餐饮",
+  "新加坡 / 餐飲",
+  "シンガポール / グルメ",
+  "싱가포르 / 미식",
+  "Singapour / Restaurants",
+  "سنغافورة / المطاعم",
+  "Singapur / Gastronomía"
+ ],
+ "Dining / Singapore": [
+  "Kuliner / Singapore",
+  "餐饮 / 新加坡",
+  "餐飲 / 新加坡",
+  "グルメ / シンガポール",
+  "미식 / 싱가포르",
+  "Restaurants / Singapour",
+  "المطاعم / سنغافورة",
+  "Gastronomía / Singapur"
+ ],
+ "Dining in Singapore": [
+  "Kuliner di Singapore",
+  "新加坡餐饮",
+  "新加坡餐飲",
+  "シンガポールのグルメ",
+  "싱가포르 미식",
+  "Restaurants à Singapour",
+  "المطاعم في سنغافورة",
+  "Gastronomía en Singapur"
+ ],
+ "Singapore / Experiences": [
+  "Singapore / Pengalaman",
+  "新加坡 / 旅行体验",
+  "新加坡 / 旅遊體驗",
+  "シンガポール / 体験",
+  "싱가포르 / 체험",
+  "Singapour / Expériences",
+  "سنغافورة / التجارب",
+  "Singapur / Experiencias"
+ ],
+ "Experiences / Singapore": [
+  "Pengalaman / Singapore",
+  "旅行体验 / 新加坡",
+  "旅遊體驗 / 新加坡",
+  "体験 / シンガポール",
+  "체험 / 싱가포르",
+  "Expériences / Singapour",
+  "التجارب / سنغافورة",
+  "Experiencias / Singapur"
+ ],
+ "Experiences in Singapore": [
+  "Pengalaman di Singapore",
+  "新加坡旅行体验",
+  "新加坡旅遊體驗",
+  "シンガポールの体験",
+  "싱가포르 체험",
+  "Expériences à Singapour",
+  "التجارب في سنغافورة",
+  "Experiencias en Singapur"
+ ],
+ "Singapore / Hotel comparison": [
+  "Singapore / Perbandingan hotel",
+  "新加坡 / 酒店对比",
+  "新加坡 / 酒店比較",
+  "シンガポール / ホテル比較",
+  "싱가포르 / 호텔 비교",
+  "Singapour / Comparatif d’hôtels",
+  "سنغافورة / مقارنة الفنادق",
+  "Singapur / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Singapore": [
+  "Perbandingan hotel / Singapore",
+  "酒店对比 / 新加坡",
+  "酒店比較 / 新加坡",
+  "ホテル比較 / シンガポール",
+  "호텔 비교 / 싱가포르",
+  "Comparatif d’hôtels / Singapour",
+  "مقارنة الفنادق / سنغافورة",
+  "Comparativa de hoteles / Singapur"
+ ],
+ "Singapore / City guide": [
+  "Singapore / Panduan kota",
+  "新加坡 / 城市指南",
+  "新加坡 / 城市指南",
+  "シンガポール / 街歩きガイド",
+  "싱가포르 / 도시 가이드",
+  "Singapour / Guide de la ville",
+  "سنغافورة / دليل المدينة",
+  "Singapur / Guía de la ciudad"
+ ],
+ "City guide / Singapore": [
+  "Panduan kota / Singapore",
+  "城市指南 / 新加坡",
+  "城市指南 / 新加坡",
+  "街歩きガイド / シンガポール",
+  "도시 가이드 / 싱가포르",
+  "Guide de la ville / Singapour",
+  "دليل المدينة / سنغافورة",
+  "Guía de la ciudad / Singapur"
+ ],
+ "Singapore / First visit": [
+  "Singapore / Kunjungan pertama",
+  "新加坡 / 初次到访",
+  "新加坡 / 初次到訪",
+  "シンガポール / 初めての旅",
+  "싱가포르 / 첫 방문",
+  "Singapour / Première visite",
+  "سنغافورة / الزيارة الأولى",
+  "Singapur / Primera visita"
+ ],
+ "First visit / Singapore": [
+  "Kunjungan pertama / Singapore",
+  "初次到访 / 新加坡",
+  "初次到訪 / 新加坡",
+  "初めての旅 / シンガポール",
+  "첫 방문 / 싱가포르",
+  "Première visite / Singapour",
+  "الزيارة الأولى / سنغافورة",
+  "Primera visita / Singapur"
+ ],
+ "Singapore / Itinerary": [
+  "Singapore / Rencana perjalanan",
+  "新加坡 / 旅行路线",
+  "新加坡 / 旅遊行程",
+  "シンガポール / モデルコース",
+  "싱가포르 / 여행 일정",
+  "Singapour / Itinéraire",
+  "سنغافورة / برنامج الرحلة",
+  "Singapur / Itinerario"
+ ],
+ "Itinerary / Singapore": [
+  "Rencana perjalanan / Singapore",
+  "旅行路线 / 新加坡",
+  "旅遊行程 / 新加坡",
+  "モデルコース / シンガポール",
+  "여행 일정 / 싱가포르",
+  "Itinéraire / Singapour",
+  "برنامج الرحلة / سنغافورة",
+  "Itinerario / Singapur"
+ ],
+ "Singapore / Portfolio": [
+  "Singapore / Portofolio",
+  "新加坡 / 作品集",
+  "新加坡 / 作品集",
+  "シンガポール / 作品集",
+  "싱가포르 / 포트폴리오",
+  "Singapour / Portfolio",
+  "سنغافورة / أعمالي",
+  "Singapur / Portafolio"
+ ],
+ "Portfolio / Singapore": [
+  "Portofolio / Singapore",
+  "作品集 / 新加坡",
+  "作品集 / 新加坡",
+  "作品集 / シンガポール",
+  "포트폴리오 / 싱가포르",
+  "Portfolio / Singapour",
+  "أعمالي / سنغافورة",
+  "Portafolio / Singapur"
+ ],
+ "Singapore / Destination": [
+  "Singapore / Destinasi",
+  "新加坡 / 目的地",
+  "新加坡 / 目的地",
+  "シンガポール / 旅先",
+  "싱가포르 / 여행지",
+  "Singapour / Destination",
+  "سنغافورة / الوجهة",
+  "Singapur / Destino"
+ ],
+ "Destination / Singapore": [
+  "Destinasi / Singapore",
+  "目的地 / 新加坡",
+  "目的地 / 新加坡",
+  "旅先 / シンガポール",
+  "여행지 / 싱가포르",
+  "Destination / Singapour",
+  "الوجهة / سنغافورة",
+  "Destino / Singapur"
+ ],
+ "Singapore / Instagram Reel": [
+  "Singapore / Instagram Reel",
+  "新加坡 / Instagram Reel",
+  "新加坡 / Instagram Reel",
+  "シンガポール / Instagram Reel",
+  "싱가포르 / Instagram Reel",
+  "Singapour / Instagram Reel",
+  "سنغافورة / Instagram Reel",
+  "Singapur / Instagram Reel"
+ ],
+ "Instagram Reel / Singapore": [
+  "Instagram Reel / Singapore",
+  "Instagram Reel / 新加坡",
+  "Instagram Reel / 新加坡",
+  "Instagram Reel / シンガポール",
+  "Instagram Reel / 싱가포르",
+  "Instagram Reel / Singapour",
+  "Instagram Reel / سنغافورة",
+  "Instagram Reel / Singapur"
+ ],
+ "Shanghai": [
+  "Shanghai",
+  "上海",
+  "上海",
+  "上海",
+  "상하이",
+  "Shanghai",
+  "شنغهاي",
+  "Shanghái"
+ ],
+ "The Shanghai Edit": [
+  "Pilihan di Shanghai",
+  "上海精选",
+  "上海精選",
+  "上海特集",
+  "상하이 추천",
+  "Sélection à Shanghai",
+  "مختارات شنغهاي",
+  "Selección de Shanghái"
+ ],
+ "Explore Shanghai": [
+  "Jelajahi Shanghai",
+  "探索上海",
+  "探索上海",
+  "上海を巡る",
+  "상하이 둘러보기",
+  "Explorer Shanghai",
+  "استكشف شنغهاي",
+  "Descubre Shanghái"
+ ],
+ "All places in Shanghai": [
+  "Semua tempat di Shanghai",
+  "上海的所有地点",
+  "上海所有地點",
+  "上海の全スポット",
+  "상하이의 모든 장소",
+  "Toutes les adresses à Shanghai",
+  "كل الأماكن في شنغهاي",
+  "Todos los lugares de Shanghái"
+ ],
+ "More in Shanghai": [
+  "Lainnya di Shanghai",
+  "更多上海精选",
+  "更多上海精選",
+  "上海のおすすめ",
+  "상하이 더 보기",
+  "À voir aussi à Shanghai",
+  "المزيد في شنغهاي",
+  "Más en Shanghái"
+ ],
+ "Shanghai guide": [
+  "Panduan Shanghai",
+  "上海指南",
+  "上海指南",
+  "上海ガイド",
+  "상하이 가이드",
+  "Guide de Shanghai",
+  "دليل شنغهاي",
+  "Guía de Shanghái"
+ ],
+ "Shanghai / Hotels": [
+  "Shanghai / Hotel",
+  "上海 / 酒店",
+  "上海 / 酒店",
+  "上海 / ホテル",
+  "상하이 / 호텔",
+  "Shanghai / Hôtels",
+  "شنغهاي / الفنادق",
+  "Shanghái / Hoteles"
+ ],
+ "Hotels / Shanghai": [
+  "Hotel / Shanghai",
+  "酒店 / 上海",
+  "酒店 / 上海",
+  "ホテル / 上海",
+  "호텔 / 상하이",
+  "Hôtels / Shanghai",
+  "الفنادق / شنغهاي",
+  "Hoteles / Shanghái"
+ ],
+ "Hotels in Shanghai": [
+  "Hotel di Shanghai",
+  "上海酒店",
+  "上海酒店",
+  "上海のホテル",
+  "상하이 호텔",
+  "Hôtels à Shanghai",
+  "الفنادق في شنغهاي",
+  "Hoteles en Shanghái"
+ ],
+ "Shanghai / Dining": [
+  "Shanghai / Kuliner",
+  "上海 / 餐饮",
+  "上海 / 餐飲",
+  "上海 / グルメ",
+  "상하이 / 미식",
+  "Shanghai / Restaurants",
+  "شنغهاي / المطاعم",
+  "Shanghái / Gastronomía"
+ ],
+ "Dining / Shanghai": [
+  "Kuliner / Shanghai",
+  "餐饮 / 上海",
+  "餐飲 / 上海",
+  "グルメ / 上海",
+  "미식 / 상하이",
+  "Restaurants / Shanghai",
+  "المطاعم / شنغهاي",
+  "Gastronomía / Shanghái"
+ ],
+ "Dining in Shanghai": [
+  "Kuliner di Shanghai",
+  "上海餐饮",
+  "上海餐飲",
+  "上海のグルメ",
+  "상하이 미식",
+  "Restaurants à Shanghai",
+  "المطاعم في شنغهاي",
+  "Gastronomía en Shanghái"
+ ],
+ "Shanghai / Experiences": [
+  "Shanghai / Pengalaman",
+  "上海 / 旅行体验",
+  "上海 / 旅遊體驗",
+  "上海 / 体験",
+  "상하이 / 체험",
+  "Shanghai / Expériences",
+  "شنغهاي / التجارب",
+  "Shanghái / Experiencias"
+ ],
+ "Experiences / Shanghai": [
+  "Pengalaman / Shanghai",
+  "旅行体验 / 上海",
+  "旅遊體驗 / 上海",
+  "体験 / 上海",
+  "체험 / 상하이",
+  "Expériences / Shanghai",
+  "التجارب / شنغهاي",
+  "Experiencias / Shanghái"
+ ],
+ "Experiences in Shanghai": [
+  "Pengalaman di Shanghai",
+  "上海旅行体验",
+  "上海旅遊體驗",
+  "上海の体験",
+  "상하이 체험",
+  "Expériences à Shanghai",
+  "التجارب في شنغهاي",
+  "Experiencias en Shanghái"
+ ],
+ "Shanghai / Hotel comparison": [
+  "Shanghai / Perbandingan hotel",
+  "上海 / 酒店对比",
+  "上海 / 酒店比較",
+  "上海 / ホテル比較",
+  "상하이 / 호텔 비교",
+  "Shanghai / Comparatif d’hôtels",
+  "شنغهاي / مقارنة الفنادق",
+  "Shanghái / Comparativa de hoteles"
+ ],
+ "Hotel comparison / Shanghai": [
+  "Perbandingan hotel / Shanghai",
+  "酒店对比 / 上海",
+  "酒店比較 / 上海",
+  "ホテル比較 / 上海",
+  "호텔 비교 / 상하이",
+  "Comparatif d’hôtels / Shanghai",
+  "مقارنة الفنادق / شنغهاي",
+  "Comparativa de hoteles / Shanghái"
+ ],
+ "Shanghai / City guide": [
+  "Shanghai / Panduan kota",
+  "上海 / 城市指南",
+  "上海 / 城市指南",
+  "上海 / 街歩きガイド",
+  "상하이 / 도시 가이드",
+  "Shanghai / Guide de la ville",
+  "شنغهاي / دليل المدينة",
+  "Shanghái / Guía de la ciudad"
+ ],
+ "City guide / Shanghai": [
+  "Panduan kota / Shanghai",
+  "城市指南 / 上海",
+  "城市指南 / 上海",
+  "街歩きガイド / 上海",
+  "도시 가이드 / 상하이",
+  "Guide de la ville / Shanghai",
+  "دليل المدينة / شنغهاي",
+  "Guía de la ciudad / Shanghái"
+ ],
+ "Shanghai / First visit": [
+  "Shanghai / Kunjungan pertama",
+  "上海 / 初次到访",
+  "上海 / 初次到訪",
+  "上海 / 初めての旅",
+  "상하이 / 첫 방문",
+  "Shanghai / Première visite",
+  "شنغهاي / الزيارة الأولى",
+  "Shanghái / Primera visita"
+ ],
+ "First visit / Shanghai": [
+  "Kunjungan pertama / Shanghai",
+  "初次到访 / 上海",
+  "初次到訪 / 上海",
+  "初めての旅 / 上海",
+  "첫 방문 / 상하이",
+  "Première visite / Shanghai",
+  "الزيارة الأولى / شنغهاي",
+  "Primera visita / Shanghái"
+ ],
+ "Shanghai / Itinerary": [
+  "Shanghai / Rencana perjalanan",
+  "上海 / 旅行路线",
+  "上海 / 旅遊行程",
+  "上海 / モデルコース",
+  "상하이 / 여행 일정",
+  "Shanghai / Itinéraire",
+  "شنغهاي / برنامج الرحلة",
+  "Shanghái / Itinerario"
+ ],
+ "Itinerary / Shanghai": [
+  "Rencana perjalanan / Shanghai",
+  "旅行路线 / 上海",
+  "旅遊行程 / 上海",
+  "モデルコース / 上海",
+  "여행 일정 / 상하이",
+  "Itinéraire / Shanghai",
+  "برنامج الرحلة / شنغهاي",
+  "Itinerario / Shanghái"
+ ],
+ "Shanghai / Portfolio": [
+  "Shanghai / Portofolio",
+  "上海 / 作品集",
+  "上海 / 作品集",
+  "上海 / 作品集",
+  "상하이 / 포트폴리오",
+  "Shanghai / Portfolio",
+  "شنغهاي / أعمالي",
+  "Shanghái / Portafolio"
+ ],
+ "Portfolio / Shanghai": [
+  "Portofolio / Shanghai",
+  "作品集 / 上海",
+  "作品集 / 上海",
+  "作品集 / 上海",
+  "포트폴리오 / 상하이",
+  "Portfolio / Shanghai",
+  "أعمالي / شنغهاي",
+  "Portafolio / Shanghái"
+ ],
+ "Shanghai / Destination": [
+  "Shanghai / Destinasi",
+  "上海 / 目的地",
+  "上海 / 目的地",
+  "上海 / 旅先",
+  "상하이 / 여행지",
+  "Shanghai / Destination",
+  "شنغهاي / الوجهة",
+  "Shanghái / Destino"
+ ],
+ "Destination / Shanghai": [
+  "Destinasi / Shanghai",
+  "目的地 / 上海",
+  "目的地 / 上海",
+  "旅先 / 上海",
+  "여행지 / 상하이",
+  "Destination / Shanghai",
+  "الوجهة / شنغهاي",
+  "Destino / Shanghái"
+ ],
+ "Shanghai / Instagram Reel": [
+  "Shanghai / Instagram Reel",
+  "上海 / Instagram Reel",
+  "上海 / Instagram Reel",
+  "上海 / Instagram Reel",
+  "상하이 / Instagram Reel",
+  "Shanghai / Instagram Reel",
+  "شنغهاي / Instagram Reel",
+  "Shanghái / Instagram Reel"
+ ],
+ "Instagram Reel / Shanghai": [
+  "Instagram Reel / Shanghai",
+  "Instagram Reel / 上海",
+  "Instagram Reel / 上海",
+  "Instagram Reel / 上海",
+  "Instagram Reel / 상하이",
+  "Instagram Reel / Shanghai",
+  "Instagram Reel / شنغهاي",
+  "Instagram Reel / Shanghái"
+ ],
+ "Instagram post 2": [
+  "Unggahan Instagram 2",
+  "Instagram 帖子 2",
+  "Instagram 帖文 2",
+  "Instagram投稿 2",
+  "Instagram 게시물 2",
+  "Publication Instagram 2",
+  "منشور Instagram 2",
+  "Publicación de Instagram 2"
+ ],
+ "Instagram post 3": [
+  "Unggahan Instagram 3",
+  "Instagram 帖子 3",
+  "Instagram 帖文 3",
+  "Instagram投稿 3",
+  "Instagram 게시물 3",
+  "Publication Instagram 3",
+  "منشور Instagram 3",
+  "Publicación de Instagram 3"
+ ],
+ "Instagram post 4": [
+  "Unggahan Instagram 4",
+  "Instagram 帖子 4",
+  "Instagram 帖文 4",
+  "Instagram投稿 4",
+  "Instagram 게시물 4",
+  "Publication Instagram 4",
+  "منشور Instagram 4",
+  "Publicación de Instagram 4"
+ ],
+ "Instagram post 5": [
+  "Unggahan Instagram 5",
+  "Instagram 帖子 5",
+  "Instagram 帖文 5",
+  "Instagram投稿 5",
+  "Instagram 게시물 5",
+  "Publication Instagram 5",
+  "منشور Instagram 5",
+  "Publicación de Instagram 5"
+ ],
+ "Instagram post 6": [
+  "Unggahan Instagram 6",
+  "Instagram 帖子 6",
+  "Instagram 帖文 6",
+  "Instagram投稿 6",
+  "Instagram 게시물 6",
+  "Publication Instagram 6",
+  "منشور Instagram 6",
+  "Publicación de Instagram 6"
+ ],
+ "Reel 2": [
+  "Reel 2",
+  "短视频 2",
+  "短片 2",
+  "リール 2",
+  "릴스 2",
+  "Reel 2",
+  "ريلز 2",
+  "Reel 2"
+ ],
+ "Reel 3": [
+  "Reel 3",
+  "短视频 3",
+  "短片 3",
+  "リール 3",
+  "릴스 3",
+  "Reel 3",
+  "ريلز 3",
+  "Reel 3"
+ ],
+ "Reel 4": [
+  "Reel 4",
+  "短视频 4",
+  "短片 4",
+  "リール 4",
+  "릴스 4",
+  "Reel 4",
+  "ريلز 4",
+  "Reel 4"
+ ],
+ "Reel 5": [
+  "Reel 5",
+  "短视频 5",
+  "短片 5",
+  "リール 5",
+  "릴스 5",
+  "Reel 5",
+  "ريلز 5",
+  "Reel 5"
+ ],
+ "Reel 6": [
+  "Reel 6",
+  "短视频 6",
+  "短片 6",
+  "リール 6",
+  "릴스 6",
+  "Reel 6",
+  "ريلز 6",
+  "Reel 6"
+ ],
+ "Story highlight 2": [
+  "Sorotan Story 2",
+  "精选快拍 2",
+  "精選限時動態 2",
+  "ハイライト 2",
+  "스토리 하이라이트 2",
+  "Story à la une 2",
+  "قصص مميزة 2",
+  "Historia destacada 2"
+ ],
+ "Story highlight 3": [
+  "Sorotan Story 3",
+  "精选快拍 3",
+  "精選限時動態 3",
+  "ハイライト 3",
+  "스토리 하이라이트 3",
+  "Story à la une 3",
+  "قصص مميزة 3",
+  "Historia destacada 3"
+ ],
+ "Story highlight 4": [
+  "Sorotan Story 4",
+  "精选快拍 4",
+  "精選限時動態 4",
+  "ハイライト 4",
+  "스토리 하이라이트 4",
+  "Story à la une 4",
+  "قصص مميزة 4",
+  "Historia destacada 4"
+ ],
+ "Story highlight 5": [
+  "Sorotan Story 5",
+  "精选快拍 5",
+  "精選限時動態 5",
+  "ハイライト 5",
+  "스토리 하이라이트 5",
+  "Story à la une 5",
+  "قصص مميزة 5",
+  "Historia destacada 5"
+ ],
+ "Story highlight 6": [
+  "Sorotan Story 6",
+  "精选快拍 6",
+  "精選限時動態 6",
+  "ハイライト 6",
+  "스토리 하이라이트 6",
+  "Story à la une 6",
+  "قصص مميزة 6",
+  "Historia destacada 6"
+ ],
+ "1 MICHELIN Key": [
+  "1 Kunci MICHELIN",
+  "米其林一星钥",
+  "米芝蓮一星鑰",
+  "1ミシュランキー",
+  "미쉐린 1키",
+  "1 Clef MICHELIN",
+  "مفتاح واحد ميشلان",
+  "1 Llave MICHELIN"
+ ],
+ "1 Key": [
+  "1 Kunci",
+  "一星钥",
+  "一星鑰",
+  "1キー",
+  "1키",
+  "1 Clef",
+  "مفتاح واحد",
+  "1 Llave"
+ ],
+ "1 MICHELIN Star": [
+  "1 Bintang MICHELIN",
+  "米其林一星",
+  "米芝蓮一星",
+  "ミシュラン1つ星",
+  "미쉐린 1스타",
+  "1 Étoile MICHELIN",
+  "نجمة واحدة ميشلان",
+  "1 Estrella MICHELIN"
+ ],
+ "1 Star": [
+  "1 Bintang",
+  "一星",
+  "一星",
+  "1つ星",
+  "1스타",
+  "1 Étoile",
+  "نجمة واحدة",
+  "1 Estrella"
+ ],
+ "2 MICHELIN Keys": [
+  "2 Kunci MICHELIN",
+  "米其林二星钥",
+  "米芝蓮二星鑰",
+  "2ミシュランキー",
+  "미쉐린 2키",
+  "2 Clefs MICHELIN",
+  "مفتاحان ميشلان",
+  "2 Llaves MICHELIN"
+ ],
+ "2 Keys": [
+  "2 Kunci",
+  "二星钥",
+  "二星鑰",
+  "2キー",
+  "2키",
+  "2 Clefs",
+  "مفتاحان",
+  "2 Llaves"
+ ],
+ "2 MICHELIN Stars": [
+  "2 Bintang MICHELIN",
+  "米其林二星",
+  "米芝蓮二星",
+  "ミシュラン2つ星",
+  "미쉐린 2스타",
+  "2 Étoiles MICHELIN",
+  "نجمتان ميشلان",
+  "2 Estrellas MICHELIN"
+ ],
+ "2 Stars": [
+  "2 Bintang",
+  "二星",
+  "二星",
+  "2つ星",
+  "2스타",
+  "2 Étoiles",
+  "نجمتان",
+  "2 Estrellas"
+ ],
+ "3 MICHELIN Keys": [
+  "3 Kunci MICHELIN",
+  "米其林三星钥",
+  "米芝蓮三星鑰",
+  "3ミシュランキー",
+  "미쉐린 3키",
+  "3 Clefs MICHELIN",
+  "ثلاثة مفاتيح ميشلان",
+  "3 Llaves MICHELIN"
+ ],
+ "3 Keys": [
+  "3 Kunci",
+  "三星钥",
+  "三星鑰",
+  "3キー",
+  "3키",
+  "3 Clefs",
+  "ثلاثة مفاتيح",
+  "3 Llaves"
+ ],
+ "3 MICHELIN Stars": [
+  "3 Bintang MICHELIN",
+  "米其林三星",
+  "米芝蓮三星",
+  "ミシュラン3つ星",
+  "미쉐린 3스타",
+  "3 Étoiles MICHELIN",
+  "ثلاث نجوم ميشلان",
+  "3 Estrellas MICHELIN"
+ ],
+ "3 Stars": [
+  "3 Bintang",
+  "三星",
+  "三星",
+  "3つ星",
+  "3스타",
+  "3 Étoiles",
+  "ثلاث نجوم",
+  "3 Estrellas"
+ ],
+ "Keys mark hotels and Stars mark restaurants. The counts reflect the distinctions recorded in this portfolio and may change between editions. For current selections, visit": [
+  "Kunci menandai hotel dan Bintang menandai restoran. Jumlahnya sesuai dengan penghargaan yang tercatat di portofolio ini dan dapat berubah di setiap edisi. Untuk melihat pilihan terkini, kunjungi",
+  "钥匙代表酒店，星级代表餐厅。数量以本作品集收录的评级为准，不同版本可能有所变动。最新入选名单请参阅",
+  "星鑰代表酒店，星級代表餐廳。數目以本作品集收錄的評級為準，每期可能有所不同。最新入選名單請參閱",
+  "キーはホテル、星はレストランの評価を示します。数はこの作品集に記録したもので、版によって変わる場合があります。最新の選定結果はこちらをご覧ください。",
+  "키는 호텔, 스타는 레스토랑의 등급을 나타냅니다. 개수는 이 포트폴리오에 기록된 등급을 반영하며 발간 시점에 따라 달라질 수 있습니다. 최신 선정 결과는 다음 링크에서 확인하세요.",
+  "Les Clefs distinguent les hôtels et les Étoiles les restaurants. Leur nombre correspond aux distinctions consignées dans ce portfolio et peut varier d’une édition à l’autre. Pour connaître la sélection actuelle, consultez",
+  "تشير المفاتيح إلى تصنيف الفنادق والنجوم إلى تصنيف المطاعم. تعكس الأعداد التصنيفات المسجلة في هذا الملف وقد تتغير من إصدار إلى آخر. للاطّلاع على أحدث الاختيارات، راجع",
+  "Las Llaves distinguen a los hoteles y las Estrellas a los restaurantes. Su número refleja las distinciones recogidas en este portafolio y puede cambiar de una edición a otra. Para ver la selección actual, consulta"
+ ],
+ "The MICHELIN Guide": [
+  "Panduan MICHELIN",
+  "《米其林指南》",
+  "《米芝蓮指南》",
+  "ミシュランガイド",
+  "미쉐린 가이드",
+  "le Guide MICHELIN",
+  "دليل ميشلان",
+  "la Guía MICHELIN"
+ ],
+ "Sourmimosa is an independent publication. MICHELIN and its symbols belong to their respective owners.": [
+  "Sourmimosa adalah publikasi independen. MICHELIN dan simbol-simbolnya merupakan milik pemegang hak masing-masing.",
+  "Sourmimosa 是独立出版物。米其林品牌及其标志归各自权利人所有。",
+  "Sourmimosa 是獨立刊物。米芝蓮品牌及其標誌歸各自的權利人所有。",
+  "Sourmimosaは独立したメディアです。MICHELINおよびそのシンボルの権利は、それぞれの権利者に帰属します。",
+  "Sourmimosa는 독립 매체입니다. MICHELIN과 해당 기호에 대한 권리는 각 소유자에게 있습니다.",
+  "Sourmimosa est une publication indépendante. MICHELIN et ses symboles appartiennent à leurs propriétaires respectifs.",
+  "Sourmimosa مجلة مستقلة. تعود ملكية علامة ميشلان ورموزها إلى أصحاب الحقوق المعنيين.",
+  "Sourmimosa es una publicación independiente. MICHELIN y sus símbolos pertenecen a sus respectivos propietarios."
+ ],
+ "Symbols via Wikimedia Commons.": [
+  "Simbol dari Wikimedia Commons.",
+  "图标来自维基共享资源。",
+  "圖示來自維基共享資源。",
+  "シンボルの出典はウィキメディア・コモンズです。",
+  "기호의 출처는 위키미디어 공용입니다.",
+  "Symboles issus de Wikimedia Commons.",
+  "الرموز من ويكيميديا كومنز.",
+  "Símbolos de Wikimedia Commons."
+ ],
+ "by Michelin and": [
+  "karya Michelin dan",
+  "由米其林创作，",
+  "由米芝蓮創作，",
+  "はミシュラン作、",
+  "제작 Michelin 및",
+  "de Michelin et",
+  "من إعداد ميشلان و",
+  "de Michelin y"
+ ],
+ "by Nikolaos Dimos. The Star artwork is shared under": [
+  "karya Nikolaos Dimos. Gambar Bintang dibagikan dengan lisensi",
+  "由 Nikolaos Dimos 创作。星形图标采用以下许可协议：",
+  "由 Nikolaos Dimos 創作。星形圖示採用以下授權條款：",
+  "はNikolaos Dimos作。星の図案のライセンスは",
+  "제작 Nikolaos Dimos. 스타 도안의 라이선스는",
+  "de Nikolaos Dimos. Le dessin de l’Étoile est diffusé sous licence",
+  "من إعداد نيكولاوس ديموس. يُنشر رسم النجمة بموجب رخصة",
+  "de Nikolaos Dimos. El diseño de la Estrella se comparte con licencia"
+ ],
+ ". Both symbols have been resized and recoloured.": [
+  ". Ukuran dan warna kedua simbol telah disesuaikan.",
+  "。两个图标的尺寸和颜色均已调整。",
+  "。兩個圖示均已調整大小和顏色。",
+  "です。両シンボルとも大きさと色を調整しています。",
+  "입니다. 두 기호의 크기와 색상을 조정했습니다.",
+  ". Les deux symboles ont été redimensionnés et recolorés.",
+  ". عُدّل حجم الرمزين ولونهما.",
+  ". Se han modificado el tamaño y el color de ambos símbolos."
+ ],
+ "Google Maps": [
+  "Google Maps",
+  "Google 地图",
+  "Google 地圖",
+  "Google マップ",
+  "Google 지도",
+  "Google Maps",
+  "خرائط Google",
+  "Google Maps"
+ ],
+ "Hotel carousel": [
+  "Galeri foto hotel",
+  "酒店图集",
+  "酒店相集",
+  "ホテルの写真集",
+  "호텔 사진 모음",
+  "Galerie de l’hôtel",
+  "صور الفندق",
+  "Galería del hotel"
+ ],
+ "Hotel Reel": [
+  "Reel hotel",
+  "酒店短视频",
+  "酒店短片",
+  "ホテルのリール",
+  "호텔 릴스",
+  "Reel de l’hôtel",
+  "فيديو الفندق",
+  "Reel del hotel"
+ ],
+ "London roundup": [
+  "Rangkuman London",
+  "伦敦精选",
+  "倫敦精選",
+  "ロンドンの旅まとめ",
+  "런던 모아보기",
+  "Sélection à Londres",
+  "مختارات لندن",
+  "Lo mejor de Londres"
+ ],
+ "Amber dining Reel, return visit": [
+  "Reel kuliner kunjungan kedua ke Amber",
+  "重访 Amber 餐厅短视频",
+  "再訪 Amber 餐廳短片",
+  "Amber再訪のグルメリール",
+  "Amber 재방문 미식 릴스",
+  "Retour chez Amber en vidéo",
+  "فيديو العودة لتناول الطعام في Amber",
+  "Reel gastronómico de mi regreso a Amber"
+ ],
+ "Manila dining carousel": [
+  "Galeri kuliner Manila",
+  "马尼拉美食图集",
+  "馬尼拉美食相集",
+  "マニラのグルメ写真集",
+  "마닐라 맛집 사진 모음",
+  "Galerie gourmande de Manille",
+  "صور المطاعم في مانيلا",
+  "Galería gastronómica de Manila"
+ ],
+ "Osaka dining carousel": [
+  "Galeri kuliner Osaka",
+  "大阪美食图集",
+  "大阪美食相集",
+  "大阪のグルメ写真集",
+  "오사카 맛집 사진 모음",
+  "Galerie gourmande d’Osaka",
+  "صور المطاعم في أوساكا",
+  "Galería gastronómica de Osaka"
+ ],
+ "More in Jiuzhaigou": [
+  "Lainnya di Jiuzhaigou",
+  "更多九寨沟精选",
+  "更多九寨溝精選",
+  "九寨溝のおすすめ",
+  "주자이거우 더 보기",
+  "À voir aussi à Jiuzhaigou",
+  "المزيد في جيوتشايقو",
+  "Más en Jiuzhaigou"
+ ],
+ "La Grande Table dining Reel": [
+  "Reel kuliner di La Grande Table",
+  "La Grande Table 餐饮短视频",
+  "La Grande Table 美食短片",
+  "La Grande Tableのグルメリール",
+  "La Grande Table 미식 릴스",
+  "Reel gastronomique chez La Grande Table",
+  "فيديو تجربة الطعام في La Grande Table",
+  "Reel gastronómico de La Grande Table"
+ ],
+ "Il Carpaccio dining Reel": [
+  "Reel kuliner di Il Carpaccio",
+  "Il Carpaccio 餐饮短视频",
+  "Il Carpaccio 美食短片",
+  "Il Carpaccioのグルメリール",
+  "Il Carpaccio 미식 릴스",
+  "Reel gastronomique chez Il Carpaccio",
+  "فيديو تجربة الطعام في Il Carpaccio",
+  "Reel gastronómico de Il Carpaccio"
+ ],
+ "Alex Dilling dining Reel": [
+  "Reel kuliner di Alex Dilling",
+  "Alex Dilling 餐饮短视频",
+  "Alex Dilling 美食短片",
+  "Alex Dillingのグルメリール",
+  "Alex Dilling 미식 릴스",
+  "Reel gastronomique chez Alex Dilling",
+  "فيديو تجربة الطعام في Alex Dilling",
+  "Reel gastronómico de Alex Dilling"
+ ],
+ "Canton Blue dining Reel": [
+  "Reel kuliner di Canton Blue",
+  "Canton Blue 餐饮短视频",
+  "Canton Blue 美食短片",
+  "Canton Blueのグルメリール",
+  "Canton Blue 미식 릴스",
+  "Reel gastronomique chez Canton Blue",
+  "فيديو تجربة الطعام في Canton Blue",
+  "Reel gastronómico de Canton Blue"
+ ],
+ "Canton Blue highlight": [
+  "Sorotan Canton Blue",
+  "Canton Blue 精选快拍",
+  "Canton Blue 精選限時動態",
+  "Canton Blueのハイライト",
+  "Canton Blue 하이라이트",
+  "Story à la une sur Canton Blue",
+  "قصص مميزة عن Canton Blue",
+  "Historia destacada de Canton Blue"
+ ],
+ "Conrad Suite Reel": [
+  "Reel Conrad Suite",
+  "Conrad Suite 短视频",
+  "Conrad Suite 短片",
+  "Conrad Suiteのリール",
+  "Conrad Suite 릴스",
+  "Reel de Conrad Suite",
+  "فيديو Conrad Suite",
+  "Reel de Conrad Suite"
+ ],
+ "Oxford Collection carousel": [
+  "Galeri foto Oxford Collection",
+  "Oxford Collection 图集",
+  "Oxford Collection 相集",
+  "Oxford Collectionの写真集",
+  "Oxford Collection 사진 모음",
+  "Galerie de Oxford Collection",
+  "صور Oxford Collection",
+  "Galería de Oxford Collection"
+ ],
+ "Oxford Collection Reel": [
+  "Reel Oxford Collection",
+  "Oxford Collection 短视频",
+  "Oxford Collection 短片",
+  "Oxford Collectionのリール",
+  "Oxford Collection 릴스",
+  "Reel de Oxford Collection",
+  "فيديو Oxford Collection",
+  "Reel de Oxford Collection"
+ ],
+ "Oxford highlight": [
+  "Sorotan Oxford",
+  "Oxford 精选快拍",
+  "Oxford 精選限時動態",
+  "Oxfordのハイライト",
+  "Oxford 하이라이트",
+  "Story à la une sur Oxford",
+  "قصص مميزة عن Oxford",
+  "Historia destacada de Oxford"
+ ],
+ "Stevenson Suite Reel": [
+  "Reel Stevenson Suite",
+  "Stevenson Suite 短视频",
+  "Stevenson Suite 短片",
+  "Stevenson Suiteのリール",
+  "Stevenson Suite 릴스",
+  "Reel de Stevenson Suite",
+  "فيديو Stevenson Suite",
+  "Reel de Stevenson Suite"
+ ],
+ "Hermès Suite Reel": [
+  "Reel Hermès Suite",
+  "Hermès Suite 短视频",
+  "Hermès Suite 短片",
+  "Hermès Suiteのリール",
+  "Hermès Suite 릴스",
+  "Reel de Hermès Suite",
+  "فيديو Hermès Suite",
+  "Reel de Hermès Suite"
+ ],
+ "Eiffel Suite Reel": [
+  "Reel Eiffel Suite",
+  "Eiffel Suite 短视频",
+  "Eiffel Suite 短片",
+  "Eiffel Suiteのリール",
+  "Eiffel Suite 릴스",
+  "Reel de Eiffel Suite",
+  "فيديو Eiffel Suite",
+  "Reel de Eiffel Suite"
+ ],
+ "Nadodi dining Reel": [
+  "Reel kuliner di Nadodi",
+  "Nadodi 餐饮短视频",
+  "Nadodi 美食短片",
+  "Nadodiのグルメリール",
+  "Nadodi 미식 릴스",
+  "Reel gastronomique chez Nadodi",
+  "فيديو تجربة الطعام في Nadodi",
+  "Reel gastronómico de Nadodi"
+ ],
+ "Dinner by Heston Blumenthal Reel": [
+  "Reel Dinner by Heston Blumenthal",
+  "Dinner by Heston Blumenthal 短视频",
+  "Dinner by Heston Blumenthal 短片",
+  "Dinner by Heston Blumenthalのリール",
+  "Dinner by Heston Blumenthal 릴스",
+  "Reel de Dinner by Heston Blumenthal",
+  "فيديو Dinner by Heston Blumenthal",
+  "Reel de Dinner by Heston Blumenthal"
+ ],
+ "China House by Chef Fei dining Reel": [
+  "Reel kuliner di China House by Chef Fei",
+  "China House by Chef Fei 餐饮短视频",
+  "China House by Chef Fei 美食短片",
+  "China House by Chef Feiのグルメリール",
+  "China House by Chef Fei 미식 릴스",
+  "Reel gastronomique chez China House by Chef Fei",
+  "فيديو تجربة الطعام في China House by Chef Fei",
+  "Reel gastronómico de China House by Chef Fei"
+ ],
+ "Man Wah dining Reel": [
+  "Reel kuliner di Man Wah",
+  "Man Wah 餐饮短视频",
+  "Man Wah 美食短片",
+  "Man Wahのグルメリール",
+  "Man Wah 미식 릴스",
+  "Reel gastronomique chez Man Wah",
+  "فيديو تجربة الطعام في Man Wah",
+  "Reel gastronómico de Man Wah"
+ ],
+ "Amber dining Reel": [
+  "Reel kuliner di Amber",
+  "Amber 餐饮短视频",
+  "Amber 美食短片",
+  "Amberのグルメリール",
+  "Amber 미식 릴스",
+  "Reel gastronomique chez Amber",
+  "فيديو تجربة الطعام في Amber",
+  "Reel gastronómico de Amber"
+ ],
+ "L900 Suite Reel": [
+  "Reel L900 Suite",
+  "L900 Suite 短视频",
+  "L900 Suite 短片",
+  "L900 Suiteのリール",
+  "L900 Suite 릴스",
+  "Reel de L900 Suite",
+  "فيديو L900 Suite",
+  "Reel de L900 Suite"
+ ],
+ "Hélène Darroze dining Reel": [
+  "Reel kuliner di Hélène Darroze",
+  "Hélène Darroze 餐饮短视频",
+  "Hélène Darroze 美食短片",
+  "Hélène Darrozeのグルメリール",
+  "Hélène Darroze 미식 릴스",
+  "Reel gastronomique chez Hélène Darroze",
+  "فيديو تجربة الطعام في Hélène Darroze",
+  "Reel gastronómico de Hélène Darroze"
+ ],
+ "Club Lounge carousel": [
+  "Galeri foto Club Lounge",
+  "Club Lounge 图集",
+  "Club Lounge 相集",
+  "Club Loungeの写真集",
+  "Club Lounge 사진 모음",
+  "Galerie de Club Lounge",
+  "صور Club Lounge",
+  "Galería de Club Lounge"
+ ],
+ "CÉ LA VI dining Reel": [
+  "Reel kuliner di CÉ LA VI",
+  "CÉ LA VI 餐饮短视频",
+  "CÉ LA VI 美食短片",
+  "CÉ LA VIのグルメリール",
+  "CÉ LA VI 미식 릴스",
+  "Reel gastronomique chez CÉ LA VI",
+  "فيديو تجربة الطعام في CÉ LA VI",
+  "Reel gastronómico de CÉ LA VI"
+ ],
+ "Akasa dining Reel": [
+  "Reel kuliner di Akasa",
+  "Akasa 餐饮短视频",
+  "Akasa 美食短片",
+  "Akasaのグルメリール",
+  "Akasa 미식 릴스",
+  "Reel gastronomique chez Akasa",
+  "فيديو تجربة الطعام في Akasa",
+  "Reel gastronómico de Akasa"
+ ],
+ "Man Ho dining Reel": [
+  "Reel kuliner di Man Ho",
+  "Man Ho 餐饮短视频",
+  "Man Ho 美食短片",
+  "Man Hoのグルメリール",
+  "Man Ho 미식 릴스",
+  "Reel gastronomique chez Man Ho",
+  "فيديو تجربة الطعام في Man Ho",
+  "Reel gastronómico de Man Ho"
+ ],
+ "Artesian Bar post": [
+  "Unggahan Artesian Bar",
+  "Artesian Bar 帖子",
+  "Artesian Bar 帖文",
+  "Artesian Barの投稿",
+  "Artesian Bar 게시물",
+  "Publication sur Artesian Bar",
+  "منشور Artesian Bar",
+  "Publicación de Artesian Bar"
+ ],
+ "Blue Terrace dining Reel": [
+  "Reel kuliner di Blue Terrace",
+  "Blue Terrace 餐饮短视频",
+  "Blue Terrace 美食短片",
+  "Blue Terraceのグルメリール",
+  "Blue Terrace 미식 릴스",
+  "Reel gastronomique chez Blue Terrace",
+  "فيديو تجربة الطعام في Blue Terrace",
+  "Reel gastronómico de Blue Terrace"
+ ],
+ "Liu Li Palace dining Reel": [
+  "Reel kuliner di Liu Li Palace",
+  "Liu Li Palace 餐饮短视频",
+  "Liu Li Palace 美食短片",
+  "Liu Li Palaceのグルメリール",
+  "Liu Li Palace 미식 릴스",
+  "Reel gastronomique chez Liu Li Palace",
+  "فيديو تجربة الطعام في Liu Li Palace",
+  "Reel gastronómico de Liu Li Palace"
+ ],
+ "Andaz carousel": [
+  "Galeri foto Andaz",
+  "Andaz 图集",
+  "Andaz 相集",
+  "Andazの写真集",
+  "Andaz 사진 모음",
+  "Galerie de Andaz",
+  "صور Andaz",
+  "Galería de Andaz"
+ ],
+ "Pacific Lounge post": [
+  "Unggahan Pacific Lounge",
+  "Pacific Lounge 帖子",
+  "Pacific Lounge 帖文",
+  "Pacific Loungeの投稿",
+  "Pacific Lounge 게시물",
+  "Publication sur Pacific Lounge",
+  "منشور Pacific Lounge",
+  "Publicación de Pacific Lounge"
+ ],
+ "Restaurant Petrus dining Reel": [
+  "Reel kuliner di Restaurant Petrus",
+  "Restaurant Petrus 餐饮短视频",
+  "Restaurant Petrus 美食短片",
+  "Restaurant Petrusのグルメリール",
+  "Restaurant Petrus 미식 릴스",
+  "Reel gastronomique chez Restaurant Petrus",
+  "فيديو تجربة الطعام في Restaurant Petrus",
+  "Reel gastronómico de Restaurant Petrus"
+ ],
+ "Summer Palace dining Reel": [
+  "Reel kuliner di Summer Palace",
+  "Summer Palace 餐饮短视频",
+  "Summer Palace 美食短片",
+  "Summer Palaceのグルメリール",
+  "Summer Palace 미식 릴스",
+  "Reel gastronomique chez Summer Palace",
+  "فيديو تجربة الطعام في Summer Palace",
+  "Reel gastronómico de Summer Palace"
+ ],
+ "Anne dining Reel": [
+  "Reel kuliner di Anne",
+  "Anne 餐饮短视频",
+  "Anne 美食短片",
+  "Anneのグルメリール",
+  "Anne 미식 릴스",
+  "Reel gastronomique chez Anne",
+  "فيديو تجربة الطعام في Anne",
+  "Reel gastronómico de Anne"
+ ],
+ "Jakarta guide": [
+  "Panduan Jakarta",
+  "雅加达指南",
+  "雅加達指南",
+  "ジャカルタガイド",
+  "자카르타 가이드",
+  "Guide de Jakarta",
+  "دليل جاكرتا",
+  "Guía de Yakarta"
+ ],
+ "Macau guide": [
+  "Panduan Makau",
+  "澳门指南",
+  "澳門指南",
+  "マカオガイド",
+  "마카오 가이드",
+  "Guide de Macao",
+  "دليل ماكاو",
+  "Guía de Macao"
+ ],
+ "Taipei guide": [
+  "Panduan Taipei",
+  "台北指南",
+  "台北指南",
+  "台北ガイド",
+  "타이베이 가이드",
+  "Guide de Taipei",
+  "دليل تايبيه",
+  "Guía de Taipéi"
+ ],
+ "Kansai guide": [
+  "Panduan Kansai",
+  "关西指南",
+  "關西指南",
+  "関西ガイド",
+  "간사이 가이드",
+  "Guide de Kansai",
+  "دليل كانساي",
+  "Guía de Kansai"
+ ],
+ "Sichuan guide": [
+  "Panduan Sichuan",
+  "四川指南",
+  "四川指南",
+  "四川ガイド",
+  "쓰촨 가이드",
+  "Guide de Sichuan",
+  "دليل سيتشوان",
+  "Guía de Sichuan"
+ ],
+ "All 16 places": [
+  "Semua 16 tempat",
+  "全部16个地点",
+  "全部16個地點",
+  "全16スポット",
+  "전체 16곳",
+  "Les 16 adresses",
+  "كل الأماكن (16)",
+  "Los 16 lugares"
+ ],
+ "All 23 places": [
+  "Semua 23 tempat",
+  "全部23个地点",
+  "全部23個地點",
+  "全23スポット",
+  "전체 23곳",
+  "Les 23 adresses",
+  "كل الأماكن (23)",
+  "Los 23 lugares"
+ ],
+ "All 81 places": [
+  "Semua 81 tempat",
+  "全部81个地点",
+  "全部81個地點",
+  "全81スポット",
+  "전체 81곳",
+  "Les 81 adresses",
+  "كل الأماكن (81)",
+  "Los 81 lugares"
+ ],
+ "All 86 places": [
+  "Semua 86 tempat",
+  "全部86个地点",
+  "全部86個地點",
+  "全86スポット",
+  "전체 86곳",
+  "Les 86 adresses",
+  "كل الأماكن (86)",
+  "Los 86 lugares"
+ ],
+ "A street-level design hideaway in Ginza or Tokyo Tower views above Toranomon? Two EDITION hotels, two perspectives on the city.": [
+  "Bersembunyi di hotel desain di tengah jalanan Ginza, atau memandang Tokyo Tower dari ketinggian Toranomon? Dua hotel EDITION, dua sudut pandang Tokyo.",
+  "选银座街边的设计酒店，还是在虎之门高处远眺东京塔？两家艾迪逊，两种看东京的角度。",
+  "想住銀座街巷中低調的設計酒店，還是在虎之門高處欣賞東京鐵塔？兩間 EDITION，兩個角度看東京。",
+  "銀座の路地に溶け込む隠れ家か、虎ノ門の高層階から望む東京タワーか。二つのエディションから見た東京を紹介します。",
+  "긴자 거리의 감각적인 은신처와 도라노몬 고층에서 바라보는 도쿄 타워. 두 에디션 호텔에서 서로 다른 도쿄를 만나보세요.",
+  "Un refuge design au cœur des rues de Ginza ou une vue sur la tour de Tokyo depuis les hauteurs de Toranomon ? Deux hôtels EDITION, deux regards sur la ville.",
+  "ملاذ أنيق في شوارع غينزا أم إطلالة على برج طوكيو من أعالي تورانومون؟ فندقان من إديشن ومنظوران للمدينة.",
+  "¿Un refugio de diseño a pie de calle en Ginza o vistas a la Torre de Tokio desde lo alto de Toranomon? Dos hoteles EDITION, dos miradas a la ciudad."
+ ],
+ "The Siam, Capella or Mandarin Oriental? How to choose a hotel by the way you’d spend a free afternoon on the river.": [
+  "The Siam, Capella atau Mandarin Oriental? Pilih hotel dengan membayangkan bagaimana kamu ingin menghabiskan satu sore yang senggang di tepi sungai.",
+  "The Siam、Capella 还是 Mandarin Oriental？不妨先想想，若在河畔有一个空闲的下午，你最想怎样度过。",
+  "The Siam、Capella 定係 Mandarin Oriental？諗吓有一個下晝畀你喺河邊慢慢過，你會想做啲乜，揀酒店就容易得多。",
+  "The Siam、Capella、それとも Mandarin Oriental？ 川辺で過ごす自由な午後を思い描くと、泊まりたいホテルが見えてくる。",
+  "The Siam, Capella, Mandarin Oriental 중 어디에 묵을까? 강가에서 주어진 한가로운 오후를 어떻게 보내고 싶은지 떠올려 보자.",
+  "The Siam, Capella ou Mandarin Oriental ? Pour choisir, imaginez comment vous passeriez un après-midi de liberté au bord du fleuve.",
+  "The Siam أم Capella أم Mandarin Oriental؟ لتختار الفندق، تخيّل كيف تحب أن تقضي عصر يوم خالٍ من المواعيد على ضفة النهر.",
+  "¿The Siam, Capella o Mandarin Oriental? Para elegir hotel, imagina cómo pasarías una tarde libre a orillas del río."
+ ],
+ "A first swim above Marina Bay, a weekend in Duxton or a night near the zoo? Ten Singapore hotels to suit the way you travel.": [
+  "Berenang pertama kali di atas Marina Bay, menikmati akhir pekan di Duxton, atau menginap dekat kebun binatang? Ini sepuluh hotel di Singapura untuk berbagai gaya perjalanan.",
+  "第一次在滨海湾上空游泳，在达士敦过周末，还是在动物园旁住一晚？十家新加坡酒店，任你按旅行方式挑选。",
+  "第一次在濱海灣上空游泳、在達士敦過週末，還是在動物園附近住一晚？十間新加坡酒店，各有適合的旅程。",
+  "マリーナベイを見下ろすプールで初泳ぎ、ダクストンで過ごす週末、それとも動物園の近くで一泊？旅のスタイルで選ぶシンガポールのホテル10軒。",
+  "마리나 베이를 내려다보며 즐기는 첫 수영, 덕스턴에서의 주말, 동물원 근처에서의 하룻밤. 여행 스타일에 맞춰 고르는 싱가포르 호텔 열 곳입니다.",
+  "Une première baignade au-dessus de Marina Bay, un week-end à Duxton ou une nuit près du zoo ? Dix hôtels à Singapour selon vos envies de voyage.",
+  "سباحة أولى فوق مارينا باي، أم عطلة في دوكستون، أم ليلة قرب حديقة الحيوان؟ عشرة فنادق في سنغافورة تناسب أساليب سفر مختلفة.",
+  "¿Un primer baño sobre Marina Bay, un fin de semana en Duxton o una noche cerca del zoo? Diez hoteles de Singapur según tu forma de viajar."
+ ],
+ "A riverside villa, a tent with a copper bath or an open pavilion in the hills? How to choose between Mandapa, Capella Ubud and Buahan in Bali.": [
+  "Vila di tepi sungai, tenda dengan bak mandi tembaga, atau paviliun terbuka di perbukitan? Cara memilih antara Mandapa, Capella Ubud, dan Buahan di Bali.",
+  "河畔别墅、配有铜浴缸的帐篷，还是山间开放式亭阁？在巴厘岛的 Mandapa、Capella Ubud 和 Buahan 之间如何选择。",
+  "河畔別墅、有銅浴缸的帳篷，還是山間的開放式亭閣？在峇里島的 Mandapa、Capella Ubud 和 Buahan 之間該如何選擇？",
+  "川沿いのヴィラ、銅のバスタブがあるテント、丘の上の開放的なパビリオン。バリ島のマンダパ、カペラ ウブド、ブアハンを選び分けるヒント。",
+  "강가의 빌라, 구리 욕조가 딸린 텐트, 언덕 위 탁 트인 파빌리온. 발리의 만다파와 카펠라 우붓, 부아한 중에서 고르는 법을 소개합니다.",
+  "Une villa au bord de l’eau, une tente avec baignoire en cuivre ou un pavillon ouvert sur les collines ? Comment choisir entre Mandapa, Capella Ubud et Buahan à Bali.",
+  "فيلا على ضفاف النهر، أم خيمة بحوض استحمام نحاسي، أم جناح مفتوح بين التلال؟ كيف تختار بين ماندابا وكابيلا أوبود وبواهان في بالي؟",
+  "¿Una villa junto al río, una tienda con bañera de cobre o un pabellón abierto entre las colinas? Cómo elegir entre Mandapa, Capella Ubud y Buahan en Bali."
+ ],
+ "A practical guide to choosing between Siam, Phloen Chit, the edge of Lumphini Park and the Chao Phraya for your first few nights in Bangkok.": [
+  "Panduan praktis memilih kawasan Siam, Phloen Chit, tepi Taman Lumphini, atau Sungai Chao Phraya untuk beberapa malam pertama di Bangkok.",
+  "初到曼谷的前几晚，住暹罗、奔集、伦披尼公园旁还是湄南河畔？这份实用指南帮你挑选。",
+  "初到曼谷的頭幾晚，住暹羅、Phloen Chit、倫披尼公園旁還是昭披耶河畔？這份實用指南幫你選。",
+  "バンコクで最初の数泊をどこで過ごすか。サイアム、プルンチット、ルンピニー公園周辺、チャオプラヤー川沿いを比べる実用ガイド。",
+  "방콕 여행 초반 며칠을 시암, 플런칫, 룸피니 공원 주변, 짜오프라야강 중 어디서 보낼지 고민될 때 참고할 실용 가이드입니다.",
+  "Un guide pratique pour choisir entre Siam, Phloen Chit, les abords du parc Lumphini et les rives du Chao Phraya pour vos premières nuits à Bangkok.",
+  "دليل عملي للاختيار بين سيام وبلون تشيت وأطراف متنزه لومبيني وضفاف تشاو فرايا في لياليك الأولى في بانكوك.",
+  "Guía práctica para elegir entre Siam, Phloen Chit, las inmediaciones del parque Lumphini y el río Chao Phraya en tus primeras noches en Bangkok."
+ ],
+ "How I’d spend six nights on Bali’s south coast, with breakfast on the cliffs at Uluwatu, a cottage in Jimbaran and one very private dinner.": [
+  "Begini cara saya menghabiskan enam malam di pesisir selatan Bali, dengan sarapan di tebing Uluwatu, menginap di pondok di Jimbaran, dan makan malam yang sangat privat.",
+  "如果在巴厘岛南岸住六晚，我会去乌鲁瓦图悬崖上吃早餐，住进金巴兰的小屋，再安排一顿格外私密的晚餐。",
+  "如果在峇里島南岸住六晚，我會到烏魯瓦圖的懸崖上吃早餐，在金巴蘭住小屋，再安排一頓只有兩人的晚餐。",
+  "バリ島南部の海岸で6泊するなら。ウルワツの崖の上での朝食、ジンバランのコテージ、そして二人きりの特別なディナー。",
+  "발리 남부 해안에서 6박을 보낸다면 울루와투 절벽 위에서 아침을 먹고 짐바란의 코티지에 머물며 둘만의 저녁 식사도 즐기고 싶습니다.",
+  "Comment je passerais six nuits sur la côte sud de Bali, entre petit déjeuner sur les falaises d’Uluwatu, cottage à Jimbaran et dîner en toute intimité.",
+  "كيف أقضي ست ليالٍ على الساحل الجنوبي لبالي، بين فطور على منحدرات أولواتو وكوخ في جيمباران وعشاء في خصوصية تامة.",
+  "Así pasaría seis noches en la costa sur de Bali, con desayuno en los acantilados de Uluwatu, una cabaña en Jimbaran y una cena muy íntima."
+ ],
+ "Where to sleep, take tea and order a cocktail at Capella, Mandarin Oriental and Four Seasons on Bangkok’s Chao Phraya River.": [
+  "Tempat menginap, minum teh, dan menikmati koktail di Capella, Mandarin Oriental, dan Four Seasons di tepi Sungai Chao Phraya, Bangkok.",
+  "在曼谷湄南河畔的嘉佩乐、文华东方与四季酒店，去哪里住一晚、喝下午茶、点一杯鸡尾酒？",
+  "曼谷昭披耶河畔的嘉佩樂、文華東方及四季酒店，哪裏適合留宿、享用下午茶和喝杯雞尾酒？",
+  "バンコクのチャオプラヤー川沿いに並ぶカペラ、マンダリン オリエンタル、フォーシーズンズで、宿泊、お茶、カクテルを楽しむなら。",
+  "방콕 짜오프라야강을 따라 자리한 카펠라, 만다린 오리엔탈, 포시즌스에서 숙박과 애프터눈 티, 칵테일을 즐길 곳을 소개합니다.",
+  "Où dormir, prendre le thé et commander un cocktail au Capella, au Mandarin Oriental et au Four Seasons, au bord du Chao Phraya à Bangkok.",
+  "أين تبيت وتشرب الشاي وتطلب كوكتيل في كابيلا وماندارين أورينتال وفور سيزونز على نهر تشاو فرايا في بانكوك؟",
+  "Dónde dormir, tomar el té y pedir un cóctel en Capella, Mandarin Oriental y Four Seasons, junto al río Chao Phraya en Bangkok."
+ ],
+ "Eight hotels in six parts of Tokyo, with a guide to station exits, gallery days, late nights in Shibuya and a particularly lovely walk in Shiodome.": [
+  "Delapan hotel di enam kawasan Tokyo, lengkap dengan panduan pintu keluar stasiun, wisata galeri, malam panjang di Shibuya, dan rute jalan kaki yang indah di Shiodome.",
+  "东京六个街区的八家酒店，还有车站出口指南、画廊之旅、涩谷的深夜，以及汐留一条格外迷人的散步路线。",
+  "東京六區八間酒店，還有車站出口提示、畫廊一日遊、澀谷的深夜，以及汐留一條特別動人的散步路線。",
+  "東京の6エリアからホテル8軒を紹介。駅の出口案内から、ギャラリー巡り、渋谷の夜更かし、汐留のとっておきの散歩道まで。",
+  "도쿄 여섯 지역의 호텔 여덟 곳과 함께 역 출구 정보, 갤러리 투어, 시부야의 깊은 밤, 시오도메의 아름다운 산책길을 소개합니다.",
+  "Huit hôtels dans six quartiers de Tokyo, avec les bonnes sorties de gare, des journées en galerie, des nuits à Shibuya et une jolie balade à Shiodome.",
+  "ثمانية فنادق في ست مناطق بطوكيو، مع دليل لمخارج المحطات وجولات المعارض والسهر في شيبويا ونزهة مميزة في شيودومي.",
+  "Ocho hoteles en seis zonas de Tokio, con consejos sobre salidas de estación, días de galerías, noches en Shibuya y un precioso paseo por Shiodome."
+ ],
+ "A family lunch over Victoria Harbour, a birthday bowl of rice and two dinners worth keeping an evening free for in Hong Kong.": [
+  "Makan siang keluarga menghadap Victoria Harbour, semangkuk nasi untuk ulang tahun, dan dua pengalaman makan malam di Hong Kong yang patut disisihkan waktu khusus.",
+  "俯瞰维多利亚港的家庭午餐、一碗庆生的米饭，以及两顿值得在香港专门留出一晚的晚餐。",
+  "望着維港吃一頓家庭午餐、以一碗飯慶生，還有兩頓值得特地在香港留空一晚的晚餐。",
+  "ビクトリア・ハーバーを見下ろす家族のランチ、誕生日を祝う一膳のご飯、そして香港で一晩を空けておきたい二つのディナー。",
+  "빅토리아 하버가 내려다보이는 가족 점심, 생일을 기념하는 밥 한 그릇, 홍콩에서 저녁 시간을 비워 둘 만한 두 곳의 식사.",
+  "Un déjeuner en famille face au port Victoria, un bol de riz d’anniversaire et deux dîners qui méritent qu’on leur réserve une soirée à Hong Kong.",
+  "غداء عائلي يطل على ميناء فيكتوريا، وطبق أرز للاحتفال بعيد ميلاد، وتجربتا عشاء في هونغ كونغ تستحق كل منهما أن تخصّص لها أمسية.",
+  "Un almuerzo familiar con vistas al puerto Victoria, un cuenco de arroz de cumpleaños y dos cenas que merecen una noche libre en Hong Kong."
+ ],
+ "From a key to Cadogan Gardens to Sunday lunch in Westminster, five London hotels worth choosing for their very British pleasures.": [
+  "Dari kunci untuk memasuki Cadogan Gardens hingga makan siang hari Minggu di Westminster, lima hotel di London dengan kenikmatan khas Inggris.",
+  "从一把通往卡多根花园的钥匙到威斯敏斯特的周日午餐，五家因英伦情趣而值得入住的伦敦酒店。",
+  "由一條通往卡多根花園的鎖匙，到西敏的星期日午餐，五間值得為英式生活情趣而入住的倫敦酒店。",
+  "カドガン・ガーデンズの鍵からウェストミンスターの日曜ランチまで、英国ならではの楽しみが待つロンドンのホテル5軒。",
+  "캐도건 가든스의 열쇠부터 웨스트민스터의 일요일 점심까지, 영국 특유의 즐거움이 있는 런던 호텔 다섯 곳.",
+  "D’une clé des Cadogan Gardens à un déjeuner dominical à Westminster, cinq hôtels londoniens à choisir pour leurs plaisirs typiquement britanniques.",
+  "من مفتاح حدائق كادوغان إلى غداء الأحد في وستمنستر، خمسة فنادق في لندن تستحق الزيارة لما تقدمه من متع بريطانية أصيلة.",
+  "Desde una llave de Cadogan Gardens hasta un almuerzo dominical en Westminster, cinco hoteles de Londres para disfrutar de placeres muy británicos."
+ ],
+ "Two nights in Paris for two, with dinner at Comice, breakfast overlooking the rooftops and a Saturday evening aboard Don Juan II.": [
+  "Dua malam berdua di Paris, dengan makan malam di Comice, sarapan menghadap deretan atap kota, dan Sabtu malam di atas Don Juan II.",
+  "两个人在巴黎的两晚，在 Comice 吃晚餐，早餐时眺望屋顶，周六夜晚登上 Don Juan II。",
+  "二人在巴黎度過兩晚，到 Comice 吃晚餐，早餐時眺望屋頂，星期六晚上登上 Don Juan II。",
+  "二人で過ごすパリの2泊。コミスでのディナー、街の屋根を望む朝食、土曜の夜はドン・フアンII世号に乗って。",
+  "둘이서 보내는 파리의 이틀 밤. 코미스에서의 저녁, 파리의 지붕을 내려다보며 즐기는 아침 식사, 돈 후안 II호에서의 토요일 밤.",
+  "Deux nuits à Paris en amoureux, avec un dîner chez Comice, un petit déjeuner face aux toits et un samedi soir à bord du Don Juan II.",
+  "ليلتان لشخصين في باريس، مع عشاء في كوميس وفطور يطل على أسطح المدينة وأمسية السبت على متن دون خوان الثاني.",
+  "Dos noches en pareja en París, con cena en Comice, desayuno con vistas a los tejados y un sábado por la noche a bordo del Don Juan II."
+ ],
+ "At The Siam I found myself looking up through an entire canopy of leaves. Above it, black latticework cuts the glass roof of the atrium into precise rectangles.": [
+  "Di The Siam, tanpa sadar saya mendongak menembus rimbunnya dedaunan. Di atasnya, kisi-kisi hitam membagi atap kaca atrium menjadi bidang-bidang persegi panjang yang begitu presisi.",
+  "在 The Siam，我不由得仰头，目光穿过一整片茂密的枝叶。再往上，黑色格栅将中庭的玻璃屋顶分割成一个个规整的长方形。",
+  "在 The Siam，我不自覺抬頭，透過一整片濃密的枝葉往上望。再往上，黑色格柵將中庭的玻璃天幕劃成一個個工整的長方形。",
+  "ザ・サイアムで、気づけば頭上を覆う緑の葉の間から上を見上げていました。その先では、黒い格子がアトリウムのガラス屋根をきっちりと長方形に区切っています。",
+  "더 시암에서 문득 고개를 들어 머리 위를 뒤덮은 잎사귀 사이를 올려다봤습니다. 그 위로 검은 격자가 아트리움의 유리 지붕을 반듯한 직사각형으로 나누고 있었습니다.",
+  "Au Siam, je me suis surpris à lever les yeux à travers toute une voûte de feuillage. Plus haut, un treillis noir découpe la verrière de l’atrium en rectangles d’une grande précision.",
+  "في ذا سيام، وجدتني أرفع نظري عبر مظلة كثيفة من الأوراق. وفوقها، تقسم شبكة سوداء السقف الزجاجي للبهو إلى مستطيلات دقيقة الأبعاد.",
+  "En The Siam me sorprendí mirando hacia arriba a través de todo un dosel de hojas. Más arriba, una celosía negra divide el techo de cristal del atrio en rectángulos perfectamente trazados."
+ ],
+ "The hotel grew out of the owner’s collection of antiques. A walk through the rooms feels a little like following his interests from one display to the next.": [
+  "Hotel ini berawal dari koleksi barang antik pemiliknya. Berjalan dari satu ruangan ke ruangan lain rasanya seperti menelusuri apa saja yang menarik minatnya, satu koleksi demi satu koleksi.",
+  "这家酒店的起点，是主人收藏的古董。穿行于各个房间，仿佛顺着一件件陈设，慢慢读懂他的兴趣所在。",
+  "酒店的起點是主人收藏的古董。走過一間間房，從一組陳設看到下一組，彷彿也跟着走進了他的興趣世界。",
+  "ホテルの原点は、オーナーが集めたアンティークです。部屋から部屋へと歩くと、展示を一つずつたどりながら、彼が何に心を引かれてきたのかを追体験しているような気がします。",
+  "호텔은 주인의 골동품 수집에서 시작됐습니다. 방을 하나씩 둘러보다 보면 전시품을 따라 그의 관심사가 어떻게 이어졌는지 엿보는 기분이 듭니다.",
+  "L’hôtel est né de la collection d’antiquités de son propriétaire. En passant d’une pièce à l’autre, on a un peu l’impression de suivre le fil de ses passions, d’une vitrine à la suivante.",
+  "نشأ الفندق من مجموعة التحف التي جمعها مالكه. وأنت تتنقل بين الغرف، تشعر كأنك تتتبع اهتماماته من مجموعة معروضات إلى أخرى.",
+  "El hotel nació de la colección de antigüedades de su propietario. Al recorrer las estancias, uno tiene la sensación de ir descubriendo sus aficiones de una vitrina a otra."
+ ],
+ "The mood changes again in the villa. I spent part of the afternoon on the sofa with a plate of fruit, looking into the garden.": [
+  "Suasananya berubah lagi begitu masuk ke vila. Sore itu saya duduk cukup lama di sofa dengan sepiring buah, memandangi taman.",
+  "到了别墅，气氛又不一样了。那天下午有一阵子，我端着一盘水果坐在沙发上，静静地望着花园。",
+  "來到別墅，氣氛又不一樣。那天下午有一段時間，我捧着一碟水果坐在梳化上，望着花園。",
+  "ヴィラに入ると、また空気が変わります。午後のひとときを、フルーツの皿を手に、ソファから庭を眺めて過ごしました。",
+  "빌라에 들어서면 분위기가 또 달라집니다. 오후 한때 과일 한 접시를 들고 소파에 앉아 정원을 바라봤습니다.",
+  "Dans la villa, l’atmosphère change encore. J’ai passé une partie de l’après-midi sur le canapé, une assiette de fruits à la main, à contempler le jardin.",
+  "وفي الفيلا يتبدل الجو من جديد. أمضيت جزءاً من فترة بعد الظهر على الأريكة، أمامي طبق من الفاكهة وأنا أتأمل الحديقة.",
+  "En la villa vuelve a cambiar el ambiente. Pasé parte de la tarde en el sofá con un plato de fruta, mirando al jardín."
+ ],
+ "By the water, a dark arch frames a long strip of pool and the reflection of the palms. It’s the photograph I’d choose to explain the design of this place.": [
+  "Di tepi air, sebuah lengkungan gelap membingkai kolam yang memanjang dan pantulan pohon palem. Kalau diminta menjelaskan desain tempat ini lewat satu foto, itulah yang akan saya pilih.",
+  "水边，一道深色拱门框住了狭长的泳池和棕榈树的倒影。如果只能选一张照片来说明这里的设计，我会选这一张。",
+  "水邊一道深色拱門，框住了修長的泳池與棕櫚樹的倒影。如果要我用一張相片說明這裏的設計，我會選這張。",
+  "水辺では、黒っぽいアーチが細長いプールとそこに映るヤシの木を額縁のように切り取っています。この場所のデザインを写真一枚で伝えるなら、私はこの一枚を選びます。",
+  "물가의 짙은 아치 안에 길게 뻗은 수영장과 물에 비친 야자수가 한 폭의 그림처럼 담깁니다. 이곳의 디자인을 사진 한 장으로 설명한다면 저는 이 장면을 고르겠습니다.",
+  "Au bord de l’eau, une arche sombre encadre une longue bande de piscine et le reflet des palmiers. C’est la photo que je choisirais pour expliquer la conception de ce lieu.",
+  "عند الماء، يؤطر قوس داكن امتداد المسبح الطويل وانعكاس أشجار النخيل. هذه هي الصورة التي سأختارها لأشرح تصميم المكان.",
+  "Junto al agua, un arco oscuro enmarca la larga y estrecha piscina y el reflejo de las palmeras. Es la fotografía que elegiría para explicar el diseño de este lugar."
+ ],
+ "Out beyond the garden is the Chao Phraya. Arriving by boat gives you a chance to see this stretch of Bangkok before stepping into that extraordinary interior.": [
+  "Di balik taman mengalir Sungai Chao Phraya. Datang dengan perahu memberi kita kesempatan melihat sisi Bangkok ini sebelum melangkah ke dalam bangunan dengan interior yang luar biasa itu.",
+  "花园外就是湄南河。乘船抵达，可以先看看曼谷的这段河岸，再走进那片令人惊叹的室内空间。",
+  "花園外便是昭披耶河。乘船抵達，便能先看看曼谷這段河岸，然後才踏進那個令人驚艷的室內空間。",
+  "庭の向こうにはチャオプラヤー川が流れています。船で訪れれば、あの見事な空間に足を踏み入れる前に、バンコクのこの一角を川から眺めることができます。",
+  "정원 너머로 짜오프라야강이 흐릅니다. 배를 타고 오면 근사한 실내로 들어서기 전에 방콕의 이 강변 풍경을 먼저 감상할 수 있습니다.",
+  "Au-delà du jardin coule le Chao Phraya. Arriver en bateau permet de découvrir cette partie de Bangkok avant de pénétrer dans cet intérieur extraordinaire.",
+  "خلف الحديقة يجري نهر تشاو فرايا. والوصول بالقارب يتيح لك رؤية هذا الجانب من بانكوك قبل أن تخطو إلى ذلك المكان الاستثنائي من الداخل.",
+  "Al otro lado del jardín corre el Chao Phraya. Llegar en barco permite contemplar este tramo de Bangkok antes de adentrarse en ese interior extraordinario."
+ ],
+ "A balcony at Le Royal Monceau, breakfast with a view of the Eiffel Tower and three dining rooms worth looking up from your plate for.": [
+  "Balkon di Le Royal Monceau, sarapan menghadap Menara Eiffel, dan tiga ruang makan yang membuat kita ingin mengalihkan pandangan dari piring sejenak.",
+  "Le Royal Monceau 的阳台、能看见埃菲尔铁塔的早餐，还有三间值得你从美食中抬起头来欣赏的餐厅。",
+  "Le Royal Monceau 的露台、望着巴黎鐵塔吃的早餐，還有三間值得你抬頭欣賞的餐廳。",
+  "ル・ロワイヤル・モンソーのバルコニー、エッフェル塔を眺めながらの朝食、そして思わずお皿から顔を上げたくなる三つのダイニング。",
+  "르 로열 몽소의 발코니, 에펠탑을 바라보며 먹는 아침, 접시에서 눈을 떼고 둘러보고 싶어지는 다이닝룸 세 곳.",
+  "Un balcon au Royal Monceau, un petit déjeuner avec vue sur la tour Eiffel et trois salles où le décor mérite qu’on lève les yeux de son assiette.",
+  "شرفة في لو رويال مونسو، وفطور يطل على برج إيفل، وثلاث قاعات طعام تستحق أن ترفع عينيك عن طبقك لتتأملها.",
+  "Un balcón en Le Royal Monceau, un desayuno con vistas a la Torre Eiffel y tres comedores que bien merecen levantar la vista del plato."
+ ],
+ "Start in Kensington, walk through Knightsbridge and head east to Westminster. These are the rooms and tables I filmed on the way.": [
+  "Mulailah dari Kensington, susuri Knightsbridge, lalu berjalan ke timur menuju Westminster. Inilah kamar dan restoran yang saya rekam sepanjang perjalanan.",
+  "从肯辛顿出发，步行穿过骑士桥，再往东走到威斯敏斯特。这些是我沿途拍下的客房和餐桌。",
+  "由肯辛頓出發，步行穿過騎士橋，再向東走到西敏。這些是我沿途拍下的客房和餐桌。",
+  "ケンジントンからナイツブリッジを歩き、東のウェストミンスターへ。道中で撮影した客室とレストランを紹介します。",
+  "켄싱턴을 출발해 나이츠브리지를 지나 동쪽 웨스트민스터로 향합니다. 길을 따라 촬영한 객실과 레스토랑을 소개합니다.",
+  "Au départ de Kensington, traversez Knightsbridge à pied et poursuivez vers l’est jusqu’à Westminster. Voici les chambres et les tables que j’ai filmées en chemin.",
+  "ابدأ من كنسينغتون، واعبر نايتسبريدج سيراً ثم اتجه شرقاً إلى وستمنستر. هذه هي الغرف والمطاعم التي صورتها على الطريق.",
+  "Empieza en Kensington, cruza Knightsbridge a pie y sigue hacia el este hasta Westminster. Estas son las habitaciones y las mesas que filmé por el camino."
+ ],
+ "Start by the river at The Siam, step inside the Authors’ Lounge at Mandarin Oriental and finish the day above the city at Spire.": [
+  "Mulailah di tepi sungai di The Siam, mampir ke Authors’ Lounge di Mandarin Oriental, lalu tutup hari dengan pemandangan kota dari Spire.",
+  "从河畔的 The Siam 出发，走进文华东方的作家酒廊，最后在 Spire 俯瞰城市，为这一天收尾。",
+  "由河畔的 The Siam 出發，走進文華東方的作家廳，最後在 Spire 俯瞰全城，為一天畫上句號。",
+  "川辺のザ・サイアムを出発し、マンダリン オリエンタルのオーサーズ ラウンジへ。締めくくりはスパイアから街を見下ろして。",
+  "강변의 더 시암에서 출발해 만다린 오리엔탈의 오서스 라운지에 들르고, 스파이어에서 도시를 내려다보며 하루를 마무리하세요.",
+  "Commencez au bord du fleuve au Siam, passez par l’Authors’ Lounge du Mandarin Oriental et terminez la journée au Spire, au-dessus de la ville.",
+  "ابدأ على ضفة النهر في ذا سيام، ثم زر صالة الكتّاب في ماندارين أورينتال، واختتم يومك فوق المدينة في سباير.",
+  "Empieza junto al río en The Siam, pasa por el Authors’ Lounge del Mandarin Oriental y termina el día en Spire, por encima de la ciudad."
+ ],
+ "Sleep in a tent above the forest in Ubud, linger over lunch in the valley and finish by the water in Jimbaran.": [
+  "Bermalam di tenda di atas hutan Ubud, nikmati makan siang panjang di lembah, lalu akhiri hari di tepi laut Jimbaran.",
+  "住进乌布森林上方的帐篷，在山谷中慢慢享用午餐，再到金巴兰海边结束一天。",
+  "在烏布森林上方的帳篷過夜，到山谷慢慢享用午餐，最後來到金巴蘭海邊。",
+  "ウブドの森を見下ろすテントで眠り、渓谷でゆっくりランチを楽しんで、最後はジンバランの海辺へ。",
+  "우붓 숲이 내려다보이는 텐트에서 잠들고, 계곡에서 느긋하게 점심을 즐긴 뒤 짐바란 해변에서 하루를 마무리하세요.",
+  "Dormez sous une tente au-dessus de la forêt d’Ubud, attardez-vous à déjeuner dans la vallée et finissez au bord de l’eau à Jimbaran.",
+  "نم في خيمة تطل على غابة أوبود، وتمهّل في تناول الغداء بالوادي، واختتم يومك على شاطئ جيمباران.",
+  "Duerme en una tienda sobre el bosque de Ubud, alarga el almuerzo en el valle y termina junto al mar en Jimbaran."
+ ],
+ "My shortlists for where to stay, eat and spend a day, collected in 15 editions across 13 destinations.": [
+  "Pilihan saya untuk menginap, bersantap, dan menghabiskan hari, terangkum dalam 15 edisi yang mencakup 13 destinasi.",
+  "精选我推荐的住宿、餐厅和一日行程，共 15 期，涵盖 13 个目的地。",
+  "我精選的住宿、餐廳和一日行程，分成 15 期，涵蓋 13 個目的地。",
+  "泊まる場所、食事をする場所、一日の過ごし方。私のおすすめを、13の旅先を巡る全15号にまとめました。",
+  "숙소와 맛집, 하루를 보낼 만한 곳을 직접 골라 13개 여행지, 총 15편에 담았습니다.",
+  "Mes bonnes adresses pour dormir, manger et passer la journée, réunies en 15 éditions couvrant 13 destinations.",
+  "مختاراتي للإقامة وتناول الطعام وقضاء اليوم، جمعتها في 15 عدداً تغطي 13 وجهة.",
+  "Mis recomendaciones para alojarse, comer y pasar el día, reunidas en 15 ediciones que abarcan 13 destinos."
+ ],
+ "Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home.": [
+  "Edisi pertama merangkum 46 pengalaman dalam 20 slide, mulai dari teh sore dan suite hotel hingga bar dan toko di kota yang kini menjadi rumah saya.",
+  "第一辑用 20 张图片记录了 46 种体验，从下午茶和酒店套房，到我如今定居的城市里的酒吧和商店。",
+  "第一輯用 20 張相片收錄了 46 種體驗，從下午茶及酒店套房，到我現在居住的城市裏的酒吧和商店。",
+  "第1号は20枚のスライドに46の体験を収録。アフタヌーンティーやホテルのスイートから、新たに暮らし始めた街のバーやショップまで紹介します。",
+  "첫 번째 호에는 애프터눈 티와 호텔 스위트룸부터 새로 정착한 도시의 바와 상점까지, 46가지 경험을 슬라이드 20장에 담았습니다.",
+  "Ce premier volume réunit 46 expériences en 20 images, du thé de l’après-midi aux suites d’hôtel en passant par les bars et boutiques de ma nouvelle ville.",
+  "يجمع العدد الأول 46 تجربة في 20 شريحة، من شاي بعد الظهر وأجنحة الفنادق إلى حانات ومتاجر المدينة التي أصبحت موطني الجديد.",
+  "El primer volumen reúne 46 experiencias en 20 imágenes, desde el té de la tarde y las suites de hotel hasta los bares y las tiendas de mi nueva ciudad."
+ ],
+ "In Volume 01, I take you from breakfast overlooking the Eiffel Tower at La Demeure Montaigne to dinner on the Seine aboard Don Juan II.": [
+  "Di edisi pertama ini saya mengajakmu menikmati sarapan menghadap Menara Eiffel di La Demeure Montaigne hingga makan malam menyusuri Sungai Seine di atas Don Juan II.",
+  "第一辑从 La Demeure Montaigne 远眺埃菲尔铁塔的早餐开始，再带你登上 Don Juan II，在塞纳河上享用晚餐。",
+  "第一輯由在 La Demeure Montaigne 望着巴黎鐵塔吃早餐開始，再帶你登上 Don Juan II，在塞納河上享用晚餐。",
+  "第1号では、ラ・ドゥミール・モンテーニュでエッフェル塔を望む朝食から、セーヌ川に浮かぶドン・フアンII世号でのディナーまでご案内します。",
+  "첫 번째 호에서는 라 드뫼르 몽테뉴에서 에펠탑을 바라보며 즐기는 아침부터 센강 위 돈 후안 II호에서의 저녁까지 함께합니다.",
+  "Dans ce premier volume, je vous emmène du petit déjeuner face à la tour Eiffel à La Demeure Montaigne au dîner sur la Seine à bord du Don Juan II.",
+  "في العدد الأول، أصحبكم من فطور يطل على برج إيفل في لا دومور مونتين إلى عشاء على نهر السين على متن دون خوان الثاني.",
+  "En el primer volumen te llevo de un desayuno con vistas a la Torre Eiffel en La Demeure Montaigne a una cena en el Sena a bordo del Don Juan II."
+ ],
+ "I’m the friend who sends you a three-day itinerary when all you asked for was a dinner recommendation.": [
+  "Saya tipe teman yang mengirimkan rencana perjalanan tiga hari saat kamu cuma minta rekomendasi tempat makan malam.",
+  "你只问我晚餐去哪儿吃，我却会发来一份三天的行程。我就是这样的朋友。",
+  "你只係問我晚餐去邊度食，我已經會 send 個三日行程畀你。我就係咁嘅朋友。",
+  "夕食のおすすめを聞かれただけなのに、3日分の旅程を送ってしまう。私はそんな友人です。",
+  "저녁 식당 하나만 추천해 달라고 해도 사흘 치 여행 일정을 보내 주는 친구가 바로 저예요.",
+  "Je suis cet ami qui vous envoie un itinéraire de trois jours alors que vous lui avez juste demandé où dîner.",
+  "أنا ذلك الصديق الذي يرسل إليك برنامج رحلة لثلاثة أيام حين تسأله فقط أين تتناول العشاء.",
+  "Soy ese amigo que te envía un itinerario de tres días cuando solo le has pedido una recomendación para cenar."
+ ],
+ "I’m the friend who sends you a": [
+  "Saya tipe teman yang mengirimkan rencana perjalanan",
+  "我就是那个会给你发来",
+  "我就係嗰個會傳畀你",
+  "私はつい",
+  "저는 늘",
+  "Je suis cet ami qui vous envoie un itinéraire de",
+  "أنا ذلك الصديق الذي يرسل إليك برنامج رحلة لمدة",
+  "Soy ese amigo que te envía un itinerario de"
+ ],
+ "three-day": [
+  "tiga hari",
+  "三天",
+  "三日",
+  "3日分",
+  "사흘 치",
+  "trois jours",
+  "ثلاثة أيام",
+  "tres días"
+ ],
+ "itinerary when all you asked for was a dinner recommendation.": [
+  "saat kamu cuma minta rekomendasi tempat makan malam.",
+  "行程的朋友，哪怕你只是问我晚餐去哪儿吃。",
+  "行程嘅朋友，就算你只係問我晚餐去邊度食。",
+  "の旅程を送ってしまう友人です。夕食のおすすめを聞かれただけでも。",
+  "여행 일정을 보내 주는 친구예요. 저녁 식당 하나만 추천해 달라고 해도요.",
+  "alors que vous lui avez juste demandé où dîner.",
+  "حين تسأله فقط أين تتناول العشاء.",
+  "cuando solo le has pedido una recomendación para cenar."
+ ],
+ "I can fit a hotel stay into a minute of film. Deciding which room I’d book again, which table I’d ask for and where I’d take you for a nightcap takes a little longer. That’s where": [
+  "Saya bisa merangkum pengalaman menginap dalam video satu menit. Namun memilih kamar yang ingin saya pesan lagi, meja yang akan saya minta, dan tempat untuk mengajakmu minum sebelum pulang perlu waktu lebih lama. Untuk itulah",
+  "一分钟的短片就能记录一次酒店住宿。可要决定下次还想订哪间房、坐哪张桌子、睡前带你去哪儿喝一杯，就得多花些时间。这也是我编写",
+  "一分鐘短片就能記錄一次住宿。但要決定下次想再訂哪間房、坐哪張枱，或睡前帶你去哪裏喝一杯，便需要多一點時間。這也是我編寫",
+  "ホテルでの滞在は1分の映像に収まります。でも、もう一度泊まりたい部屋、予約したい席、寝る前の一杯にご案内したい場所を選ぶには、もう少し時間がかかります。そこで役立つのが",
+  "호텔에서 보낸 시간을 1분짜리 영상에 담을 수 있습니다. 하지만 다시 예약할 객실, 부탁하고 싶은 자리, 잠들기 전 한잔하러 함께 갈 곳을 고르려면 시간이 좀 더 걸립니다. 그래서 만든 것이",
+  "Une minute de film me suffit pour raconter un séjour à l’hôtel. Choisir la chambre que je réserverais à nouveau, la table que je demanderais et l’endroit où je vous emmènerais boire un dernier verre prend un peu plus de temps. C’est là que mon",
+  "يمكنني اختصار إقامة كاملة في فندق في فيلم مدته دقيقة. لكن اختيار الغرفة التي سأحجزها مجدداً والطاولة التي سأطلبها والمكان الذي سأصطحبك إليه لاحتساء آخر مشروب في المساء يستغرق وقتاً أطول قليلاً. وهنا يأتي دور",
+  "Puedo resumir una estancia en un minuto de vídeo. Decidir qué habitación volvería a reservar, qué mesa pediría y adónde te llevaría a tomar la última copa me lleva algo más de tiempo. Ahí es donde mi"
+ ],
+ "comes in.": [
+  "saya buat.",
+  "的原因。",
+  "的原因。",
+  "です。",
+  "입니다.",
+  "entre en jeu.",
+  "في مساعدتك على الاختيار.",
+  "entra en juego."
+ ],
+ "Breakfast at La Demeure Montaigne": [
+  "Sarapan di La Demeure Montaigne",
+  "在 La Demeure Montaigne 吃早餐",
+  "在 La Demeure Montaigne 吃早餐",
+  "ラ・ドゥミール・モンテーニュの朝食",
+  "라 드뫼르 몽테뉴의 아침",
+  "Petit déjeuner à La Demeure Montaigne",
+  "فطور في لا دومور مونتين",
+  "Desayuno en La Demeure Montaigne"
+ ],
+ "A balcony at Le Royal Monceau": [
+  "Balkon di Le Royal Monceau",
+  "Le Royal Monceau 的阳台",
+  "Le Royal Monceau 的露台",
+  "ル・ロワイヤル・モンソーのバルコニー",
+  "르 로열 몽소의 발코니",
+  "Un balcon au Royal Monceau",
+  "شرفة في لو رويال مونسو",
+  "Un balcón en Le Royal Monceau"
+ ],
+ "A table at Le Clarence": [
+  "Bersantap di Le Clarence",
+  "在 Le Clarence 用餐",
+  "在 Le Clarence 用餐",
+  "ル・クラランスの食卓",
+  "르 클라랑스의 식탁",
+  "Une table au Clarence",
+  "مائدة في لو كلارنس",
+  "Una mesa en Le Clarence"
+ ],
+ "Lunch at Hôtel Plaza Athénée": [
+  "Makan siang di Hôtel Plaza Athénée",
+  "在雅典娜广场酒店吃午餐",
+  "雅典娜廣場酒店午餐",
+  "ホテル プラザ アテネでランチ",
+  "호텔 플라자 아테네에서의 점심",
+  "Déjeuner à l’hôtel Plaza Athénée",
+  "غداء في فندق بلازا أثينيه",
+  "Almuerzo en el Hôtel Plaza Athénée"
+ ],
+ "Inside Hotel Café Royal": [
+  "Menjelajahi Hotel Café Royal",
+  "走进 Hotel Café Royal",
+  "走進 Hotel Café Royal",
+  "ホテル カフェ ロイヤルを訪ねて",
+  "호텔 카페 로열 탐방",
+  "Dans les coulisses de l’Hotel Café Royal",
+  "جولة في فندق كافيه رويال",
+  "Dentro del Hotel Café Royal"
+ ],
+ "The Milestone in Kensington": [
+  "The Milestone di Kensington",
+  "肯辛顿的 The Milestone",
+  "肯辛頓的 The Milestone",
+  "ケンジントンのザ・マイルストーン",
+  "켄싱턴의 더 마일스톤",
+  "The Milestone à Kensington",
+  "ذا مايلستون في كنسينغتون",
+  "The Milestone en Kensington"
+ ],
+ "A Knightsbridge landmark": [
+  "Ikon Knightsbridge",
+  "骑士桥的地标",
+  "騎士橋地標",
+  "ナイツブリッジのランドマーク",
+  "나이츠브리지의 랜드마크",
+  "Une adresse emblématique de Knightsbridge",
+  "معلم في نايتسبريدج",
+  "Un emblema de Knightsbridge"
+ ],
+ "Inside the Conrad Suite": [
+  "Menengok Conrad Suite",
+  "走进康莱德套房",
+  "走進康萊德套房",
+  "コンラッドスイートの室内",
+  "콘래드 스위트 둘러보기",
+  "Dans la suite Conrad",
+  "جولة في جناح كونراد",
+  "Dentro de la suite Conrad"
+ ],
+ "Above Cadogan Gardens": [
+  "Di atas Cadogan Gardens",
+  "俯瞰卡多根花园",
+  "俯瞰卡多根花園",
+  "カドガン・ガーデンズを見下ろして",
+  "캐도건 가든스 위에서",
+  "Au-dessus de Cadogan Gardens",
+  "فوق حدائق كادوغان",
+  "Sobre Cadogan Gardens"
+ ],
+ "Among the trees at Capella Ubud": [
+  "Di antara pepohonan Capella Ubud",
+  "乌布嘉佩乐的林间时光",
+  "烏布嘉佩樂的林間時光",
+  "カペラ ウブドの木々に囲まれて",
+  "카펠라 우붓의 숲속에서",
+  "Sous les arbres du Capella Ubud",
+  "بين أشجار كابيلا أوبود",
+  "Entre los árboles de Capella Ubud"
+ ],
+ "A terrace at Mandapa": [
+  "Teras di Mandapa",
+  "曼达帕的露台",
+  "Mandapa 的露台",
+  "マンダパのテラス",
+  "만다파의 테라스",
+  "Une terrasse à Mandapa",
+  "شرفة في ماندابا",
+  "Una terraza en Mandapa"
+ ],
+ "Last light at Raffles Bali": [
+  "Cahaya senja di Raffles Bali",
+  "巴厘岛莱佛士的暮色",
+  "峇里島萊佛士的暮色",
+  "ラッフルズ バリの夕暮れ",
+  "래플스 발리의 마지막 햇살",
+  "Derniers rayons au Raffles Bali",
+  "آخر ضوء في رافلز بالي",
+  "Última luz en Raffles Bali"
+ ],
+ "Inside The Siam": [
+  "Menjelajahi The Siam",
+  "走进 The Siam",
+  "走進 The Siam",
+  "ザ・サイアムを訪ねて",
+  "더 시암 둘러보기",
+  "Au cœur du Siam",
+  "داخل ذا سيام",
+  "Dentro de The Siam"
+ ],
+ "The Authors’ Lounge at Mandarin Oriental": [
+  "Authors’ Lounge di Mandarin Oriental",
+  "Mandarin Oriental 的 Authors’ Lounge 茶廊",
+  "Mandarin Oriental 嘅 Authors’ Lounge 茶廊",
+  "Mandarin Oriental の Authors’ Lounge",
+  "Mandarin Oriental의 Authors’ Lounge",
+  "L’Authors’ Lounge du Mandarin Oriental",
+  "صالة Authors’ Lounge في Mandarin Oriental",
+  "El Authors’ Lounge del Mandarin Oriental"
+ ],
+ "Cocktails above Bangkok at Spire": [
+  "Menikmati koktail di atas Bangkok di Spire",
+  "在 Spire 俯瞰曼谷，品尝鸡尾酒",
+  "在 Spire 俯瞰曼谷，歎杯雞尾酒",
+  "スパイアでバンコクを見下ろしながらカクテルを",
+  "스파이어에서 방콕을 내려다보며 즐기는 칵테일",
+  "Cocktails au Spire sur les hauteurs de Bangkok",
+  "كوكتيلات في سباير فوق بانكوك",
+  "Cócteles sobre Bangkok en Spire"
+ ],
+ "A window on Rissai Valley": [
+  "Jendela menghadap Rissai Valley",
+  "窗外的日赛谷",
+  "窗外的日賽谷",
+  "窓から望むリッサイ バレー",
+  "창 너머로 보이는 리사이 밸리",
+  "Une fenêtre sur Rissai Valley",
+  "نافذة تطل على وادي ريساي",
+  "Una ventana a Rissai Valley"
+ ],
+ "A slower morning in Nikko": [
+  "Pagi yang santai di Nikko",
+  "日光的悠闲清晨",
+  "日光的悠閒清晨",
+  "日光でゆっくり過ごす朝",
+  "닛코의 느긋한 아침",
+  "Une matinée au ralenti à Nikko",
+  "صباح هادئ في نيكو",
+  "Una mañana sin prisas en Nikko"
+ ],
+ "A weekend in Oxford": [
+  "Akhir pekan di Oxford",
+  "牛津周末",
+  "牛津週末",
+  "オックスフォードで過ごす週末",
+  "옥스퍼드에서 보낸 주말",
+  "Un week-end à Oxford",
+  "عطلة نهاية أسبوع في أكسفورد",
+  "Un fin de semana en Oxford"
+ ],
+ "The Caledonian at Christmas": [
+  "Natal di The Caledonian",
+  "在 The Caledonian 过圣诞",
+  "在 The Caledonian 過聖誕",
+  "ザ・カレドニアンのクリスマス",
+  "더 칼레도니안의 크리스마스",
+  "Noël au Caledonian",
+  "عيد الميلاد في ذا كاليدونيان",
+  "Navidad en The Caledonian"
+ ],
+ "Hotels & dining in Bangkok": [
+  "Hotel dan kuliner di Bangkok",
+  "曼谷酒店与餐饮",
+  "曼谷酒店及美食",
+  "バンコクのホテルとグルメ",
+  "방콕의 호텔과 미식",
+  "Hôtels et restaurants à Bangkok",
+  "الفنادق والمطاعم في بانكوك",
+  "Hoteles y restaurantes en Bangkok"
+ ],
+ "Watch the Paris recap": [
+  "Tonton rangkuman Paris",
+  "观看巴黎回顾",
+  "重溫巴黎之旅",
+  "パリの旅を振り返る",
+  "파리 여행 다시 보기",
+  "Revoir le séjour à Paris",
+  "شاهد ملخص رحلة باريس",
+  "Ver el resumen de París"
+ ],
+ "Sundown on the terrace at Mandapa": [
+  "Senja di teras Mandapa",
+  "曼达帕露台上的日落",
+  "Mandapa 露台的日落",
+  "マンダパのテラスで眺める夕日",
+  "만다파 테라스의 해 질 녘",
+  "Coucher de soleil sur la terrasse de Mandapa",
+  "غروب الشمس على شرفة ماندابا",
+  "Atardecer en la terraza de Mandapa"
+ ],
+ "The morning I stayed in my bathrobe": [
+  "Pagi saat saya tetap mengenakan jubah mandi",
+  "穿着浴袍度过的早晨",
+  "穿着浴袍度過的早上",
+  "バスローブのままで過ごした朝",
+  "목욕 가운을 입고 보낸 아침",
+  "Le matin où j’ai gardé mon peignoir",
+  "الصباح الذي قضيته برداء الحمّام",
+  "La mañana en que me quedé en albornoz"
+ ],
+ "First light at Rissai Valley": [
+  "Fajar di Rissai Valley",
+  "日赛谷的晨光",
+  "日賽谷的晨光",
+  "リッサイ バレーの朝日",
+  "리사이 밸리의 첫 햇살",
+  "Premières lueurs à Rissai Valley",
+  "خيوط الفجر الأولى في وادي ريساي",
+  "Primera luz en Rissai Valley"
+ ],
+ "Jakarta": [
+  "Jakarta",
+  "雅加达",
+  "雅加達",
+  "ジャカルタ",
+  "자카르타",
+  "Jakarta",
+  "جاكرتا",
+  "Yakarta"
+ ],
+ "Sichuan": [
+  "Sichuan",
+  "四川",
+  "四川",
+  "四川",
+  "쓰촨",
+  "Sichuan",
+  "سيتشوان",
+  "Sichuan"
+ ],
+ "Macau": [
+  "Makau",
+  "澳门",
+  "澳門",
+  "マカオ",
+  "마카오",
+  "Macao",
+  "ماكاو",
+  "Macao"
+ ],
+ "Kansai": [
+  "Kansai",
+  "关西",
+  "關西",
+  "関西",
+  "간사이",
+  "Kansai",
+  "كانساي",
+  "Kansai"
+ ],
+ "Taipei": [
+  "Taipei",
+  "台北",
+  "台北",
+  "台北",
+  "타이베이",
+  "Taipei",
+  "تايبيه",
+  "Taipéi"
+ ],
+ "Ubud, Bali": [
+  "Ubud, Bali",
+  "巴厘岛乌布",
+  "峇里島烏布",
+  "バリ島ウブド",
+  "발리 우붓",
+  "Ubud, Bali",
+  "أوبود، بالي",
+  "Ubud, Bali"
+ ],
+ "Paris, France": [
+  "Paris, Prancis",
+  "法国巴黎",
+  "法國巴黎",
+  "フランス・パリ",
+  "프랑스 파리",
+  "Paris, France",
+  "باريس، فرنسا",
+  "París, Francia"
+ ],
+ "Jiuzhaigou, China": [
+  "Jiuzhaigou, Tiongkok",
+  "中国九寨沟",
+  "中國九寨溝",
+  "中国・九寨溝",
+  "중국 주자이거우",
+  "Jiuzhaigou, Chine",
+  "جيوتشايقو، الصين",
+  "Jiuzhaigou, China"
+ ],
+ "In Paris": [
+  "Di Paris",
+  "在巴黎",
+  "在巴黎",
+  "パリで",
+  "파리에서",
+  "À Paris",
+  "في باريس",
+  "En París"
+ ],
+ "In Bali": [
+  "Di Bali",
+  "在巴厘岛",
+  "在峇里島",
+  "バリ島で",
+  "발리에서",
+  "À Bali",
+  "في بالي",
+  "En Bali"
+ ],
+ "In London": [
+  "Di London",
+  "在伦敦",
+  "在倫敦",
+  "ロンドンで",
+  "런던에서",
+  "À Londres",
+  "في لندن",
+  "En Londres"
+ ],
+ "In Bangkok": [
+  "Di Bangkok",
+  "在曼谷",
+  "在曼谷",
+  "バンコクで",
+  "방콕에서",
+  "À Bangkok",
+  "في بانكوك",
+  "En Bangkok"
+ ],
+ "I can fit a hotel stay into a minute of film. Deciding which room I’d book again, which table I’d ask for and where I’d take you for a nightcap takes a little longer. That’s where The Elite Luxury Guide comes in.": [
+  "Saya bisa merangkum pengalaman menginap dalam video satu menit. Namun memilih kamar yang ingin saya pesan lagi, meja yang akan saya minta, dan tempat untuk mengajakmu minum sebelum pulang perlu waktu lebih lama. Untuk itulah Panduan Wisata Mewah saya buat.",
+  "一分钟的短片就能记录一次酒店住宿。可要决定下次还想订哪间房、坐哪张桌子、睡前带你去哪儿喝一杯，就得多花些时间。这也是我编写奢华旅行精选的原因。",
+  "一分鐘短片就能記錄一次住宿。但要決定下次想再訂哪間房、坐哪張枱，或睡前帶你去哪裏喝一杯，便需要多一點時間。這也是我編寫奢華旅遊精選的原因。",
+  "ホテルでの滞在は1分の映像に収まります。でも、もう一度泊まりたい部屋、予約したい席、寝る前の一杯にご案内したい場所を選ぶには、もう少し時間がかかります。そこで役立つのがラグジュアリーガイドです。",
+  "호텔에서 보낸 시간을 1분짜리 영상에 담을 수 있습니다. 하지만 다시 예약할 객실, 부탁하고 싶은 자리, 잠들기 전 한잔하러 함께 갈 곳을 고르려면 시간이 좀 더 걸립니다. 그래서 만든 것이 럭셔리 여행 가이드 입니다.",
+  "Une minute de film me suffit pour raconter un séjour à l’hôtel. Choisir la chambre que je réserverais à nouveau, la table que je demanderais et l’endroit où je vous emmènerais boire un dernier verre prend un peu plus de temps. C’est là que mon guide du luxe entre en jeu.",
+  "يمكنني اختصار إقامة كاملة في فندق في فيلم مدته دقيقة. لكن اختيار الغرفة التي سأحجزها مجدداً والطاولة التي سأطلبها والمكان الذي سأصطحبك إليه لاحتساء آخر مشروب في المساء يستغرق وقتاً أطول قليلاً. وهنا يأتي دور دليل السفر الفاخر في مساعدتك على الاختيار.",
+  "Puedo resumir una estancia en un minuto de vídeo. Decidir qué habitación volvería a reservar, qué mesa pediría y adónde te llevaría a tomar la última copa me lleva algo más de tiempo. Ahí es donde mi guía de lujo entra en juego."
+ ],
+ "14.5M views · 43.2K saves": [
+  "14.5M tayangan · 43.2K kali disimpan",
+  "14.5M 次观看 · 43.2K 次收藏",
+  "14.5M 次觀看 · 43.2K 次儲存",
+  "14.5M 回視聴 · 43.2K 件の保存",
+  "조회 14.5M회 · 저장 43.2K회",
+  "14.5M vues · 43.2K enregistrements",
+  "14.5M مشاهدة · 43.2K عملية حفظ",
+  "14.5M visualizaciones · 43.2K guardados"
+ ],
+ "8.4M views · 39.1K saves": [
+  "8.4M tayangan · 39.1K kali disimpan",
+  "8.4M 次观看 · 39.1K 次收藏",
+  "8.4M 次觀看 · 39.1K 次儲存",
+  "8.4M 回視聴 · 39.1K 件の保存",
+  "조회 8.4M회 · 저장 39.1K회",
+  "8.4M vues · 39.1K enregistrements",
+  "8.4M مشاهدة · 39.1K عملية حفظ",
+  "8.4M visualizaciones · 39.1K guardados"
+ ],
+ "Bangkok Part I": [
+  "Bangkok Bagian I",
+  "曼谷 第I辑",
+  "曼谷 第I輯",
+  "バンコク 第I部",
+  "방콕 제I편",
+  "Bangkok Partie I",
+  "بانكوك الجزء I",
+  "Bangkok Parte I"
+ ],
+ "Bangkok Part I on Instagram": [
+  "Bangkok Bagian I di Instagram",
+  "曼谷 第I辑（Instagram）",
+  "曼谷 第I輯（Instagram）",
+  "バンコク 第I部をInstagramで見る",
+  "방콕 제I편 Instagram에서 보기",
+  "Bangkok Partie I sur Instagram",
+  "بانكوك الجزء I على Instagram",
+  "Bangkok Parte I en Instagram"
+ ],
+ "Bangkok Part II": [
+  "Bangkok Bagian II",
+  "曼谷 第II辑",
+  "曼谷 第II輯",
+  "バンコク 第II部",
+  "방콕 제II편",
+  "Bangkok Partie II",
+  "بانكوك الجزء II",
+  "Bangkok Parte II"
+ ],
+ "Bangkok Part II on Instagram": [
+  "Bangkok Bagian II di Instagram",
+  "曼谷 第II辑（Instagram）",
+  "曼谷 第II輯（Instagram）",
+  "バンコク 第II部をInstagramで見る",
+  "방콕 제II편 Instagram에서 보기",
+  "Bangkok Partie II sur Instagram",
+  "بانكوك الجزء II على Instagram",
+  "Bangkok Parte II en Instagram"
+ ],
+ "Shanghai Part I": [
+  "Shanghai Bagian I",
+  "上海 第I辑",
+  "上海 第I輯",
+  "上海 第I部",
+  "상하이 제I편",
+  "Shanghai Partie I",
+  "شنغهاي الجزء I",
+  "Shanghái Parte I"
+ ],
+ "Shanghai Part I on Instagram": [
+  "Shanghai Bagian I di Instagram",
+  "上海 第I辑（Instagram）",
+  "上海 第I輯（Instagram）",
+  "上海 第I部をInstagramで見る",
+  "상하이 제I편 Instagram에서 보기",
+  "Shanghai Partie I sur Instagram",
+  "شنغهاي الجزء I على Instagram",
+  "Shanghái Parte I en Instagram"
+ ],
+ "Shanghai Part II": [
+  "Shanghai Bagian II",
+  "上海 第II辑",
+  "上海 第II輯",
+  "上海 第II部",
+  "상하이 제II편",
+  "Shanghai Partie II",
+  "شنغهاي الجزء II",
+  "Shanghái Parte II"
+ ],
+ "Shanghai Part II on Instagram": [
+  "Shanghai Bagian II di Instagram",
+  "上海 第II辑（Instagram）",
+  "上海 第II輯（Instagram）",
+  "上海 第II部をInstagramで見る",
+  "상하이 제II편 Instagram에서 보기",
+  "Shanghai Partie II sur Instagram",
+  "شنغهاي الجزء II على Instagram",
+  "Shanghái Parte II en Instagram"
+ ],
+ "There’s a photograph I’d show a friend considering The Siam. A dark arch frames a long, narrow pool. Follow the reflection of the palms and you can see straight through the garden towards the Chao Phraya.": [
+  "Kalau ada teman yang sedang mempertimbangkan untuk menginap di The Siam, ada satu foto yang ingin kutunjukkan. Sebuah lengkungan gelap membingkai kolam yang panjang dan ramping. Ikuti pantulan pohon palem di air, dan pandanganmu akan menembus taman hingga ke arah Sungai Chao Phraya.",
+  "如果有朋友考虑入住 The Siam，我会给他看一张照片。深色拱门框住一方狭长的泳池，顺着水中棕榈树的倒影望去，视线穿过花园，一直延伸到湄南河。",
+  "如果有朋友諗緊住唔住 The Siam，我會畀佢睇一張相。深色拱門啱啱好框住一個又長又窄嘅泳池。順住水面上棕櫚樹嘅倒影望過去，視線穿過花園，一路去到湄南河。",
+  "The Siam に泊まろうかと迷っている友人に、見せたい写真が一枚ある。暗いアーチの向こうに、細長いプールがすっぽりと収まっている。水面に映るヤシの木を目で追うと、庭を抜けてチャオプラヤー川のほうまですっと視線が通る。",
+  "The Siam에 묵을까 고민하는 친구에게 보여 주고 싶은 사진이 한 장 있다. 짙은 색 아치 안에 길고 폭이 좁은 수영장이 들어온다. 수면에 비친 야자수를 따라 시선을 옮기면 정원 너머 짜오프라야강까지 한눈에 들어온다.",
+  "Si un ami envisageait de séjourner à The Siam, je lui montrerais une photo en particulier. Une arche sombre encadre une piscine tout en longueur. En suivant le reflet des palmiers, le regard traverse le jardin et file vers le Chao Phraya.",
+  "لو حدّثني صديق عن رغبته في الإقامة في The Siam، لأريته صورة بعينها. قوس داكن يحيط بمشهد مسبح طويل وضيّق. وإذا تتبّعت بعينيك انعكاس أشجار النخيل على الماء، امتدّ بك النظر عبر الحديقة وصولاً إلى نهر تشاو فرايا.",
+  "Hay una foto que le enseñaría a cualquier amigo que estuviera pensando en alojarse en The Siam. Un arco oscuro enmarca una piscina larga y estrecha. Si sigues el reflejo de las palmeras, la mirada atraviesa el jardín y se pierde en dirección al Chao Phraya."
+ ],
+ "The 2026 MICHELIN Guide gives Three Keys to three hotels in Bangkok. All three are on the river. To choose between them, imagine you have just been given a free afternoon. Where would you spend it?": [
+  "Dalam MICHELIN Guide 2026, tiga hotel di Bangkok meraih Tiga Kunci. Ketiganya berada di tepi sungai. Untuk memilih salah satunya, bayangkan tiba-tiba kamu punya satu sore tanpa agenda. Di mana kamu ingin menghabiskannya?",
+  "2026 年《米其林指南》将三星钥殊荣授予了曼谷的三家酒店。巧的是，三家都在河边。要从中挑一家，不妨想象一下，如果行程里突然空出一个下午，你想去哪里度过？",
+  "2026 年《米芝蓮指南》有三間曼谷酒店攞到三星鑰，咁啱三間都喺河邊。想知邊間啱你，試吓想像行程突然間多咗個空檔，成個下晝都冇嘢做，你會想去邊度？",
+  "『ミシュランガイド』2026年版で、バンコクのホテル3軒が3ミシュランキーに選ばれた。いずれも川沿いにある。どこに泊まるかを決めるなら、旅先で午後の予定がふと空いたところを想像してみてほしい。どこで過ごしたいだろうか。",
+  "2026년 미쉐린 가이드에서 방콕의 호텔 세 곳이 미쉐린 3키를 받았다. 공교롭게도 세 곳 모두 강가에 있다. 한 곳을 고르기 어렵다면 여행 중에 갑자기 오후 일정이 통째로 비었다고 상상해 보자. 그 시간을 어디에서 보내고 싶은가?",
+  "Dans son édition 2026, le Guide MICHELIN décerne Trois Clefs à trois hôtels de Bangkok. Tous trois sont au bord du fleuve. Pour les départager, imaginez que vous venez de gagner un après-midi de liberté. Où aimeriez-vous le passer ?",
+  "منح دليل ميشلان في نسخته لعام 2026 ثلاثة مفاتيح لكل واحد من ثلاثة فنادق في بانكوك. وتقع الفنادق الثلاثة على ضفة النهر. ولتختار من بينها، تخيّل أن مواعيدك أُلغيت فجأة وأصبح لديك متّسع من الوقت من بعد الظهر حتى المساء. أين تحب أن تقضيه؟",
+  "La Guía MICHELIN 2026 otorga Tres Llaves a tres hoteles de Bangkok. Los tres están a orillas del río. Para decidirte por uno, imagina que de pronto te queda una tarde libre. ¿Dónde la pasarías?"
+ ],
+ "The Siam, for a collector’s afternoon": [
+  "The Siam, menyusuri koleksi barang antik di sore hari",
+  "The Siam，像收藏家一样度过午后",
+  "The Siam，過一個收藏家嘅下晝",
+  "The Siam で、コレクターのような午後を",
+  "The Siam, 수집가처럼 보내는 오후",
+  "The Siam, un après-midi de collectionneur",
+  "The Siam، بعد الظهر بصحبة مقتنيات أحد هواة التحف",
+  "The Siam, una tarde de coleccionista"
+ ],
+ "At The Siam, it takes a while to reach the pool. There is always something to look at on the way. In the atrium, black metalwork divides the glass roof into rectangles. The leaves below seem to have ambitions of taking over the whole building. Then there are the antiques, placed throughout the hotel like clues to the interests of the person who collected them.": [
+  "Di The Siam, perjalanan menuju kolam renang bisa memakan waktu cukup lama. Selalu ada yang menarik perhatian di sepanjang jalan. Di atrium, rangka logam hitam membagi atap kaca menjadi petak-petak persegi panjang. Dedaunan di bawahnya seolah ingin menguasai seluruh bangunan. Lalu ada barang-barang antik yang tersebar di sepenjuru hotel, seperti petunjuk kecil tentang apa saja yang memikat hati sang kolektor.",
+  "在 The Siam，从酒店里走到泳池边，往往要花上一阵子。一路上总有让人驻足的东西。中庭上方，黑色金属框架将玻璃屋顶分成一格格长方形，底下的枝叶仿佛有意占领整座建筑。还有散落在酒店各处的古董，一件件像是线索，让人猜想收藏它们的主人有怎样的爱好。",
+  "喺 The Siam，由酒店行去泳池，我行咗好一陣。沿途總有啲嘢令你想停低睇多兩眼。中庭嘅黑色金屬架將玻璃天幕分成一格格長方形，下面啲枝葉就好似諗住要霸晒成幢樓咁。仲有散落喺酒店各處嘅古董，每件都係一條線索，畀你估吓收藏佢哋嘅人鍾意啲乜。",
+  "The Siam では、プールにたどり着くまでにずいぶん時間がかかる。途中でいちいち目を引くものに出合うからだ。吹き抜けを見上げると、黒い金属のフレームがガラス屋根をいくつもの長方形に区切っている。その下に茂る緑は、今にも建物全体を覆い尽くしそうだ。館内のあちこちに置かれた骨董品も面白い。ひとつずつ眺めるうちに、集めた人の好みが少しずつ見えてくる。",
+  "The Siam에서는 수영장에 도착하기까지 제법 시간이 걸린다. 가는 길에 자꾸 눈길을 붙잡는 것들이 있어서다. 아트리움 위로는 검은 금속 틀이 유리 지붕을 직사각형으로 나누고, 아래에서 무성하게 자란 잎들은 금방이라도 건물 전체를 차지할 기세다. 호텔 곳곳에 놓인 골동품도 있다. 하나씩 들여다보면 그것들을 모은 사람이 무엇에 마음을 빼앗겼는지 짐작할 수 있다.",
+  "À The Siam, il faut un certain temps pour atteindre la piscine. En chemin, il y a toujours quelque chose à regarder. Dans l’atrium, une armature de métal noir découpe la verrière en rectangles. En dessous, le feuillage semble bien décidé à prendre possession de tout le bâtiment. Et puis il y a les antiquités, disséminées dans l’hôtel comme autant d’indices sur les goûts de la personne qui les a réunies.",
+  "في The Siam، يستغرق الوصول إلى المسبح بعض الوقت. فثمة دائماً ما يستوقفك في الطريق. في البهو الداخلي، يقسّم إطار معدني أسود السقف الزجاجي إلى مستطيلات، وتبدو أوراق النباتات من تحته كأنها تطمح إلى الاستحواذ على المبنى بأكمله. ثم هناك التحف الموزّعة في أنحاء الفندق، كل قطعة منها تلمّح إلى شيء من اهتمامات صاحب هذه المجموعة.",
+  "En The Siam se tarda un buen rato en llegar a la piscina. Siempre hay algo que llama la atención por el camino. En el atrio, una estructura de metal negro divide el techo de cristal en rectángulos. Debajo, las plantas parecen dispuestas a adueñarse del edificio entero. Y luego están las antigüedades, repartidas por todo el hotel como pistas sobre los gustos de quien las coleccionó."
+ ],
+ "In the villa, I spent part of the afternoon on the sofa with a plate of fruit, looking out into the garden. That’s the strongest argument for staying here. You get the pleasure of the interiors twice, first on the walk through them and then in a space of your own.": [
+  "Di vila, sebagian soreku habis di sofa, menikmati sepiring buah sambil memandang taman. Bagiku, inilah alasan terkuat untuk menginap di sini. Kamu bisa menikmati keindahan interiornya dua kali, pertama saat menyusuri ruang demi ruang, lalu saat bersantai di ruang milikmu sendiri.",
+  "那天下午，我在别墅的沙发上坐了好一会儿，吃着一盘水果，望着窗外的花园。在我看来，这就是最值得住在这里的理由。同样的室内设计，能欣赏两遍。先是一路走过时细细打量，随后又能在独属于自己的空间里慢慢体会。",
+  "嗰個下晝，我有段時間就係坐喺別墅張梳化度，食住生果望出花園。要講點解值得喺度住一晚，呢個就係最好嘅理由。同一份佈置心思，可以欣賞兩次。頭一次係一路行一路睇，第二次就係返到自己嘅空間，慢慢細味。",
+  "ヴィラでは午後のひとときをソファで過ごした。果物をひと皿、手元に置いて、窓の外の庭を眺めながら。ここに泊まるいちばんの理由は、あの時間にあると思う。インテリアを味わう機会が二度あるのだ。まずは館内を歩きながら、そして今度は自分だけの空間で。",
+  "빌라에서는 소파에 앉아 과일 한 접시를 곁에 두고 정원을 바라보며 오후 한때를 보냈다. 내가 이곳에서 하룻밤을 권하는 가장 큰 이유는 바로 그 시간이다. 이곳의 인테리어를 두 번 즐길 수 있다. 처음엔 호텔 안을 걸으면서, 그다음엔 오롯이 내게 주어진 공간에 머물면서.",
+  "Dans la villa, j’ai passé une partie de l’après-midi sur le canapé, une assiette de fruits à portée de main, à regarder le jardin. C’est à mes yeux la meilleure raison de séjourner ici. On savoure le décor deux fois, d’abord en traversant les pièces, puis dans un espace rien qu’à soi.",
+  "قضيت جزءاً من فترة ما بعد الظهر في الفيلا جالساً على الأريكة، أمامي طبق من الفاكهة وعيناي على الحديقة. وهذه في رأيي أجمل حجة للإقامة هنا. فلديك فرصة الاستمتاع بجمال التصميم الداخلي مرتين، أولاهما وأنت تتنقّل بين أرجاء الفندق، والثانية في مساحة تخصّك وحدك.",
+  "En la villa pasé parte de la tarde en el sofá, con un plato de fruta, mirando al jardín. Para mí, esa es la mejor razón para alojarse aquí. Disfrutas de los interiores dos veces, primero al recorrerlos y después en un espacio solo para ti."
+ ],
+ "The hotel runs a shuttle boat to Sathorn Pier. Check its timetable against your dinner plans. If you’re crossing town several times a day, I’d save The Siam for the end of the trip and protect a stretch of time here.": [
+  "Hotel ini menyediakan perahu antar-jemput ke Dermaga Sathorn. Cocokkan jadwalnya dengan rencana makan malammu. Kalau dalam sehari kamu harus beberapa kali melintasi kota, saranku simpan The Siam untuk akhir perjalanan dan sisihkan waktu khusus untuk menikmatinya.",
+  "酒店有接驳船往返沙吞码头，记得对照船班安排晚餐。如果一天要在城里来回奔波好几趟，我会把 The Siam 留在行程的最后，特意空出一段不被打扰的时间。",
+  "酒店有接駁船來往 Sathorn 碼頭。約人食晚飯之前，記得睇吓船期夾唔夾到。如果一日要喺市區來回走幾轉，我會留返旅程最後先住 The Siam，特登預一段時間，乜都唔約。",
+  "ホテルとサトーン船着き場の間にはシャトルボートが出ている。夕食の予定と船の時刻を照らし合わせておきたい。日に何度も街を行き来する旅なら、私なら The Siam は旅の最後にとっておく。ここでゆっくり過ごす時間を、きちんと確保しておきたいからだ。",
+  "호텔은 사톤 선착장까지 셔틀 보트를 운행한다. 저녁 식사 약속을 잡을 때 배 시간표를 함께 확인하자. 하루에도 몇 차례씩 시내를 가로질러야 하는 여행이라면 나는 The Siam을 여정의 마지막에 남겨 두고, 이곳에서만 보낼 시간을 따로 비워 두겠다.",
+  "Une navette fluviale relie l’hôtel à l’embarcadère de Sathorn. Pensez à consulter les horaires avant de réserver votre table pour le dîner. Si vous devez traverser la ville plusieurs fois par jour, je garderais The Siam pour la fin du voyage, en lui réservant une belle plage de temps libre.",
+  "يسيّر الفندق قارباً لنقل الضيوف من رصيف ساثورن وإليه. راجع مواعيده وأنت ترتّب للعشاء. وإذا كنت ستعبر المدينة مراراً في اليوم الواحد، فمن رأيي أن تترك The Siam لنهاية الرحلة وتخصّص له وقتاً لا تشغله بأي موعد.",
+  "El hotel ofrece un servicio de barco hasta el embarcadero de Sathorn. Consulta los horarios antes de hacer planes para cenar. Si vas a cruzar la ciudad varias veces al día, yo dejaría The Siam para el final del viaje y reservaría unas horas para disfrutarlas aquí sin prisas."
+ ],
+ "Mandarin Oriental, for tea with a little theatre": [
+  "Mandarin Oriental, minum teh dengan sedikit sentuhan teatrikal",
+  "Mandarin Oriental，一场略带戏剧感的下午茶",
+  "Mandarin Oriental，下午茶都有啲戲味",
+  "Mandarin Oriental で、ちょっと芝居がかった午後のお茶を",
+  "Mandarin Oriental, 한 편의 공연 같은 애프터눈 티",
+  "Mandarin Oriental, un thé avec un brin de théâtre",
+  "Mandarin Oriental، شاي العصر بلمسة مسرحية",
+  "Mandarin Oriental, un té con un toque de teatro"
+ ],
+ "In the Authors’ Lounge, look above the tiered stands of pastries. The fanlights repeat along the balcony, a delicate rhythm of arches over white wicker chairs. It’s the sort of room where the arrival of another table’s afternoon tea is almost as interesting as your own.": [
+  "Di Authors’ Lounge, coba alihkan pandangan dari susunan kue di atas nampan bertingkat. Deretan jendela berbentuk kipas di sepanjang balkon menciptakan irama lengkungan yang lembut di atas kursi-kursi rotan putih. Di ruangan seperti ini, melihat sajian teh sore tiba di meja sebelah hampir sama menariknya dengan menanti sajianmu sendiri.",
+  "坐在 Authors’ Lounge，别只顾着看层层叠叠的点心架，抬眼望一望。沿着回廊，一扇扇扇形气窗在白色藤椅上方勾出轻盈而有韵律的弧线。在这样的房间里，看邻桌的下午茶端上来，几乎和等自己的那一份一样有趣。",
+  "喺 Authors’ Lounge，望完層層疊疊嘅茶點架，不妨再望高少少。沿住樓上迴廊，一扇扇扇形氣窗喺白藤椅上方排開，啲弧線好有節奏。坐喺度，見到隔籬枱份下午茶送到，差唔多同等自己嗰份一樣咁有趣。",
+  "Authors’ Lounge では、お菓子が並ぶティースタンドの少し上にも目を向けてみてほしい。バルコニー沿いに扇形の欄間窓が連なり、白い籐椅子の上にアーチの繊細なリズムが生まれている。隣のテーブルにアフタヌーンティーが運ばれてくるのを眺めるのも、自分の分を待つのと同じくらい楽しい。そんな場所だ。",
+  "Authors’ Lounge에서는 여러 층으로 쌓인 디저트 스탠드 위로 시선을 조금 더 올려 보자. 발코니를 따라 늘어선 부채꼴 창들이 하얀 등나무 의자 위로 섬세한 곡선의 리듬을 만든다. 옆 테이블에 애프터눈 티가 나오는 모습을 구경하는 일도 내 몫을 기다리는 것만큼이나 재미있는 공간이다.",
+  "À l’Authors’ Lounge, levez les yeux au-dessus des présentoirs à pâtisseries. Le long du balcon, les impostes en éventail dessinent un rythme délicat d’arches au-dessus des fauteuils en rotin blanc. C’est le genre d’endroit où l’arrivée du thé à la table voisine est presque aussi intéressante qu’à la sienne.",
+  "في صالة Authors’ Lounge، ارفع عينيك قليلاً فوق حاملات الحلوى المتعدّدة الطوابق. على امتداد الشرفة تتكرّر النوافذ المروحية، وترسم أقواسها إيقاعاً رقيقاً فوق كراسي الخيزران البيضاء. في قاعة كهذه، تكاد تستمتع بمشهد وصول شاي العصر إلى الطاولة المجاورة بقدر ما تستمتع بوصوله إلى طاولتك.",
+  "En el Authors’ Lounge, levanta la vista por encima de las bandejas de varios pisos repletas de pasteles. A lo largo del balcón se suceden las ventanas en abanico, una delicada cadencia de arcos sobre las sillas de mimbre blanco. Es uno de esos salones donde ver cómo sirven el té de la tarde en la mesa de al lado resulta casi tan entretenido como cuando llega a la tuya."
+ ],
+ "The lounge occupies the ground floor of the original hotel. Its appeal is social. Choose it for the trip with the friend who will notice the portraits, have an opinion about the scones and happily spend another hour watching the boats afterwards.": [
+  "Lounge ini menempati lantai dasar bangunan asli hotel. Daya tariknya terasa saat dinikmati bersama. Ajak teman yang akan memperhatikan lukisan potret di dinding, punya pendapat sendiri soal scone, dan dengan senang hati meluangkan satu jam lagi untuk mengamati perahu yang melintas setelahnya.",
+  "这间茶廊位于酒店老楼的一层，妙处在于有人作伴。最适合带这样一位朋友来，留意墙上的肖像画，对司康饼颇有一番见解，喝完茶还乐意再花上一个小时看河上的船来船往。",
+  "茶廊喺酒店舊翼地下，呢度最好玩嘅地方，就係有人陪你一齊坐。最啱約嗰種會留意牆上啲肖像畫、對鬆餅又好有見地嘅朋友，飲完茶仲肯陪你多坐一個鐘，望住河上面啲船來來往往。",
+  "ラウンジがあるのは、創業当時の建物の1階。誰かと過ごしてこそ、その魅力が際立つ。壁の肖像画に気づき、スコーンについて一家言あり、お茶のあとも喜んであと1時間、行き交う船を一緒に眺めてくれる。そんな友人との旅にぴったりだ。",
+  "호텔이 처음 문을 열었을 때부터 있던 건물 1층에 자리한 이 라운지의 매력은 누군가와 함께할 때 더 잘 드러난다. 벽에 걸린 초상화를 눈여겨보고, 스콘에 관해서는 나름의 일가견이 있으며, 차를 마신 뒤에도 기꺼이 한 시간쯤 더 앉아 오가는 배를 구경할 친구와 오면 좋겠다.",
+  "Le salon occupe le rez-de-chaussée du bâtiment d’origine. Tout le plaisir est d’y être en bonne compagnie. Venez avec cet ami qui remarquera les portraits, aura son avis sur les scones et passera volontiers une heure de plus à regarder défiler les bateaux.",
+  "تشغل الصالة الطابق الأرضي من مبنى الفندق الأصلي، ويحلو الجلوس فيها برفقة من يشاركك متعة التفاصيل. اختر لها ذلك الصديق الذي تستوقفه لوحات الوجوه على الجدران، وله رأي في كعك السكونز، ويسعد بأن يمضي معك ساعة أخرى يراقب القوارب بعد الشاي.",
+  "El salón ocupa la planta baja del edificio original del hotel. Su encanto está en la compañía. Ven con ese amigo que se fijará en los retratos, tendrá su propia opinión sobre los scones y, después del té, se quedará encantado una hora más viendo pasar los barcos."
+ ],
+ "If the lounge is the entire reason you want to come, book tea first. That leaves you free to choose a room elsewhere. I’d stay at the Oriental when the chance to come back down to those public rooms day after day is part of the attraction.": [
+  "Kalau tujuan utamamu ke sini hanya untuk menikmati lounge, pesan dulu tempat untuk minum teh. Kamu tetap bebas menginap di tempat lain. Aku sendiri akan memilih menginap di Mandarin Oriental kalau kesempatan untuk kembali turun ke ruang-ruang itu setiap hari menjadi bagian dari daya tariknya.",
+  "如果你专程为这间茶廊而来，先订下午茶就好，住宿大可另选。我会选择住在 Mandarin Oriental，是因为想每天都能从房间下楼，回到这些对客人开放的厅堂里。",
+  "如果你純粹為咗呢間茶廊而嚟，訂咗下午茶先，住邊度就慢慢揀。我自己會揀住 Mandarin Oriental，係因為鍾意日日都可以落樓，再去呢幾個廳坐吓。",
+  "このラウンジだけが目当てなら、まずはお茶の予約を。そうすれば、泊まる場所はほかにも自由に選べる。私が Mandarin Oriental に泊まりたいのは、毎日階下に降りて、あのいくつもの広間に何度も戻ってこられること自体に心を引かれるときだ。",
+  "이 라운지가 여행의 유일한 목적이라면 우선 애프터눈 티부터 예약하자. 숙소는 다른 곳으로 골라도 된다. 매일 계단을 내려와 이 아름다운 공용 공간들을 다시 찾을 수 있다는 사실 자체에 마음이 끌릴 때라면, 나는 Mandarin Oriental에 묵겠다.",
+  "Si ce salon est la seule raison de votre venue, commencez par réserver le thé. Rien ne vous empêche ensuite de dormir ailleurs. Pour ma part, je choisirais de séjourner au Mandarin Oriental pour le plaisir de redescendre chaque jour dans ces salons.",
+  "إن كانت الصالة وحدها سبب زيارتك، فاحجز موعد الشاي أولاً. بعدها يمكنك أن تختار غرفة في أي مكان آخر. أما أنا فأختار الإقامة في Mandarin Oriental حين يكون من دواعي سروري أن أنزل كل يوم من غرفتي وأعود إلى تلك الصالات.",
+  "Si el salón es el único motivo de tu visita, reserva primero el té. Así tendrás libertad para elegir habitación en otro hotel. Yo me alojaría en el Mandarin Oriental si parte del atractivo del viaje fuera poder bajar a esos salones un día tras otro."
+ ],
+ "Capella, for a balcony in the rain": [
+  "Capella, menikmati hujan dari balkon",
+  "Capella，雨中的阳台",
+  "Capella，落雨嗰日嘅露台",
+  "Capella で、雨のバルコニーに腰を下ろす",
+  "Capella, 비 내리는 날의 발코니",
+  "Capella, un balcon sous la pluie",
+  "Capella، شرفة تحت المطر",
+  "Capella, un balcón bajo la lluvia"
+ ],
+ "It was raining when I opened the curtains of my Riverfront Premier room at Capella. The balcony was where I kept ending up. From there you can follow a boat for a little while, lose it at the edge of the building and pick up the next one.": [
+  "Hujan turun saat kubuka tirai kamar Riverfront Premier di Capella. Entah berapa kali aku kembali ke balkon. Dari sana, kamu bisa mengikuti sebuah perahu dengan pandanganmu, melihatnya menghilang di balik sudut bangunan, lalu beralih ke perahu berikutnya.",
+  "在 Capella 的 Riverfront Premier 客房拉开窗帘时，外面正下着雨。那天我总是不知不觉又走回阳台。站在那里，视线可以跟着一艘船走上一段，等它消失在楼宇的边缘，再去追下一艘。",
+  "我喺 Capella 間 Riverfront Premier 客房拉開窗簾嗰陣，出面正落緊雨。嗰日我成日都不自覺行返出去露台。望住一隻船行咗一段，去到大廈轉角位就睇佢唔到，咁就再跟住下一隻。",
+  "Capella の Riverfront Premier の部屋でカーテンを開けると、雨が降っていた。その日、気がつくと私は何度もバルコニーに出ていた。船を一隻、しばらく目で追い、建物の端で見失ったら、今度は次の船を追う。",
+  "Capella의 Riverfront Premier 객실에서 커튼을 열었을 때 비가 내리고 있었다. 그날 나는 자꾸만 발코니로 돌아갔다. 거기 서서 한동안 배 한 척을 눈으로 좇다가 건물 모퉁이 너머로 사라지면 다음 배로 시선을 옮겼다.",
+  "Il pleuvait quand j’ai ouvert les rideaux de ma chambre Riverfront Premier au Capella. Je n’ai cessé de revenir sur le balcon. De là, on suit un bateau des yeux pendant un moment, on le perd de vue à l’angle du bâtiment et on passe au suivant.",
+  "كان المطر يهطل حين فتحت ستائر غرفتي من فئة Riverfront Premier في Capella. وكنت أجد نفسي أعود إلى الشرفة مرة بعد أخرى. من هناك، يمكنك أن تتبع بنظرك قارباً لبعض الوقت، وحين يختفي خلف زاوية المبنى تنتقل إلى القارب التالي.",
+  "Llovía cuando abrí las cortinas de mi habitación Riverfront Premier en el Capella. Una y otra vez acababa saliendo al balcón. Desde allí puedes seguir un rato con la mirada a un barco, perderlo de vista en la esquina del edificio y pasar al siguiente."
+ ],
+ "The room decision matters here. My balcony gave me the view I wanted. A Verandah Suite adds a sheltered sala and a private plunge pool. There are also seven villas down at the water’s edge. Ask yourself how much of the afternoon you’ll actually spend outdoors before paying for the extra space.": [
+  "Pilihan kamar cukup menentukan di sini. Dari balkon kamarku, aku sudah mendapatkan pemandangan yang kuinginkan. Verandah Suite menawarkan tambahan berupa paviliun beratap dan kolam berendam pribadi. Ada pula tujuh vila tepat di tepi sungai. Sebelum membayar lebih untuk ruang tambahan, coba pikirkan berapa lama kamu benar-benar akan menghabiskan sore di luar.",
+  "在这里，选对房型很重要。我房间的阳台已经给了我想要的景色。Verandah Suite 则多了一座带顶的泰式凉亭和一个私人小泡池。紧挨着水边还有七栋别墅。在为多出来的空间付费之前，不妨先问问自己，整个下午究竟会在户外待多久。",
+  "喺呢度，揀房真係好緊要。我間房個露台已經睇到我想要嘅景。揀 Verandah Suite 就多咗個有瓦遮頭嘅泰式涼亭，同埋一個私人浸池。貼住河邊仲有七間別墅。畀多啲錢換個大啲嘅戶外空間之前，不妨諗吓，成個下晝你真係會喺出面坐幾耐？",
+  "ここでは部屋選びが大切だ。私が見たかった景色は、自分の部屋のバルコニーから十分に楽しめた。Verandah Suite にはさらに、屋根のあるタイ式の東屋と専用の小さなプールが付く。水際にはヴィラも7棟ある。広さに追加料金を払う前に、午後のうち実際にどれくらいの時間を外で過ごすか考えてみるといい。",
+  "이곳에서는 객실 선택이 중요하다. 내 방 발코니에서는 내가 바라던 풍경이 그대로 보였다. Verandah Suite에는 지붕이 있는 태국식 정자와 전용 플런지 풀도 딸려 있다. 강물 바로 앞에는 빌라 일곱 채가 자리한다. 더 넓은 공간에 추가 비용을 내기 전에, 오후에 실제로 얼마나 오래 야외에서 시간을 보낼지 생각해 보자.",
+  "Ici, le choix de la chambre compte. Mon balcon m’offrait la vue dont j’avais envie. La Verandah Suite y ajoute un pavillon thaï couvert et un petit bassin privé. Sept villas se trouvent aussi au bord de l’eau. Avant de payer un supplément pour avoir plus d’espace, demandez-vous quelle part de l’après-midi vous passerez vraiment dehors.",
+  "لاختيار الغرفة هنا أهميته. من شرفتي رأيت المشهد الذي أردته. وفي جناح Verandah Suite تجد أيضاً مجلساً تايلاندياً مسقوفاً ومسبحاً خاصاً صغيراً. وعلى حافة الماء سبع فيلات أخرى. قبل أن تدفع المزيد لقاء المساحة الإضافية، اسأل نفسك كم من الوقت ستقضي فعلاً في الهواء الطلق بعد الظهر.",
+  "Aquí importa mucho qué habitación elijas. Mi balcón me daba las vistas que quería. La Verandah Suite cuenta además con un pabellón tailandés cubierto y una pequeña piscina privada. También hay siete villas a la orilla del agua. Antes de pagar más por ese espacio adicional, pregúntate cuánto tiempo de la tarde pasarás realmente al aire libre."
+ ],
+ "Of the three, this would be my choice for two people who can sit quite happily with their own books. Even in bad weather the river holds up its end of the conversation.": [
+  "Dari ketiganya, inilah pilihanku untuk dua orang yang betah duduk berdampingan sambil membaca buku masing-masing. Bahkan saat cuaca buruk, sungai itu tetap punya cerita sendiri.",
+  "如果两个人各捧一本书，坐在一起就很自在，三家之中我会选这里。即使天气不好，河面上的动静也足够接下话题。",
+  "兩個人坐埋一齊，各自睇自己本書都好開心嘅話，三間入面我會揀呢間。就算天氣唔好，條河都好識接話。",
+  "二人並んでそれぞれの本を読んでいれば、それだけで幸せ。そんな二人なら、3軒の中で私が選ぶのはここだ。天気が悪くても、川は律儀に話し相手を務めてくれる。",
+  "나란히 앉아 각자 책을 읽는 것만으로도 충분히 행복한 두 사람이라면 세 곳 중 나는 여기를 고르겠다. 날씨가 궂어도 강은 제 몫의 이야기를 들려준다.",
+  "Des trois hôtels, c’est celui que je choisirais pour deux personnes heureuses de rester assises côte à côte, chacune plongée dans son livre. Même par mauvais temps, le fleuve fait sa part de la conversation.",
+  "من بين الفنادق الثلاثة، هذا ما أختاره لشخصين يسعدهما الجلوس جنباً إلى جنب، وكلّ منهما مستغرق في كتابه. فحتى حين يسوء الطقس، لا تنفد أحاديث النهر.",
+  "De los tres, este sería mi elegido para dos personas que disfrutan sentadas una junto a la otra, cada una con su libro. Incluso cuando hace mal tiempo, el río sabe mantener viva la conversación."
+ ],
+ "For a short stay, pair a balcony at Capella with a reservation for tea at the Oriental. If you have two whole days with an empty diary, take the boat to The Siam. Give yourself time to stop on the way to the pool.": [
+  "Untuk kunjungan singkat, pilih kamar dengan balkon di Capella dan pesan tempat untuk minum teh di Mandarin Oriental. Kalau kamu punya dua hari penuh tanpa agenda, naiklah perahu ke The Siam. Sisakan cukup waktu untuk berhenti sejenak di perjalanan menuju kolam renang.",
+  "如果只是小住，选一间带阳台的 Capella 客房，再订一次 Mandarin Oriental 的下午茶。如果有整整两天空白的行程，就坐船去 The Siam 吧。去泳池的路上，别忘了给自己留点走走停停的时间。",
+  "如果只係住一兩晚，我會揀 Capella 有露台嘅房，再訂埋 Mandarin Oriental 嘅下午茶。如果有足足兩日乜都冇約，就搭船去 The Siam 啦。記得預鬆啲時間，行去泳池嗰陣，先可以一路行一路停低睇。",
+  "短い滞在なら、Capella のバルコニー付きの部屋に、Mandarin Oriental での午後のお茶の予約を組み合わせたい。丸二日、手帳が真っ白なら、船に乗って The Siam へ。プールに向かう途中で何度でも立ち止まれるように、時間には余裕を持って。",
+  "짧은 일정이라면 Capella의 발코니가 있는 방에 묵고 Mandarin Oriental에서 애프터눈 티를 즐겨 보자. 꼬박 이틀 동안 아무런 일정이 없다면 배를 타고 The Siam으로 가자. 수영장 가는 길에 몇 번이고 멈춰 설 수 있도록 시간을 넉넉히 남겨 두기를.",
+  "Pour un court séjour, je choisirais une chambre avec balcon au Capella et réserverais le thé au Mandarin Oriental. Si vous avez deux journées entières sans rien à l’agenda, prenez le bateau pour The Siam. Gardez-vous le temps de flâner en chemin vers la piscine.",
+  "لإقامة قصيرة، اختر غرفة بشرفة في Capella واحجز موعداً لشاي العصر في Mandarin Oriental. وإن كان لديك يومان كاملان بلا مواعيد، فاركب القارب إلى The Siam. واترك لنفسك متّسعاً من الوقت لتتوقّف كلما لفتك شيء في طريقك إلى المسبح.",
+  "Para una estancia corta, combina un balcón en el Capella con una reserva para el té en el Mandarin Oriental. Si tienes dos días enteros sin nada en la agenda, toma el barco a The Siam. Date tiempo para detenerte de camino a la piscina."
+ ],
+ "At Mandarin Oriental Bangkok, the hotel’s history is easiest to read over tea in the Authors’ Lounge.": [
+  "Di Mandarin Oriental Bangkok, cara termudah untuk menyelami sejarah hotel ini adalah sambil menikmati teh di Authors’ Lounge.",
+  "想读懂 Mandarin Oriental Bangkok 的历史，最简单的方式就是在 Authors’ Lounge 喝杯茶。",
+  "想了解 Mandarin Oriental Bangkok 嘅歷史，最容易就係去 Authors’ Lounge 坐低飲杯茶。",
+  "Mandarin Oriental Bangkok の歴史をひもとくなら、Authors’ Lounge でお茶を飲むのがいちばんわかりやすい。",
+  "Mandarin Oriental Bangkok의 역사를 읽는 가장 쉬운 방법은 Authors’ Lounge에서 차 한 잔을 마시는 것이다.",
+  "Au Mandarin Oriental Bangkok, c’est autour d’un thé à l’Authors’ Lounge que l’histoire de l’hôtel se lit le mieux.",
+  "في Mandarin Oriental Bangkok، أسهل طريقة لقراءة تاريخ الفندق هي أن تجلس لشرب الشاي في صالة Authors’ Lounge.",
+  "En el Mandarin Oriental Bangkok, la manera más sencilla de leer la historia del hotel es tomando el té en el Authors’ Lounge."
+ ],
+ "Look up from the tables at the row of fanlights above the balcony. Their curves repeat around the room.": [
+  "Dari meja, coba dongakkan kepala dan perhatikan deretan jendela berbentuk kipas di atas balkon. Lengkungannya berulang mengitari ruangan.",
+  "从桌边抬头，望向阳台上方的一排扇形气窗。相同的弧线沿着房间一圈圈延续。",
+  "坐喺枱前抬頭望，露台上面有一排扇形氣窗。同一道弧線，沿住成個廳一路伸延。",
+  "テーブルから目を上げて、バルコニーの上に並ぶ扇形の欄間窓を見てほしい。同じ曲線が部屋をぐるりと取り巻いている。",
+  "테이블에서 눈을 들어 발코니 위에 늘어선 부채꼴 창을 보자. 같은 곡선이 라운지를 한 바퀴 두르고 있다.",
+  "Levez les yeux de votre table vers la rangée d’impostes en éventail au-dessus du balcon. Leurs courbes se répètent tout autour du salon.",
+  "ارفع عينيك عن الطاولات نحو صف النوافذ المروحية فوق الشرفة. ستجد أن أقواسها تتكرّر على امتداد القاعة.",
+  "Alza la vista desde la mesa hacia la hilera de ventanas en abanico que hay sobre el balcón. Sus curvas se repiten alrededor de todo el salón."
+ ],
+ "At eye level, there is the fine weave of white wicker chairs and a collection of framed portraits. A server lifts a tiered stand of pastries into place.": [
+  "Sejajar dengan pandangan mata, terlihat anyaman halus kursi-kursi rotan putih serta koleksi lukisan potret berbingkai. Seorang pramusaji mengangkat dan menata nampan kue bertingkat di atas meja.",
+  "平视望去，白藤椅的编织纹理细密清晰，四周挂着一幅幅装裱好的肖像画。服务生举起一座多层点心架，轻轻放在桌上。",
+  "平視望過去，可以睇到白藤椅編得幾細緻，仲有一幅幅鑲咗框嘅肖像畫。侍應托起幾層高嘅茶點架，輕輕放上枱。",
+  "目の高さには、白い籐椅子の繊細な編み目と、額に収められた肖像画の数々。スタッフが菓子をのせた何段ものスタンドを持ち上げ、テーブルに置く。",
+  "눈높이에는 흰 라탄 의자의 촘촘한 짜임새와 액자에 담긴 초상화들이 보인다. 직원이 여러 층으로 된 디저트 스탠드를 들어 테이블 위에 올려놓는다.",
+  "À hauteur de regard, on distingue le fin tressage des fauteuils en rotin blanc et une série de portraits encadrés. Un serveur soulève un présentoir à pâtisseries à plusieurs étages et le dépose sur la table.",
+  "على مستوى النظر، تظهر ضفائر كراسي الخيزران البيضاء الدقيقة ومجموعة من لوحات الوجوه المؤطّرة. يرفع النادل حاملة حلوى من طوابق عدّة ويضعها على الطاولة.",
+  "A la altura de los ojos se aprecian el fino trenzado de las sillas de mimbre blanco y una colección de retratos enmarcados. Un camarero levanta una bandeja de varios pisos con pasteles y la coloca en la mesa."
+ ],
+ "The view changes again on the mezzanine, where the chandelier hangs almost within sight of the lobby flowers below.": [
+  "Dari lantai mezanin, pemandangannya berubah lagi. Lampu gantung dan rangkaian bunga di lobi bawah nyaris tertangkap dalam satu pandangan.",
+  "来到夹层，眼前又是一番景致。从这个角度望去，悬垂的吊灯与下方大堂里的鲜花几乎能同时映入眼帘。",
+  "行上閣樓，見到嘅又係另一番景象。吊燈垂落嚟，差唔多可以連樓下大堂啲花一眼睇晒。",
+  "中二階に上がると、また景色が変わる。そこからなら、吊り下がったシャンデリアと階下のロビーを飾る花が、ほとんどひとつの視界に収まる。",
+  "중층으로 올라가면 또 다른 풍경이 펼쳐진다. 천장에서 내려오는 샹들리에와 아래층 로비를 장식한 꽃들이 거의 한눈에 들어온다.",
+  "La perspective change encore sur la mezzanine, d’où l’on pourrait presque embrasser d’un seul regard le lustre suspendu et les fleurs du hall en contrebas.",
+  "يتغيّر المشهد مرّة أخرى في الطابق النصفي، حيث تكاد العين تجمع بين الثريّا المتدلّية والزهور في البهو أسفلها.",
+  "La perspectiva vuelve a cambiar en el entresuelo, desde donde casi se pueden abarcar de un vistazo la araña de cristal y las flores del vestíbulo de abajo."
+ ],
+ "For me, the setting on the Chao Phraya brings it all together. Leave a little time after tea to watch the boats.": [
+  "Bagiku, letak hotel di tepi Sungai Chao Phraya menyatukan semua kesan itu. Seusai minum teh, sisakan sedikit waktu untuk mengamati perahu yang melintas.",
+  "对我来说，正是湄南河畔的这个位置，将一切串联起来。喝完茶，不妨留点时间看看往来的船只。",
+  "對我嚟講，將呢啲細節串連起嚟嘅，係酒店啱啱好坐落喺湄南河邊。飲完茶，記得留返少少時間睇船。",
+  "私にとって、こうした情景をひとつに結ぶのが、チャオプラヤー川のほとりという立地だ。お茶のあとには、船を眺める時間を少し残しておきたい。",
+  "내게 이 모든 장면을 하나로 이어 주는 건 짜오프라야강 바로 옆이라는 입지다. 차를 마신 뒤에는 배를 구경할 시간도 조금 남겨 두자.",
+  "Pour moi, c’est la situation de l’hôtel au bord du Chao Phraya qui donne à l’ensemble toute sa cohérence. Après le thé, gardez un peu de temps pour regarder passer les bateaux.",
+  "بالنسبة إليّ، ما يجمع هذه التفاصيل كلّها هو موقع الفندق على ضفّة نهر تشاو فرايا. اترك لنفسك بعض الوقت بعد الشاي لمشاهدة القوارب.",
+  "Para mí, lo que une todos estos detalles es el entorno a orillas del Chao Phraya. Después del té, deja un rato libre para ver pasar los barcos."
+ ],
+ "White orchids between the twin staircases of the Authors’ Lounge at Mandarin Oriental, Bangkok": [
+  "Anggrek putih di antara dua tangga Authors’ Lounge di Mandarin Oriental, Bangkok",
+  "曼谷 Mandarin Oriental 的 Authors’ Lounge，两道楼梯之间摆着白色兰花",
+  "曼谷 Mandarin Oriental 嘅 Authors’ Lounge，兩道樓梯中間擺住白蘭花",
+  "バンコクの Mandarin Oriental にある Authors’ Lounge の左右の階段の間に飾られた白いラン",
+  "방콕 Mandarin Oriental의 Authors’ Lounge 양쪽 계단 사이에 놓인 하얀 난초",
+  "Orchidées blanches entre les deux escaliers de l’Authors’ Lounge au Mandarin Oriental, Bangkok",
+  "زهور أوركيد بيضاء بين الدرجين في صالة Authors’ Lounge في Mandarin Oriental ببانكوك",
+  "Orquídeas blancas entre las dos escaleras del Authors’ Lounge en el Mandarin Oriental, Bangkok"
+ ],
+ "The curtains rose on a rainy morning in Bangkok, revealing the Chao Phraya beyond the glass.": [
+  "Saat tirai terbuka pada suatu pagi yang hujan di Bangkok, tampak Sungai Chao Phraya di balik kaca.",
+  "曼谷一个下雨的早晨，窗帘缓缓升起，玻璃窗外便是湄南河。",
+  "曼谷一個落雨嘅朝早，窗簾慢慢升起，隔住玻璃就見到湄南河。",
+  "バンコクの雨の朝、カーテンが上がると、ガラスの向こうにチャオプラヤー川が現れた。",
+  "비 내리는 방콕의 아침, 커튼이 올라가자 유리창 너머로 짜오프라야강이 모습을 드러냈다.",
+  "Un matin pluvieux à Bangkok, les rideaux se sont levés sur le Chao Phraya, juste derrière la vitre.",
+  "في صباح ممطر في بانكوك، ارتفعت الستائر ليظهر نهر تشاو فرايا خلف الزجاج.",
+  "En una mañana de lluvia en Bangkok se levantaron las cortinas y apareció el Chao Phraya al otro lado del cristal."
+ ],
+ "I stayed in a Riverfront Premier room. The generous balcony was the part I kept coming back to, with a view straight onto the water.": [
+  "Aku menginap di kamar Riverfront Premier. Berkali-kali aku kembali ke balkon yang luas itu untuk menikmati pemandangan langsung ke sungai.",
+  "我住的是 Riverfront Premier 客房。宽敞的阳台正对河面，是我一次次忍不住走回去的地方。",
+  "我住嘅係 Riverfront Premier 客房。個露台夠晒闊落，一望出去就係河面，嗰日我行咗出去唔知幾多次。",
+  "私が泊まったのは Riverfront Premier。何度も足が向いたのは、目の前に川を望む広々としたバルコニーだった。",
+  "나는 Riverfront Premier 객실에 머물렀다. 자꾸만 발길이 향한 곳은 강물이 바로 내다보이는 널찍한 발코니였다.",
+  "J’occupais une chambre Riverfront Premier. Je revenais sans cesse sur son vaste balcon, qui donnait directement sur le fleuve.",
+  "أقمت في غرفة من فئة Riverfront Premier. وكنت أعود مراراً إلى الشرفة الفسيحة التي تطلّ مباشرة على الماء.",
+  "Me alojé en una habitación Riverfront Premier. Volvía una y otra vez al amplio balcón, que daba directamente al agua."
+ ],
+ "Indoors, a residential layout left room to settle in. Downstairs, carved panels framed small groups of seats in the lobby.": [
+  "Di dalam, tata ruangnya terasa seperti rumah sehingga aku cepat merasa nyaman. Di lobi lantai bawah, panel berukir membingkai kelompok-kelompok kecil tempat duduk.",
+  "房间的格局像家一样，住进来就能安顿下来。楼下大堂里，雕花隔板围出一组组小巧的座席。",
+  "房入面嘅間隔似屋企，住落好自在。落到樓下大堂，一幅幅雕花屏風間開咗幾組座位，自成一角。",
+  "住まいのような間取りの部屋は、荷をほどいてくつろぐのにちょうどいい。階下のロビーでは、彫刻を施したパネルがいくつもの小さな座席スペースを囲んでいた。",
+  "집처럼 꾸민 객실은 짐을 풀고 편히 쉬기에 좋았다. 아래층 로비에는 조각을 새긴 패널 사이로 좌석이 몇 개씩 모여 있었다.",
+  "À l’intérieur, la chambre avait l’agencement d’un appartement où l’on prend vite ses aises. En bas, dans le hall, des panneaux sculptés encadraient de petits groupes de sièges.",
+  "في الداخل، منحني تصميم الغرفة القريب من أجواء المنزل مساحة لأستقرّ وأستريح. وفي بهو الطابق السفلي، أحاطت ألواح منحوتة بمجموعات صغيرة من المقاعد.",
+  "Dentro, la distribución de un apartamento permitía instalarse a gusto. Abajo, en el vestíbulo, unos paneles tallados enmarcaban pequeños grupos de asientos."
+ ],
+ "The river is a constant even as the accommodation changes. Seven villas sit right along its edge.": [
+  "Apa pun tipe akomodasinya, sungai itu tetap menjadi bagian dari pengalaman menginap. Tujuh vila berdiri persis di tepinya.",
+  "房型各有不同，始终相伴的却是这条河。七栋别墅就坐落在水边。",
+  "住邊款房都好，條河一直都喺度。仲有七間別墅就貼住水邊起。",
+  "客室のタイプが変わっても、いつもそばにあるのは川だ。水際には7棟のヴィラが並ぶ。",
+  "객실 유형이 달라져도 강은 늘 곁에 있다. 물가 바로 옆에는 빌라 일곱 채가 자리한다.",
+  "Les hébergements varient, le fleuve reste. Sept villas se trouvent au ras de l’eau.",
+  "تختلف خيارات الإقامة ويبقى النهر حاضراً. وعلى حافته مباشرة تقع سبع فيلات.",
+  "Cambian las habitaciones, pero el río sigue ahí. Siete villas se asoman a la misma orilla."
+ ],
+ "Between time at the pool and a visit to the wellness spaces, the most interesting movement of the day was often outside on the river.": [
+  "Di sela waktu bersantai di kolam renang dan berkunjung ke area kebugaran, pemandangan yang paling menarik perhatianku sering kali justru lalu lintas di sungai.",
+  "在泳池边待一阵，再去康体区走走。一天之中，最引我注目的动静却常常在户外的河面上。",
+  "去完泳池，又去康體區行吓，成日最吸引我望多幾眼嘅，往往係出面河上嘅一舉一動。",
+  "プールで過ごし、ウェルネス施設にも足を運んだ。そんな一日の中で、動くものにいちばん目を奪われたのは、たいてい外の川を眺めているときだった。",
+  "수영장에서 시간을 보내고 웰니스 시설도 둘러봤지만, 하루 중 가장 눈길을 끄는 움직임은 대개 바깥 강 위에 있었다.",
+  "Entre un moment à la piscine et une visite des espaces de bien-être, c’est souvent dehors, sur le fleuve, que le mouvement de la journée était le plus captivant.",
+  "بين وقت قضيته عند المسبح وزيارة لمرافق العافية، غالباً ما كانت الحركة التي تستوقفني أكثر من سواها طوال اليوم هي ما أراه في الخارج على صفحة النهر.",
+  "Entre un rato en la piscina y una visita a las zonas de bienestar, el movimiento más interesante del día solía estar fuera, en el río."
+ ],
+ "Capella Bangkok, Bangkok": [
+  "Capella Bangkok, Bangkok",
+  "曼谷的 Capella Bangkok",
+  "曼谷嘅 Capella Bangkok",
+  "バンコクの Capella Bangkok",
+  "방콕의 Capella Bangkok",
+  "Capella Bangkok, à Bangkok",
+  "فندق Capella Bangkok في بانكوك",
+  "Capella Bangkok, en Bangkok"
+ ],
+ "The pool at The Siam framed by a leafy arch in Bangkok": [
+  "Kolam renang The Siam yang dibingkai lengkungan rimbun di Bangkok",
+  "曼谷 The Siam 的泳池，绿叶掩映的拱门将它框在其中",
+  "曼谷 The Siam 嘅泳池，四周有綠葉交織成嘅拱門",
+  "緑のアーチに縁取られたバンコクの The Siam のプール",
+  "나뭇잎으로 뒤덮인 아치 너머로 보이는 방콕 The Siam의 수영장",
+  "La piscine de The Siam à Bangkok, encadrée par une arche de feuillage",
+  "مسبح The Siam في بانكوك كما يبدو من تحت قوس تكسوه أوراق الشجر",
+  "La piscina de The Siam en Bangkok, enmarcada por un arco cubierto de hojas"
+ ],
+ "MICHELIN Guide Thailand 2026": [
+  "MICHELIN Guide Thailand 2026",
+  "2026 年《泰国米其林指南》",
+  "2026 年《泰國米芝蓮指南》",
+  "ミシュランガイド タイ 2026",
+  "미쉐린 가이드 태국 2026",
+  "Guide MICHELIN Thaïlande 2026",
+  "دليل ميشلان تايلاند 2026",
+  "Guía MICHELIN Tailandia 2026"
+ ],
+ "The Siam’s riverside villas": [
+  "Vila tepi sungai The Siam",
+  "The Siam 河畔别墅",
+  "The Siam 河畔別墅",
+  "The Siam の川沿いのヴィラ",
+  "The Siam의 강변 빌라",
+  "Les villas du Siam au bord du fleuve",
+  "فلل The Siam على ضفاف النهر",
+  "Villas de The Siam junto al río"
+ ],
+ "The Authors’ Lounge": [
+  "Authors’ Lounge",
+  "Authors’ Lounge 茶廊",
+  "Authors’ Lounge 茶廊",
+  "Authors’ Lounge",
+  "Authors’ Lounge",
+  "L’Authors’ Lounge",
+  "صالة Authors’ Lounge",
+  "El Authors’ Lounge"
+ ],
+ "Capella’s Verandah Suite": [
+  "Verandah Suite di Capella",
+  "Capella 的 Verandah Suite",
+  "Capella 嘅 Verandah Suite",
+  "カペラのベランダスイート",
+  "카펠라의 베란다 스위트",
+  "La suite Verandah du Capella",
+  "جناح فيراندا في كابيلا",
+  "La suite Verandah de Capella"
+ ],
+ "Mandarin Oriental, Bangkok detail": [
+  "Detail interior Mandarin Oriental, Bangkok",
+  "曼谷 Mandarin Oriental 的室内细节",
+  "曼谷 Mandarin Oriental 室內細節",
+  "バンコクの Mandarin Oriental のインテリア",
+  "방콕 Mandarin Oriental의 실내 장식",
+  "Détail du décor du Mandarin Oriental, Bangkok",
+  "تفاصيل التصميم الداخلي في Mandarin Oriental ببانكوك",
+  "Detalle del interior del Mandarin Oriental, Bangkok"
+ ],
+ "The glass roof above the palm-filled atrium at The Siam": [
+  "Atap kaca di atas atrium penuh palem di The Siam",
+  "The Siam 棕榈中庭上方的玻璃天窗",
+  "The Siam 中庭棕櫚樹上面嘅玻璃天幕",
+  "The Siam のヤシの木が茂るアトリウムとガラスの屋根",
+  "The Siam의 야자수가 우거진 아트리움 위 유리 지붕",
+  "La verrière au-dessus des palmiers de l’atrium du Siam",
+  "السقف الزجاجي فوق أشجار النخيل في بهو The Siam",
+  "El techo de cristal sobre las palmeras del atrio de The Siam"
+ ],
+ "The lounge at Capella Bangkok overlooking the river": [
+  "Lounge di Capella Bangkok yang menghadap sungai",
+  "Capella Bangkok 俯瞰河景的休息厅",
+  "Capella Bangkok 望到河景嘅休息室",
+  "川を望むカペラ バンコクのラウンジ",
+  "강이 내려다보이는 카펠라 방콕의 라운지",
+  "Le salon du Capella Bangkok donnant sur le fleuve",
+  "ردهة كابيلا بانكوك المطلة على النهر",
+  "El salón de Capella Bangkok con vistas al río"
+ ]
+}
