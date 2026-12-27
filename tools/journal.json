@@ -1174,7 +1174,13 @@
     ],
     "keys": [
      "paris-comice"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/paris-comice.webp",
+     "width": 630,
+     "height": 730,
+     "alt": "A tasting-menu meat course with colourful vegetable purées at Comice, Paris"
+    }
    },
    {
     "heading": "Saturday morning in a dressing gown",

@@ -184,6 +184,11 @@
   900,
   "The Upper House Chengdu, Chengdu"
  ],
+ "chengdu-waldorf-astoria-chengdu": [
+  560,
+  750,
+  "The Waldorf Astoria Chengdu lobby with floor-to-ceiling windows and lounge seating"
+ ],
  "chiang-mai-four-seasons-chiang-mai": [
   720,
   900,
@@ -239,6 +244,11 @@
   900,
   "Arcane, Hong Kong"
  ],
+ "hong-kong-conrad-hong-kong": [
+  626,
+  748,
+  "Genta in a Conrad Hong Kong harbour-view room"
+ ],
  "hong-kong-cristal-room-by-anne-sophie-pic": [
   720,
   900,
@@ -253,6 +263,11 @@
   720,
   900,
   "Hotel ICON, Hong Kong"
+ ],
+ "hong-kong-island-shangri-la-hong-kong": [
+  622,
+  750,
+  "Genta in a harbour-view suite at Island Shangri-La, Hong Kong"
  ],
  "hong-kong-man-ho-jw-marriott-hong-kong": [
   720,
@@ -479,10 +494,20 @@
   900,
   "Jade Dragon - Morpheus City of Dreams, Macau"
  ],
+ "oxford-old-parsonage-hotel-36-st-giles": [
+  631,
+  747,
+  "A suite at 36 St Giles, Old Parsonage Hotel, Oxford, with sash windows and seating"
+ ],
  "paris-anne-le-pavillon-de-la-reine": [
   1080,
   1440,
   "Sauce poured beside a dome-shaped dessert at Anne, Le Pavillon de la Reine, Paris"
+ ],
+ "paris-comice": [
+  630,
+  730,
+  "A tasting-menu meat course with colourful vegetable purées at Comice, Paris"
  ],
  "paris-don-juan-ii": [
   1080,
