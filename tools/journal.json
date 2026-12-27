@@ -1,5 +1,157 @@
 [
  {
+  "slug": "raffles-singapore-vs-raffles-sentosa",
+  "city": "Singapore",
+  "title": "Raffles Singapore or Raffles Sentosa? Two Ways to Spend a Weekend",
+  "description": "Historic verandahs in the heart of the city or a private pool villa on Sentosa? Choose the Raffles that suits the weekend you have in mind.",
+  "intro": [
+   "The two Raffles hotels in Singapore offer an unusually interesting choice. At the original, a walk through the white arcades becomes part of the pleasure of the stay. On Sentosa, the garden becomes the centre of the day instead.",
+   "The question is not which hotel is more luxurious. It is what kind of time you want to spend together. One offers an address that invites exploration; the other makes the case for staying exactly where you are."
+  ],
+  "sections": [
+   {
+    "heading": "Raffles Singapore, for a weekend in the city",
+    "paragraphs": [
+     "Begin with the verandahs. Courtyards, greenery and white columns form a sequence of small outdoor rooms, with the city just beyond. The scale of the heritage building is balanced by the intimacy of its suites.",
+     "Spend the afternoon visiting the galleries and shops around the civic district, then return for a swim or a drink. The Long Bar is part of the story of the hotel, and the evening can easily extend into one of its restaurants.",
+     "The original Raffles makes particular sense for a first visit, a milestone celebration, or a return to Singapore when you still want to be in the middle of things."
+    ],
+    "keys": [
+     "singapore-raffles-singapore"
+    ],
+    "photo": {
+     "image": "/img/journal/raffles-singapore-courtyard.webp",
+     "alt": "A handwritten Raffles Singapore welcome note overlooking the historic courtyard",
+     "width": 1400,
+     "height": 1867
+    }
+   },
+   {
+    "heading": "Raffles Sentosa, for a slower island weekend",
+    "paragraphs": [
+     "On Sentosa, the atmosphere changes. The 62 villas each have a private pool and terrace, and the resort follows a wooded hillside. Where the city property offers ceremonial spaces, the island is about the freedom to open the doors, wander outside and take breakfast at a slower pace.",
+     "A garden-facing lounge gives a sense of the greenery that surrounds the resort. The most appealing way to spend a stay is to leave time for the villa itself rather than fill every hour with excursions.",
+     "For a reunion, a honeymoon or a few days with family, a villa gives the trip a different centre of gravity. The pleasures here are often the quiet ones: a swim before breakfast, a book in the shade, and a conversation that lasts into the evening."
+    ],
+    "keys": [
+     "singapore-raffles-sentosa-singapore"
+    ],
+    "photo": {
+     "image": "/img/journal/raffles-sentosa-singapore.webp",
+     "alt": "A garden-facing lounge at Raffles Sentosa Singapore, photographed by Genta Mansyur",
+     "width": 1400,
+     "height": 1867
+    }
+   },
+   {
+    "heading": "Which one should you book?",
+    "paragraphs": [
+     "Choose the original Raffles if you want architecture, a sense of history and easy access to the city. Choose Sentosa if your ideal weekend starts with privacy, greenery and uninterrupted time together.",
+     "For a longer holiday, the most interesting way to experience both is to divide the stay. Spend the first part exploring the city, then head to Sentosa and leave the itinerary behind. The contrast is the point."
+    ],
+    "keys": [
+     "singapore-raffles-singapore",
+     "singapore-raffles-sentosa-singapore"
+    ]
+   }
+  ],
+  "closing": "Two hotels under the same name, but two very different ideas of a good weekend. The right choice is the one that lets you spend your time the way you want.",
+  "sources": [
+   {
+    "title": "Raffles Singapore, official hotel information",
+    "url": "https://www.raffles.com/singapore/"
+   },
+   {
+    "title": "Raffles Sentosa Singapore, private pool villas",
+    "url": "https://www.raffles.com/sentosa/villas"
+   }
+  ],
+  "category": "Hotel comparison",
+  "image": "/img/visits/singapore-raffles-singapore.webp",
+  "alt": "Genta on the palm-lined verandah at Raffles Singapore",
+  "width": 1200,
+  "height": 1500,
+  "date": "2026-12-27"
+ },
+ {
+  "slug": "tokyo-edition-ginza-vs-toranomon",
+  "city": "Tokyo",
+  "title": "The Tokyo EDITION, Ginza or Toranomon? Street Level or Skyline",
+  "description": "A street-level design hideaway in Ginza or Tokyo Tower views above Toranomon? Two EDITION hotels, two perspectives on the city.",
+  "intro": [
+   "The Tokyo EDITION hotels offer two very different introductions to the same city. In Ginza, the appeal begins as soon as you walk in from the street. In Toranomon, the lift carries you above the streets to a very different view of Tokyo.",
+   "Both hotels share an approach to contemporary design shaped by Kengo Kuma. The question is whether you want the neighbourhood to feel like an extension of your hotel or you want the city to appear on the horizon."
+  ],
+  "sections": [
+   {
+    "heading": "Ginza, for the pleasures of the street",
+    "paragraphs": [
+     "The double-height lobby has the atmosphere of a quietly theatrical living room. White seating and a sculptural staircase contrast with darker walnut surfaces and the soft curtains. It is an unusually intimate arrival for an address in one of Tokyo’s most fashionable districts.",
+     "With 86 guest rooms, the property operates on a comparatively small scale. You can walk out towards the boutiques and galleries, then turn into side streets where the specialist shops and bars reward a little curiosity.",
+     "For an evening in, the Punch Room offers a cocktail experience built around sharing, while Sophie is the hotel’s all-day restaurant. Ginza is the choice for a weekend when you plan to explore on foot and still want somewhere handsome to return to."
+    ],
+    "keys": [
+     "tokyo-the-tokyo-edition-ginza"
+    ],
+    "photo": {
+     "image": "/img/journal/tokyo-edition-ginza.webp",
+     "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
+     "width": 1400,
+     "height": 1884
+    }
+   },
+   {
+    "heading": "Toranomon, for a different perspective",
+    "paragraphs": [
+     "The arrival at Toranomon is another kind of theatre. The greenery of the high-rise lobby makes a striking contrast with the skyline, and Tokyo Tower is a constant visual reference. In the rooms, pale timber and restrained finishes allow the surrounding city to take centre stage.",
+     "Breakfast at The Blue Room makes a strong case for asking about a tower-facing table. There is something particularly enjoyable about a quiet morning meal with such a recognisable part of Tokyo beyond the window.",
+     "The property is also the one to consider if space and hotel facilities are part of the trip. It has a spa, and selected rooms offer outdoor terraces, a rare pleasure so high above the city. As the light changes, the view becomes an experience in itself."
+    ],
+    "keys": [
+     "tokyo-the-tokyo-edition-toranomon"
+    ],
+    "photo": {
+     "image": "/img/journal/tokyo-edition-toranomon.webp",
+     "alt": "Breakfast overlooking Tokyo Tower at The Tokyo EDITION, Toranomon",
+     "width": 1400,
+     "height": 1867
+    }
+   },
+   {
+    "heading": "Which EDITION suits your Tokyo trip?",
+    "paragraphs": [
+     "Ginza is the natural choice for shopping, dining and evenings spent discovering small bars. Its smaller scale and walkable surroundings make it a good fit for a short trip built around neighbourhood life.",
+     "Toranomon is the choice for a more deliberate hotel stay, especially if a view is important. Choose a room category carefully, as not every room offers the same outlook. Both addresses are compelling; which one you prefer depends on whether you want to look out over Tokyo or step straight into it."
+    ],
+    "keys": [
+     "tokyo-the-tokyo-edition-ginza",
+     "tokyo-the-tokyo-edition-toranomon"
+    ]
+   }
+  ],
+  "closing": "Street level or skyline? In Tokyo, the best answer may change with the reason for your next visit.",
+  "sources": [
+   {
+    "title": "The Tokyo EDITION, Ginza, official hotel information",
+    "url": "https://www.marriott.com/en-us/hotels/tyoeb-the-tokyo-edition-ginza/overview/"
+   },
+   {
+    "title": "The Tokyo EDITION, Toranomon, official hotel information",
+    "url": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/"
+   },
+   {
+    "title": "The Blue Room",
+    "url": "https://theblueroom.toranomonedition.com/en"
+   }
+  ],
+  "category": "Hotel comparison",
+  "image": "/img/journal/tokyo-edition-ginza.webp",
+  "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
+  "width": 1400,
+  "height": 1884,
+  "date": "2026-12-27"
+ },
+ {
   "slug": "bangkok-three-michelin-key-hotels",
   "city": "Bangkok",
   "title": "Three MICHELIN Keys in Bangkok",

@@ -10,7 +10,10 @@ module.exports=({read,write,out,url,rows,escape})=>{
    urls.add(p.slug); titles.add(p.title)
    assert(p.description.length<=165&&p.date&&p.sections.length&&p.intro.length)
    assert(/^\/(img|posts)\/[\w./-]+$/.test(p.image)&&!p.image.includes('..')&&fs.statSync('.'+p.image).size>0)
-   for(const s of p.sections) for(const k of s.keys) assert(names.has(k),k)
+   for(const s of p.sections){
+     for(const k of s.keys) assert(names.has(k),k)
+     if(s.photo){const m=s.photo;assert(/^\/(img|posts)\/[\w./-]+$/.test(m.image)&&!m.image.includes('..')&&fs.statSync('.'+m.image).size>0&&m.alt&&m.width>0&&m.height>0)}
+   }
    for(const s of p.sources) assert(new URL(s.url).protocol==='https:')
  }
  const label=p=>'<span class="tag j-kicker">'+e(p.city)+' &nbsp; / &nbsp; '+e(p.category)+'</span>'
@@ -43,7 +46,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
    const p=post
    const date=new Date(p.date+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})
    const intro='<div class="j-top"><div><a href="/journal/" class="tag j-back">The Journal</a>'+label(p)+'<h1>'+e(p.title)+'</h1><p class="j-deck">'+e(p.description)+'</p><div class="j-by">By <a href="/about/">Genta Mansyur</a> &nbsp; / &nbsp; <time datetime="'+p.date+'">'+date+'</time></div></div>'+image(p,true)+'</div>'
-   const body=paras(p.intro)+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>').join('')+'<p class="j-end">'+e(p.closing)+'</p>'
+   const body=paras(p.intro)+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+(s.photo?'<div class="j-section-photo" style="margin:1.5em 0">'+image(s.photo)+'</div>':'')+'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>').join('')+'<p class="j-end">'+e(p.closing)+'</p>'
    const refs='<aside class="j-notes"><p>This guide draws on the Sourmimosa archive, which includes hosted stays and meals.</p><details><summary>Sources and booking information</summary><ul>'+p.sources.map(s=>'<li><a rel="noopener" href="'+e(s.url)+'">'+e(s.title)+'</a></li>').join('')+'</ul></details></aside>'
    const next=[...posts.slice(i+1),...posts.slice(0,i)].sort((a,b)=>Number(b.city===p.city)-Number(a.city===p.city)).slice(0,2)
    const foot='<aside class="j-next"><div class="bar"><h2>Read <i>next</i></h2><a class="link" href="/journal/">All articles</a></div><div>'+next.map(n=>'<a href="'+path(n)+'">'+label(n)+'<h3>'+e(n.title)+'</h3></a>').join('')+'</div></aside>'
@@ -51,3 +54,4 @@ module.exports=({read,write,out,url,rows,escape})=>{
  }
  return pages
 }
+
