@@ -385,9 +385,9 @@
   "Nawa, Bangkok"
  ],
  "bangkok-oriental-residence-bangkok": [
-  720,
-  900,
-  "Oriental Residence Bangkok, Bangkok"
+  1573,
+  2150,
+  "Genta beside the windows in a suite at Oriental Residence Bangkok, looking out over the city."
  ],
  "bangkok-oxbo-millenium-hilton-bangkok": [
   629,
@@ -540,9 +540,9 @@
   "The Upper House Chengdu, Chengdu"
  ],
  "chengdu-waldorf-astoria-chengdu": [
-  560,
-  750,
-  "The Waldorf Astoria Chengdu lobby with floor-to-ceiling windows and lounge seating"
+  1613,
+  2150,
+  "Genta at the corner windows of his room at Waldorf Astoria Chengdu"
  ],
  "chiang-mai-four-seasons-chiang-mai": [
   720,
@@ -655,9 +655,9 @@
   "Hotel ICON, Hong Kong"
  ],
  "hong-kong-island-shangri-la-hong-kong": [
-  622,
-  750,
-  "Genta in a harbour-view suite at Island Shangri-La, Hong Kong"
+  1567,
+  2150,
+  "Genta by the harbour-facing windows at Island Shangri-La, Hong Kong"
  ],
  "hong-kong-juno": [
   629,
@@ -685,19 +685,19 @@
   "Man Ho - JW Marriott Hong Kong, Hong Kong"
  ],
  "hong-kong-man-wah-mandarin-oriental-hong-kong": [
-  720,
-  900,
-  "Man Wah - Mandarin Oriental, Hong Kong, Hong Kong"
+  1536,
+  2150,
+  "Genta at Man Wah’s window table overlooking Victoria Harbour in Hong Kong"
  ],
  "hong-kong-mandarin-oriental-hong-kong": [
-  720,
-  900,
-  "Mandarin Oriental, Hong Kong, Hong Kong"
+  1571,
+  2150,
+  "Genta at the window overlooking the waterfront at Mandarin Oriental, Hong Kong"
  ],
  "hong-kong-mandarin-oriental-the-landmark": [
-  720,
-  900,
-  "Mandarin Oriental, The Landmark, Hong Kong"
+  1578,
+  2150,
+  "Genta in a sitting room with a peach sofa at The Landmark Mandarin Oriental, Hong Kong"
  ],
  "hong-kong-mondrian-hong-kong": [
   629,
@@ -705,9 +705,9 @@
   "Seating by the harbour-facing window at Mondrian Hong Kong"
  ],
  "hong-kong-petrus-island-shangri-la-hong-kong": [
-  720,
-  900,
-  "Petrus - Island Shangri-La, Hong Kong, Hong Kong"
+  1564,
+  2150,
+  "Genta and a guest by the tall windows at Restaurant Petrus, Island Shangri-La, Hong Kong"
  ],
  "hong-kong-shang-palace-kowloon-shangri-la-hong-kong": [
   720,
@@ -1129,6 +1129,11 @@
   2150,
   "Genta at a table in the dining room of Alex Dilling at Hotel Café Royal"
  ],
+ "london-conrad-london-st-james": [
+  1533,
+  2150,
+  "Genta by the marble coffee table and fireplace in the Conrad Suite at Conrad London St. James"
+ ],
  "london-da-terra": [
   720,
   900,
@@ -1154,10 +1159,15 @@
   2150,
   "Genta in the sitting room of his suite at Hotel Café Royal, London"
  ],
+ "london-jumeirah-carlton-tower": [
+  1720,
+  2150,
+  "Genta in the chandelier-lit sitting room at Jumeirah Carlton Tower, London"
+ ],
  "london-lita-marylebone": [
-  720,
-  900,
-  "Lita Marylebone, London"
+  1545,
+  2150,
+  "Genta with a chef in the open kitchen at Lita in Marylebone, London"
  ],
  "london-mandarin-oriental-hyde-park-london": [
   1080,
@@ -1170,9 +1180,9 @@
   "Mandarin Oriental Mayfair, London, London"
  ],
  "london-pan-pacific-london": [
-  720,
-  900,
-  "Pan Pacific London, London"
+  1583,
+  2150,
+  "Genta on Pan Pacific London’s curving staircase"
  ],
  "london-park-hyatt-london-river-thames": [
   1613,
@@ -1185,9 +1195,9 @@
   "Sollip, London"
  ],
  "london-the-adria": [
-  720,
-  900,
-  "The Adria, London"
+  1586,
+  2150,
+  "Genta at the foot of a four-poster bed beneath a chandelier at The Adria in London"
  ],
  "london-the-berkeley": [
   720,
@@ -1329,10 +1339,15 @@
   750,
   "A staircase leading to the city lights at Waldorf Astoria Osaka"
  ],
+ "oxford-old-bank-hotel": [
+  1565,
+  2150,
+  "Genta facing the spire of the University Church from the roof terrace of the Old Bank Hotel in Oxford"
+ ],
  "oxford-old-parsonage-hotel-36-st-giles": [
-  631,
-  747,
-  "A suite at 36 St Giles, Old Parsonage Hotel, Oxford, with sash windows and seating"
+  1603,
+  2150,
+  "Genta in a room with abstract art and striped cushions at Old Parsonage Hotel, Oxford"
  ],
  "paris-anne-le-pavillon-de-la-reine": [
   1080,

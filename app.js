@@ -20,8 +20,8 @@ const stories=[
  ["royal","Hotels","London","visits/london-hotel-cafe-royal","Inside Hotel Café Royal","Hotel Café Royal","","visits/london-hotel-cafe-royal-salon"],
  ["milestone","Hotels","London","@Df9sC9MCDre","The Milestone in Kensington","The Milestone Hotel"],
  ["hyde","Hotels","London","visits/london-mandarin-oriental-hyde-park-london","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London"],
- ["conrad","Hotels","London","@DgR_aw-CJKE","Inside the Conrad Suite","Conrad London St. James"],
- ["carlton","Hotels","London","@Df2BXkzCNao","Above Cadogan Gardens","Jumeirah Carlton Tower"],
+ ["conrad","Hotels","London","visits/london-conrad-london-st-james","Inside the Conrad Suite","Conrad London St. James"],
+ ["carlton","Hotels","London","visits/london-jumeirah-carlton-tower","Above Cadogan Gardens","Jumeirah Carlton Tower"],
  ["capella","Hotels","Bali","capella","Among the trees at Capella Ubud","Capella Ubud","","tent"],
  ["mandapa","Hotels","Bali","visits/bali-mandapa-a-ritz-carlton-reserve","A terrace at Mandapa","Mandapa, a Ritz-Carlton Reserve","","suite"],
  ["raffles","Hotels","Bali","bali","Last light at Raffles Bali","Raffles Bali"],
@@ -30,7 +30,7 @@ const stories=[
  ["spire","Dining","Bangkok","visits/bangkok-spire-rooftop-bar-dusit-thani-bangkok","Cocktails above Bangkok at Spire","Spire Rooftop Bar - Dusit Thani Bangkok","","bangkok-dusit"],
  ["rissai","Hotels","Jiuzhaigou","valley","A window on Rissai Valley","Rissai Valley, a Ritz-Carlton Reserve","","terrace"],
  ["nikko","Hotels","Nikko","kimono","A slower morning in Nikko","The Ritz-Carlton, Nikko","","lake"],
- ["oxford","Hotels","Oxford","@DgiydqoCGCR","A weekend in Oxford","Old Bank Hotel"],
+ ["oxford","Hotels","Oxford","visits/oxford-old-bank-hotel","A weekend in Oxford","Old Bank Hotel"],
  ["edinburgh","Hotels","Edinburgh","visits/edinburgh-the-caledonian-edinburgh","The Caledonian at Christmas","The Caledonian Edinburgh"]
 ]
 let data=[],editions=[],slide=0,filter='Paris'
