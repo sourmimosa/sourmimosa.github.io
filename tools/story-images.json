@@ -1,4 +1,19 @@
 {
+ "bali-akasa-jumeirah-bali": [
+  629,
+  750,
+  "Plated cheesecake with gold leaf at Akasa, Jumeirah Bali"
+ ],
+ "bali-alila-seminyak": [
+  620,
+  750,
+  "Genta seated on the ocean-facing suite balcony at Alila Seminyak"
+ ],
+ "bali-aperitif-restaurant-viceroy-bali": [
+  629,
+  750,
+  "Delicately plated beef course on dark tableware at Apéritif Restaurant, Viceroy Bali"
+ ],
  "bali-buahan-a-banyan-tree-escape-bali": [
   629,
   750,
@@ -8,6 +23,11 @@
   865,
   580,
   "Clifftop beach terrace and Indian Ocean at Bvlgari Resort Bali"
+ ],
+ "bali-cascades-viceroy-bali": [
+  629,
+  750,
+  "Orange drink garnished with a violet flower at CasCades Restaurant, Viceroy Bali"
  ],
  "bali-cuca": [
   629,
@@ -24,6 +44,21 @@
   900,
   "Four Seasons Bali at Jimbaran Bay, Bali"
  ],
+ "bali-hoshinoya-bali-ubud": [
+  525,
+  750,
+  "A warmly illuminated timber pavilion among the trees at HOSHINOYA Bali"
+ ],
+ "bali-intercontinental-club-intercontinental-bali-resort": [
+  629,
+  750,
+  "Noodles, greens and wontons served on ornate porcelain at Club InterContinental Bali"
+ ],
+ "bali-izakaya-by-oku-apurva-kempinski-bali": [
+  629,
+  750,
+  "Sculptural plated dessert at Izakaya by OKU, The Apurva Kempinski Bali"
+ ],
  "bali-jimbaran-puri-a-belmond-hotel": [
   720,
   900,
@@ -34,10 +69,25 @@
   900,
   "Jumeirah Bali, Bali"
  ],
+ "bali-kynd-community-seminyak-bali": [
+  600,
+  585,
+  "Colourful plant-based lunch spread at KYND Community Seminyak"
+ ],
+ "bali-la-brisa-bali": [
+  629,
+  650,
+  "A selection of shared plates and drinks on rustic tableware at La Brisa Bali"
+ ],
  "bali-mandapa-a-ritz-carlton-reserve": [
   1200,
   1600,
   "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+ ],
+ "bali-mimpi-cafe-bali": [
+  600,
+  500,
+  "Colourful lunch bowls and drinks at Mimpi Grocery in Canggu, Bali"
  ],
  "bali-nirjhara": [
   720,
@@ -49,10 +99,25 @@
   1440,
   "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali"
  ],
+ "bali-pala-apurva-kempinski-bali": [
+  629,
+  750,
+  "Genta enjoying a sunset drink on the Pala rooftop terrace at The Apurva Kempinski Bali"
+ ],
+ "bali-sheraton-bali-kuta-resort": [
+  629,
+  750,
+  "Outdoor dining terrace beneath a cloud-filled sky at Sheraton Bali Kuta Resort"
+ ],
  "bali-the-apurva-kempinski": [
   720,
   900,
   "The Apurva Kempinski, Bali"
+ ],
+ "bali-the-westin-resort-ubud-bali": [
+  629,
+  690,
+  "Infinity pool looking onto tropical woodland at The Westin Resort and Spa Ubud Bali"
  ],
  "bali-viceroy-bali": [
   720,
