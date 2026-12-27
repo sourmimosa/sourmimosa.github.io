@@ -241,7 +241,7 @@ function listing(a,context){
  const url=storyURL(a),marks=distinction(a)
  const inFilm=context==='film'
  const green=inFilm&&a.greenStar?'<span class="green-star">Green Star</span>':''
- const name=esc(inFilm&&a.name==='TATE Dining Room'?'TATE':displayName(a).trim())
+ const name=esc(displayName(a).trim())
  const label=marks?name.replace(/\S+$/,last=>`<span class="venue-tail">${last}&nbsp;${marks}</span>`):name
  return `<details><summary><span class="venue-name">${label}</span><span class="venue-meta">${esc(a.city)}${inFilm?green:" · "+esc(a.category)}</span></summary>${url?`<a class="link" data-story="${esc(displayName(a))}" href="${url}">Read the story</a>`:''}${linksFor(a)}</details>`
 }
@@ -293,7 +293,7 @@ const displayName=({name})=>name
  .replace('Sofitel Saigon Opera','Sofitel Saigon Plaza').replace('Kowloon, Shangri-La Hong Kong','Kowloon Shangri-La, Hong Kong')
  .replace('Hoshinoya Tokyo - Hoshinoya Tokyo','Dining at HOSHINOYA Tokyo')
  .replace("Uncle Ming's Whiskey","Uncle Ming’s Whisky")
-const storyKey=entry=>(entry.city+'-'+(entry.city==='Beijing'?entry.name.replace('Four Seasons Hotel Beijing','Four Seasons Beijing'):entry.name)).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
+const storyKey=entry=>entry.city==='Hong Kong'&&entry.name==='TATE'?'hong-kong-tate-dining-room':(entry.city+'-'+(entry.city==='Beijing'?entry.name.replace('Four Seasons Hotel Beijing','Four Seasons Beijing'):entry.name)).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')
 const byStory=new Map(), books=new Map()
 const storyURL=entry=>{
  const key=storyKey(entry),feature=storyFor(entry)
