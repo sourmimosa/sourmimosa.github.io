@@ -275,7 +275,13 @@
     ],
     "keys": [
      "singapore-the-ritz-carlton-millenia-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-the-ritz-carlton-millenia-singapore.webp",
+     "alt": "Marina Bay and downtown skyline from a window at The Ritz-Carlton, Millenia Singapore",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "21 Carpenter for a weekend on foot",
@@ -285,7 +291,13 @@
     ],
     "keys": [
      "singapore-21-carpenter-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-21-carpenter-singapore.webp",
+     "alt": "Warm timber panelling and colourful seating at 21 Carpenter Singapore",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Mondrian Singapore Duxton for a night out",
@@ -315,7 +327,13 @@
     ],
     "keys": [
      "singapore-shangri-la-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-shangri-la-singapore.webp",
+     "alt": "Chandelier, classic bed and window seating at Shangri-La Singapore",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Mandai Rainforest Resort by Banyan Tree for wildlife days",
@@ -325,7 +343,13 @@
     ],
     "keys": [
      "singapore-mandai-rainforest-resort-by-banyan-tree"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
+     "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Raffles Singapore for a long-awaited return",
@@ -335,7 +359,13 @@
     ],
     "keys": [
      "singapore-raffles-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-raffles-singapore.webp",
+     "alt": "Genta on the palm-lined verandah at Raffles Singapore",
+     "width": 1200,
+     "height": 1500
+    }
    },
    {
     "heading": "Raffles Sentosa Singapore for a reunion",
@@ -361,7 +391,13 @@
     ],
     "keys": [
      "singapore-crowne-plaza-changi-airport-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-crowne-plaza-changi-airport-singapore.webp",
+     "alt": "Geometric facades and planted courtyard at Crowne Plaza Changi Airport Singapore",
+     "width": 629,
+     "height": 750
+    }
    }
   ],
   "closing": "One last test. If someone gave you an extra hour in Singapore, where would you spend it? For anyone still picturing that bath at The Ritz-Carlton, time it for the moment the lights come on across the bay.",
@@ -437,7 +473,13 @@
     ],
     "keys": [
      "bali-mandapa-a-ritz-carlton-reserve"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+     "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
+     "width": 1200,
+     "height": 1600
+    }
    },
    {
     "heading": "Capella Ubud, for a night under canvas",
@@ -465,7 +507,13 @@
     ],
     "keys": [
      "bali-buahan-a-banyan-tree-escape-bali"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bali-buahan-a-banyan-tree-escape-bali.webp",
+     "alt": "Open-air bath looking into the forest at Buahan, a Banyan Tree Escape, Bali",
+     "width": 629,
+     "height": 750
+    }
    }
   ],
   "closing": "For the two of you who agree on the sound of rain, there’s the copper bath and canvas roof at Capella. If you’re still debating that three o’clock question, book Mandapa. One of you can always take a morning coffee out onto the balcony.",
@@ -520,7 +568,13 @@
     ],
     "keys": [
      "bangkok-siam-kempinski-hotel-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-siam-kempinski-hotel-bangkok.webp",
+     "alt": "Genta seated in a poolside room at Siam Kempinski Hotel Bangkok",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Phloen Chit, for a short stay with dinner plans",
@@ -620,7 +674,13 @@
     "keys": [
      "bali-bvlgari-resort-bali",
      "bali-sangkar-bvlgari-resorts-bali"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bali-bvlgari-resort-bali.webp",
+     "alt": "Clifftop beach terrace and Indian Ocean at Bvlgari Resort Bali",
+     "width": 865,
+     "height": 580
+    }
    },
    {
     "heading": "Four nights at the water’s edge",
@@ -631,7 +691,13 @@
     ],
     "keys": [
      "bali-jimbaran-puri-a-belmond-hotel"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bali-jimbaran-puri-a-belmond-hotel.webp",
+     "alt": "Jimbaran Puri, A Belmond Hotel, Bali",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "The one table I’d reserve",
