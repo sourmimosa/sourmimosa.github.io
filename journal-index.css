@@ -1,0 +1,56 @@
+/* Journal directory only. The shelf on the home page and the articles keep their own layout. */
+.j-index .j-mast{align-items:center;padding-bottom:clamp(20px,2vw,34px)}
+.j-index .j-mast p{max-width:23em}
+.j-find{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,18%) minmax(166px,17%);align-items:center;gap:clamp(14px,2vw,32px);padding-block:8px;border-bottom:1px solid var(--rule)}
+.j-query{display:flex;gap:12px;align-items:center;min-width:0}
+.j-query svg{flex:none}
+.j-find input,.j-find select{width:100%;height:46px;padding-block:0;border:0;font:16px DM,Arial,sans-serif}
+.j-find input::placeholder{color:#6b675d;opacity:1}
+.j-find select{cursor:pointer;border-inline-start:1px solid var(--rule);padding-inline:clamp(14px,2vw,32px) 25px;font-size:15px}
+.j-index :is(button,input,select,a):focus-visible{outline:2px solid #856739;outline-offset:3px}
+.j-index .j-lead{grid-template-columns:1fr 1.1fr;gap:clamp(28px,5.2vw,80px)}
+.j-index .j-lead figure{max-width:100%}
+.j-index .j-lead img{aspect-ratio:1.22}
+.j-index .j-lead h2{font-size:clamp(40px,4.45vw,72px)}
+.j-index .j-grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+.j-index .j-grid a{min-width:0}
+.j-list-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin:clamp(44px,5vw,76px) 0 20px}
+.j-list-head h2,.j-group{font-size:clamp(34px,3vw,52px)}
+.j-edition[hidden]+.j-list-head{margin-top:28px;font-size:15px}
+.j-list-head button{flex-shrink:0;min-height:40px}
+.j-group{margin:30px 0 18px}
+.j-group:first-of-type{margin-top:0}
+.j-index .j-list a{display:grid;grid-template-columns:clamp(80px,7.6vw,116px) 1fr 24px;align-items:center;gap:clamp(20px,2.3vw,36px);padding:15px 0;margin:0;border-top:1px solid var(--rule);border-bottom:0}
+.j-index .j-list figure img{width:100%;height:auto;aspect-ratio:1.42}
+.j-index .j-list a h2{font-size:clamp(24px,2.05vw,32px);margin:0;line-height:1.14;letter-spacing:-.025em;text-wrap:pretty}
+.j-list a div{min-width:0;overflow-wrap:anywhere}
+.j-list a :is(.tag,p,.link){display:none}
+.j-list a::after{content:"";width:20px;height:16px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='16' viewBox='0 0 24 16' fill='none' stroke='%23735e42' stroke-width='1.4'%3E%3Cpath d='M0 8h22M15 1l7 7-7 7'/%3E%3C/svg%3E")}
+[dir=rtl] .j-list a::after{transform:scaleX(-1)}
+.j-index a:hover h2{color:#705b3a}
+@media(min-width:701px) and (max-width:960px){
+ .j-index .j-mast p{max-width:38%}
+ .j-index .j-lead img{aspect-ratio:.84}
+ .j-index .j-grid .j-kicker{letter-spacing:.1em;font-size:10px}
+ .j-index .j-grid .j-card h2{font-size:25px}
+}
+@media(max-width:700px){
+ .j-index .j-mast p{margin-top:8px;font-size:15px}
+ .j-find{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:0}
+ .j-query{grid-column:1/-1;border-bottom:1px solid var(--rule)}
+ .j-find select{font-size:14px;background-position:right 2px center;padding-inline:0 19px;border:0}
+ .j-find select:last-child{border-inline-start:1px solid var(--rule);padding-inline-start:12px}
+ .j-index .j-lead,.j-index .j-grid{grid-template-columns:minmax(0,1fr)}
+ .j-index .j-lead{padding-top:24px;gap:20px}
+ .j-index .j-lead img{aspect-ratio:1.3}
+ .j-index .j-lead h2{font-size:clamp(36px,10.2vw,54px);margin:12px 0}
+ .j-index .j-list a{grid-template-columns:clamp(68px,20vw,94px) 1fr;gap:15px;padding:13px 0}
+ .j-index .j-list figure img{aspect-ratio:1.05}
+ .j-index .j-list a h2{font-size:clamp(21px,5.5vw,26px);line-height:1.12}
+ .j-list a::after{display:none}
+ .j-list-head{margin-bottom:15px}
+}
+@media(max-width:360px){
+ .j-find select{font-size:13px}
+ .j-index .j-list a{gap:12px}
+}

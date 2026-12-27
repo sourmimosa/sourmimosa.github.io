@@ -5678,5 +5678,105 @@
   "Le salon du Capella Bangkok donnant sur le fleuve",
   "ردهة كابيلا بانكوك المطلة على النهر",
   "El salón de Capella Bangkok con vistas al río"
+ ],
+ "Search articles or places": [
+  "Cari artikel atau tempat",
+  "搜索文章或地点",
+  "搜尋文章或地點",
+  "記事や場所を検索",
+  "글 또는 장소 검색",
+  "Rechercher un article ou un lieu",
+  "ابحث عن مقال أو مكان",
+  "Buscar artículos o lugares"
+ ],
+ "Filter by tag": [
+  "Filter berdasarkan tag",
+  "按标签筛选",
+  "按標籤篩選",
+  "タグで絞り込む",
+  "태그로 필터링",
+  "Filtrer par thème",
+  "تصفية حسب الوسم",
+  "Filtrar por etiqueta"
+ ],
+ "All tags": [
+  "Semua tag",
+  "全部标签",
+  "所有標籤",
+  "すべてのタグ",
+  "모든 태그",
+  "Tous les thèmes",
+  "كل الوسوم",
+  "Todas las etiquetas"
+ ],
+ "Sort articles": [
+  "Urutkan artikel",
+  "文章排序",
+  "文章排序",
+  "記事を並べ替える",
+  "글 정렬",
+  "Trier les articles",
+  "ترتيب المقالات",
+  "Ordenar artículos"
+ ],
+ "Newest first": [
+  "Terbaru",
+  "最新优先",
+  "最新優先",
+  "新しい順",
+  "최신순",
+  "Plus récents",
+  "الأحدث أولاً",
+  "Más recientes"
+ ],
+ "Oldest first": [
+  "Terlama",
+  "最早优先",
+  "最早優先",
+  "古い順",
+  "오래된 순",
+  "Plus anciens",
+  "الأقدم أولاً",
+  "Más antiguos"
+ ],
+ "Title A to Z": [
+  "Judul A ke Z",
+  "标题 A 到 Z",
+  "標題 A 至 Z",
+  "タイトル順",
+  "제목순",
+  "Titre de A à Z",
+  "حسب العنوان",
+  "Título de A a Z"
+ ],
+ "Group by tag": [
+  "Per tag",
+  "按标签分组",
+  "按標籤分組",
+  "タグ別",
+  "태그별",
+  "Par thème",
+  "حسب الوسم",
+  "Por etiqueta"
+ ],
+ "More articles": [
+  "Artikel lainnya",
+  "更多文章",
+  "更多文章",
+  "その他の記事",
+  "다른 글",
+  "Autres articles",
+  "المزيد من المقالات",
+  "Más artículos"
+ ],
+ "No articles found": [
+  "Artikel tidak ditemukan",
+  "未找到相关文章",
+  "找不到相關文章",
+  "該当する記事はありません",
+  "검색 결과가 없습니다",
+  "Aucun article trouvé",
+  "لا توجد مقالات مطابقة",
+  "No se encontraron artículos"
  ]
 }
