@@ -44,6 +44,11 @@
   900,
   "Four Seasons Bali at Jimbaran Bay, Bali"
  ],
+ "bali-home-by-chef-wayan": [
+  555,
+  750,
+  "Genta and Chef Wayan at HOME by Chef Wayan in Pererenan"
+ ],
  "bali-hoshinoya-bali-ubud": [
   525,
   750,
@@ -69,6 +74,11 @@
   900,
   "Jumeirah Bali, Bali"
  ],
+ "bali-kaamala-resort": [
+  629,
+  750,
+  "A traditional welcome fruit basket in a villa at Kaamala Resort Ubud"
+ ],
  "bali-kynd-community-seminyak-bali": [
   600,
   585,
@@ -84,10 +94,20 @@
   1600,
   "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
  ],
+ "bali-mauri": [
+  629,
+  750,
+  "Mango sorbet with diced fruit at MAURI in Seminyak"
+ ],
  "bali-mimpi-cafe-bali": [
   600,
   500,
   "Colourful lunch bowls and drinks at Mimpi Grocery in Canggu, Bali"
+ ],
+ "bali-mira-bingin": [
+  629,
+  750,
+  "The timber staircase and tall curtained windows of a loft at Mira Bingin"
  ],
  "bali-nirjhara": [
   720,
@@ -104,10 +124,25 @@
   750,
   "Genta enjoying a sunset drink on the Pala rooftop terrace at The Apurva Kempinski Bali"
  ],
+ "bali-sardine-by-k-club": [
+  629,
+  750,
+  "Chocolate dessert with ice cream at Sardine Restaurant"
+ ],
+ "bali-scusa-ayana-bali-resort": [
+  629,
+  750,
+  "A plated dessert with strawberries and a flower at Scusa, AYANA Bali"
+ ],
  "bali-sheraton-bali-kuta-resort": [
   629,
   750,
   "Outdoor dining terrace beneath a cloud-filled sky at Sheraton Bali Kuta Resort"
+ ],
+ "bali-syrco-base": [
+  629,
+  750,
+  "Wooden beams, curtains and tables in the dining room at Syrco Base in Ubud"
  ],
  "bali-the-apurva-kempinski": [
   720,
@@ -123,6 +158,11 @@
   720,
   900,
   "Viceroy Bali, Bali"
+ ],
+ "bali-yuki-canggu": [
+  629,
+  750,
+  "Japanese small plates and toasted sandwiches at YUKI Canggu"
  ],
  "bangkok-137-pillars-suites-residences": [
   720,
