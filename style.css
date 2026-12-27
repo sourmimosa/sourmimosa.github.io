@@ -500,3 +500,12 @@ summary:after{flex:none}
 .edition .book img{display:block;width:100%;height:auto;object-fit:contain;max-height:none}
 @media(min-width:701px) and (max-width:960px){.edition{grid-template-columns:minmax(0,33%) minmax(0,1fr);gap:4vw}}
 @media(max-width:700px){.edition summary{gap:8px}.edition summary .venue-meta{max-width:25%}}
+
+/* Elite Luxury Guide: original cover films and lightweight stills. */
+.edition .book .guide-visual{width:100%;min-width:0}
+.edition .book .guide-kv{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#151610;border:0}
+.guide-cover-link{display:table;margin:12px 0 0;color:var(--ink);font:14px/1.5 DM,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
+.edition .book .guide-volume{margin-top:22px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.edition .book .guide-volume summary{font:15px/1.5 DM,Arial,sans-serif;cursor:pointer;gap:10px}
+.edition .book .guide-volume[open] .guide-visual{margin-top:15px}
+@media(max-width:700px){.edition .book .guide-kv{width:100%;max-height:none}.edition .book .guide-cover-link{margin-bottom:8px}}

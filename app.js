@@ -87,9 +87,31 @@ function drawPicks(){
  area.innerHTML=`<div class="bar"><h2>In <i>${filter}</i></h2><a class="link" href="#${filter}">Explore the edit</a></div><div class="grid">${cards.join('')}</div>`
 
 }
+// High-resolution cover artwork and silent motion from Genta's original guide exports.
+const guideMedia={"Bali":"bali","Bangkok Part I":"bangkok-part-i","Bangkok Part II":"bangkok-part-ii","Hong Kong":"hong-kong","Jakarta":"jakarta","Kansai":"kansai","London":"london","Macau":"macau","Shanghai Part I":"shanghai-part-i","Shanghai Part II":"shanghai-part-ii","Sichuan":"sichuan","Singapore":"singapore","Taipei":"taipei","Tokyo":"tokyo"}
+const guidePoster=(e,thumb=false)=>e.title==='Paris'?'img/breakfast.webp':guideMedia[e.title]?'img/elite-hd/'+guideMedia[e.title]+(thumb?'-thumb':'')+'.webp':null
+const guideImage=(e,thumb=false)=>e.title==='Paris'?'<img loading="lazy" decoding="async" src="img/breakfast.webp" width="1100" height="1375" alt="Genta at breakfast overlooking the Eiffel Tower">':guidePoster(e,thumb)?`<img loading="lazy" decoding="async" src="${guidePoster(e,thumb)}" width="${thumb?720:1440}" height="${thumb?900:1800}" alt="${esc(e.title)}: The Elite Luxury Guide by Genta Mansyur">`:img(postImage(e),e.title+' by Genta Mansyur')
+function guideVisual(e){
+ const slug=guideMedia[e.title],poster=guidePoster(e)
+ if(!slug)return `<div class="guide-visual">${guideImage(e)}<a class="guide-cover-link" href="${poster}" target="_blank" rel="noopener">View cover in HD</a></div>`
+ return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video><a class="guide-cover-link" href="${poster}" target="_blank" rel="noopener">View cover in HD</a></div>`
+}
+const allGuideTitles=()=>[...new Set([...highlights,...editions.map(e=>e.title)])]
 function covers(titles){
- return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>{
- return `<a class="issue" href="${editionURL(editionCity(e))}"><figure>${img(postImage(e))}</figure><h3>${esc(e.title)}</h3></a>`}).join('')
+ return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>`<a class="issue" href="${editionURL(editionCity(e))}"><figure>${guideImage(e,true)}</figure><h3>${esc(e.title)}</h3></a>`).join('')
+}
+function bindGuideMotion(root=document){
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||''))return
+ for(const video of root.querySelectorAll('video.guide-kv:not([data-motion-bound])')){
+  video.dataset.motionBound='1'
+  let started=false
+  const observer=new IntersectionObserver(entries=>{
+   const visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=.35
+   if(visible&&!started){started=true;video.muted=true;video.play().catch(()=>{})}
+   else if(!visible&&started){video.pause();observer.disconnect()}
+  },{threshold:[.35]})
+  observer.observe(video)
+ }
 }
 // The 2026 films. Keep playback on the original Reel, with no third-party embeds.
 const yearFilms=[
@@ -252,15 +274,17 @@ function elite(city){
   main.innerHTML=`<section class="intro"><div class="tag">By Genta Mansyur</div>
   <h1>The <i>Elite Luxury</i> Guide</h1><p>My shortlists for where to stay, eat and spend a day, collected in ${editions.length} editions across ${regions().length} destinations.</p>
   <div class="edition-index">${regions().map(c=>`<a href="${editionURL(c)}">${c}</a>`).join('')}</div>
-  <div class="grid issues">${covers(highlights)}</div></section>`
+  <div class="grid issues">${covers(allGuideTitles())}</div></section>`
   return
  }
  const locations=areas[city]||[city],local=data.filter(a=>locations.includes(a.city))
  const cover=issue.find(i=>coverTitles.includes(i.title))
  const photo=cover?postImage(cover):city==='Sichuan'?'valley':'guide-'+city
  const featured=city==='London'?['Hotel Café Royal','Mandarin Oriental Hyde Park, London','Alex Dilling - Hotel Café Royal','The Berkeley'].map(n=>local.find(a=>a.name===n)).filter(Boolean):locations.flatMap(place=>['Hotels','Dining'].flatMap(type=>local.filter(r=>r.city===place&&r.category===type).slice(0,locations.length>1?1:2)))
- const artwork=img(photo,city+' by Genta Mansyur')
- main.innerHTML=`<section class="edition"><div class="book">${city==='Paris'?`<a href="${esc(issue[0].url)}" target="_blank" rel="noopener" aria-label="Read the ${esc(city)} guide on Instagram">${artwork}</a>`:artwork}</div><div>
+ const primary=issue.find(i=>i.title.endsWith('Part II'))||issue[0]
+ const original=guidePoster(primary)
+ const artwork=original?guideVisual(primary)+issue.filter(i=>i!==primary&&guideMedia[i.title]).map(i=>`<details class="guide-volume"><summary>View ${esc(i.title)} cover</summary>${guideVisual(i)}</details>`).join(''):img(photo,city+' by Genta Mansyur')
+ main.innerHTML=`<section class="edition"><div class="book">${artwork}</div><div>
  <a href="#elite" class="tag link">The Elite Luxury Guide</a><h1>${city}</h1>
  ${city==='London'?'<p>Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home.</p>':''}
  ${city==='Paris'?'<p>In Volume 01, I take you from breakfast overlooking the Eiffel Tower at La Demeure Montaigne to dinner on the Seine aboard Don Juan II.</p>':''}
@@ -529,6 +553,7 @@ function render(){
  else if(route==='about')about()
  else if(route==='work')partnerships()
  else{document.body.className='home';home()}
+ bindGuideMotion(main)
  if(route==='films'&&!film)$('#films').scrollIntoView()
  else window.scrollTo(0,0)
  if(film)window.siteMetrics?.view('/films/2026-'+film.list,film.title+' | 2026','Films')
@@ -602,6 +627,7 @@ async function startSite(){
  }
  upgradeLinks(main)
 }
+bindGuideMotion()
 startSite().catch(e=>{console.error(e);if(!main.children.length)main.textContent='The archive could not load. Please refresh the page.'})
 
 // Optional reading languages. Load only on a published route, never in the static renderer.
