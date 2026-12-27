@@ -732,7 +732,13 @@
         "keys": [
           "bali-purnama-honeymoon-bale-raffles-bali",
           "bali-secret-cave-dinner-raffles-bali"
-        ]
+        ],
+        "photo": {
+          "image": "/img/visits/bali-secret-cave-dinner-raffles-bali.webp",
+          "alt": "Dessert with delicate sugar curves and red flowers at the Secret Cave Dinner, Raffles Bali",
+          "width": 600,
+          "height": 750
+        }
       },
       {
         "heading": "A lunch to share",
@@ -969,7 +975,13 @@
         "keys": [
           "tokyo-palace-hotel-tokyo",
           "tokyo-hoshinoya-tokyo"
-        ]
+        ],
+        "photo": {
+          "image": "/img/visits/tokyo-hoshinoya-tokyo.webp",
+          "alt": "Low chairs against a timber screen at HOSHINOYA Tokyo",
+          "width": 600,
+          "height": 750
+        }
       }
     ],
     "closing": "For a week in Tokyo, I’d take the kitchen in Shibuya and keep the same address. By about the third morning, finding your way home without looking at the map is a pleasure in itself.",
@@ -1191,7 +1203,15 @@
           "alt": "Genta at a mirrored drinks cabinet beside a tall window at The Milestone Hotel in London",
           "width": 480,
           "height": 640
-        }
+        },
+        "extraPhotos": [
+          {
+            "image": "/img/visits/london-the-milestone-hermes-suite.webp",
+            "alt": "Six framed Hermès scarves above the green sofa in the Hermès Grand Master Suite at The Milestone Hotel, London",
+            "width": 700,
+            "height": 936
+          }
+        ]
       },
       {
         "heading": "A late breakfast at The Adria",
