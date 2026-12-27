@@ -718,7 +718,13 @@
     ],
     "keys": [
      "bali-cuca"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bali-cuca.webp",
+     "alt": "A plated dish with crisp bites and colourful greens at Cuca Restaurant, Bali",
+     "width": 629,
+     "height": 750
+    }
    }
   ],
   "closing": "With only four nights, I’d go straight to the cottage in Jimbaran. By the last evening you’ll have a favourite stretch of beach. It’s rather lovely to have somewhere to come back to on an anniversary.",
@@ -856,7 +862,13 @@
     "keys": [
      "tokyo-hyatt-house-tokyo-shibuya",
      "tokyo-sequence-miyashita-park"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/tokyo-hyatt-house-tokyo-shibuya.webp",
+     "alt": "Indoor swimming pool with city views at Hyatt House Tokyo Shibuya",
+     "width": 559,
+     "height": 750
+    }
    },
    {
     "heading": "Aoyama for a morning without a shopping list",
@@ -886,7 +898,13 @@
     ],
     "keys": [
      "tokyo-hyatt-centric-ginza-tokyo"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/tokyo-hyatt-centric-ginza-tokyo.webp",
+     "alt": "Art-filled lobby lounge at Hyatt Centric Ginza Tokyo",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Shiodome for a birthday and a garden walk",
@@ -896,7 +914,13 @@
     ],
     "keys": [
      "tokyo-conrad-tokyo"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/tokyo-conrad-tokyo.webp",
+     "alt": "Red sculptural installation in the lobby at Conrad Tokyo",
+     "width": 629,
+     "height": 750
+    }
    },
    {
     "heading": "Marunouchi and Otemachi for the onward train",
