@@ -466,3 +466,19 @@ summary:after{flex:none}
  .reading-local .search select,.reading-local .search input{min-width:0}
  .reading-local .search input{grid-column:auto}
 }
+/* Keep Language prominent against every cover and within the mobile menu. */
+#reading-language{padding:0 12px;min-height:40px;gap:7px;border:1px solid #b1aa9b;border-radius:22px;font-size:14px;letter-spacing:0}
+.home header #reading-language{background:rgba(250,248,243,.96);color:var(--ink);border-color:transparent;text-shadow:none}
+#reading-language:hover,.home header #reading-language:hover{background:#eae5da}
+#menu-language{display:none}
+.j-section-photo img{width:auto;max-width:100%;height:auto;margin-inline:auto;display:block}
+@media(max-width:1120px){nav.open #menu-language{display:block;border-top:1px solid var(--rule);padding:12px 12px 4px}}
+@media(max-width:470px){
+ header:has(#reading-language){padding-inline:4vw;gap:10px}
+ #reading-language{padding-inline:10px;font-size:13px;gap:5px}
+}
+@media(max-width:365px){
+ header:has(#reading-language){padding-inline:3vw;gap:6px}
+ header:has(#reading-language) .logo{font-size:18px}
+ #reading-language{font-size:12px;padding-inline:7px;gap:4px}
+}

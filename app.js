@@ -605,8 +605,8 @@ async function startSite(){
 startSite().catch(e=>{console.error(e);if(!main.children.length)main.textContent='The archive could not load. Please refresh the page.'})
 
 // Optional reading languages. Load only on a published route, never in the static renderer.
-if (current && !location.hostname.endsWith('.translate.goog')) {
-  import('/reading-languages.js?v=1').catch(() => {
+if (current && !document.getElementById('reading-language') && !location.hostname.endsWith('.translate.goog')) {
+  import('/reading-languages.js?v=2').catch(() => {
     // The English archive must remain usable even when a secondary asset is unavailable.
     console.warn('The language menu is temporarily unavailable.')
   })

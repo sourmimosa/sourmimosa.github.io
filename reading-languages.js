@@ -16,18 +16,24 @@ const translateHere = ['Translate on this device','Terjemahkan di perangkat ini'
 const waitLabel = ['Translating…','Menerjemahkan…','正在翻译…','翻譯緊…','翻訳中…','번역 중…','Traduction en cours…','جارٍ الترجمة…','Traduciendo…']
 const auto = ['Automatic translation','Terjemahan otomatis','自动翻译','自動翻譯','自動翻訳','자동 번역','Traduction automatique','ترجمة آلية','Traducción automática']
 const storage = 'sourmimosa:reading-language'
-const langButton = document.createElement('button')
+const langButton = document.getElementById('reading-language') || document.createElement('button')
 langButton.type = 'button'
 langButton.id = 'reading-language'
 langButton.setAttribute('aria-haspopup','dialog')
 langButton.setAttribute('aria-controls','reading-choices')
-langButton.innerHTML = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg><span dir="ltr">EN</span>'
+langButton.innerHTML = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg><span>Language</span>'
 const dialog = document.createElement('dialog')
 dialog.id='reading-choices'
 dialog.setAttribute('aria-labelledby','reading-title')
 dialog.innerHTML = '<div class="language-head"><h2 id="reading-title"></h2><form method="dialog"><button type="submit">×</button></form></div><div class="language-grid" dir="ltr"></div><p></p>'
 const header=document.querySelector('header')
-header.insertBefore(langButton,document.getElementById('menu'))
+if(!langButton.isConnected)header.insertBefore(langButton,document.getElementById('menu'))
+const menuLanguage=document.createElement('button')
+menuLanguage.type='button'
+menuLanguage.id='menu-language'
+menuLanguage.setAttribute('aria-haspopup','dialog')
+menuLanguage.setAttribute('aria-controls','reading-choices')
+document.getElementById('nav').append(menuLanguage)
 document.body.append(dialog)
 const notice=document.createElement('div')
 notice.id='reading-note'
@@ -70,7 +76,7 @@ function replace(s) {
   }
   return value?s.replace(/\S[\s\S]*\S|\S/,()=>value):s
 }
-const ignored='script,style,noscript,svg,code,.logo,.venue-name,#reading-choices,#reading-language,#reading-note,[translate="no"],[contenteditable],textarea'
+const ignored='script,style,noscript,svg,code,.logo,.venue-name,#reading-choices, #reading-language,#menu-language,#reading-note,[translate="no"],[contenteditable],textarea'
 function applyText(node) {
   if(!node.parentElement||!node.data.trim()||node.parentElement.closest(ignored))return
   const record=source(node,'text',node.data)
@@ -125,12 +131,13 @@ function googleLink(i){
   return el
 }
 function setLabels(){
-  const [tag,name,short,label,hint]=languages[active]
+  const [tag,name,,label,hint]=languages[active]
   const html=document.documentElement
   html.lang=tag
   html.dir=active===7?'rtl':'ltr'
   html.classList.toggle('reading-local',!!active)
-  langButton.querySelector('span').textContent=short
+  langButton.querySelector('span').textContent=label
+  menuLanguage.textContent=label+' · '+name
   langButton.setAttribute('aria-label',label+' · '+name)
   langButton.title=label
   dialog.querySelector('h2').textContent=label
@@ -261,6 +268,7 @@ langButton.onclick=()=>{
   dialog.showModal()
   dialog.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true})
 }
+menuLanguage.onclick=langButton.onclick
 dialog.addEventListener('click',event=>{
   if(event.target!==dialog)return
   const rect=dialog.getBoundingClientRect()
@@ -269,4 +277,5 @@ dialog.addEventListener('click',event=>{
 setLabels()
 const selected=readLanguage()
 if(selected)choose(selected)
+if(new URLSearchParams(location.search).get('language')==='choose')langButton.click()
 window.addEventListener('pageshow',e=>{if(e.persisted&&active!==readLanguage())choose(readLanguage())})

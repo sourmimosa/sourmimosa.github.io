@@ -345,7 +345,13 @@
     ],
     "keys": [
      "singapore-raffles-sentosa-singapore"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
+     "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
+     "width": 1400,
+     "height": 1867
+    }
    },
    {
     "heading": "Crowne Plaza Changi Airport for a long connection",
@@ -442,7 +448,13 @@
     ],
     "keys": [
      "bali-capella-ubud"
-    ]
+    ],
+    "photo": {
+     "image": "/img/capella.webp",
+     "alt": "A long pool surrounded by palms at Capella Ubud in Bali",
+     "width": 720,
+     "height": 1280
+    }
    },
    {
     "heading": "Buahan, for the earliest riser",
@@ -519,7 +531,13 @@
     "keys": [
      "bangkok-park-hyatt-bangkok",
      "bangkok-penthouse-grill-bar-park-hyatt-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-park-hyatt-bangkok.webp",
+     "alt": "A sculptural light fitting above a curved seat at Park Hyatt Bangkok",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "Lumphini Park, for a morning walk and two train lines",
@@ -530,7 +548,13 @@
     "keys": [
      "bangkok-dusit-thani-bangkok",
      "bangkok-spire-rooftop-bar-dusit-thani-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
+     "alt": "A window seat overlooking Lumphini Park at Dusit Thani Bangkok",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "The river, if you can leave a day empty",
@@ -541,7 +565,13 @@
     "keys": [
      "bangkok-capella-bangkok",
      "bangkok-the-siam"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-the-siam.webp",
+     "alt": "The pool at The Siam framed by a leafy arch in Bangkok",
+     "width": 960,
+     "height": 1200
+    }
    }
   ],
   "closing": "For three nights I’d unpack once. With a longer stay, try the busy days first, then move to the water when the only remaining reservation is breakfast.",
@@ -678,7 +708,13 @@
     ],
     "keys": [
      "bangkok-capella-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-capella-bangkok.webp",
+     "alt": "Sofas and chandeliers beside tall windows at Capella Bangkok",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "Spend the afternoon in the original Oriental",
@@ -689,7 +725,13 @@
     ],
     "keys": [
      "bangkok-mandarin-oriental-bangkok"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/bangkok-mandarin-oriental-bangkok.webp",
+     "alt": "White orchids between the twin staircases of the Authors’ Lounge at Mandarin Oriental, Bangkok",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "Follow the water into Four Seasons",
@@ -882,7 +924,13 @@
     ],
     "keys": [
      "hong-kong-man-wah-mandarin-oriental-hong-kong"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/hong-kong-man-wah-mandarin-oriental-hong-kong.webp",
+     "alt": "A server lifts a glass cloche at Man Wah, Mandarin Oriental Hong Kong",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "Andō for a birthday with a sibling",
@@ -902,7 +950,13 @@
     ],
     "keys": [
      "hong-kong-tate-dining-room"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/hong-kong-tate-dining-room.webp",
+     "alt": "Delicate sweets arranged on a green tray at TATE Dining Room in Hong Kong",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "Amber for an anniversary with a keen cook",
@@ -913,7 +967,13 @@
     ],
     "keys": [
      "hong-kong-amber-the-landmark-mandarin-oriental"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
+     "alt": "A dark, round dish with a glint of gold at Amber, The Landmark Mandarin Oriental, Hong Kong",
+     "width": 720,
+     "height": 900
+    }
    }
   ],
   "closing": "A final detail for the taxi. Man Wah is at Mandarin Oriental on Connaught Road Central. For Amber, ask for The Landmark on Queen’s Road Central. It’s surprisingly easy to give half the address of each.",
@@ -972,7 +1032,13 @@
     ],
     "keys": [
      "london-jumeirah-carlton-tower"
-    ]
+    ],
+    "photo": {
+     "image": "/posts/Df2BXkzCNao.webp",
+     "alt": "Genta beneath a chandelier at Jumeirah Carlton Tower in London",
+     "width": 511,
+     "height": 640
+    }
    },
    {
     "heading": "An English eye for pattern at The Milestone",
@@ -982,7 +1048,13 @@
     ],
     "keys": [
      "london-the-milestone-hotel"
-    ]
+    ],
+    "photo": {
+     "image": "/posts/Df9sC9MCDre.webp",
+     "alt": "Genta at a mirrored drinks cabinet beside a tall window at The Milestone Hotel in London",
+     "width": 480,
+     "height": 640
+    }
    },
    {
     "heading": "A late breakfast at The Adria",
@@ -992,7 +1064,13 @@
     ],
     "keys": [
      "london-the-adria"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/london-the-adria.webp",
+     "alt": "Armchairs and a leather sofa by a tall window at The Adria in South Kensington",
+     "width": 720,
+     "height": 900
+    }
    },
    {
     "heading": "A little West End theatre at Hotel Café Royal",
@@ -1002,7 +1080,13 @@
     ],
     "keys": [
      "london-hotel-cafe-royal"
-    ]
+    ],
+    "photo": {
+     "image": "/img/cafe1.webp",
+     "alt": "Light through the windows of the ornate staircase at Hotel Café Royal in London",
+     "width": 720,
+     "height": 1280
+    }
    },
    {
     "heading": "Sunday lunch at Conrad London St James",
@@ -1012,7 +1096,13 @@
     ],
     "keys": [
      "london-conrad-london-st-james"
-    ]
+    ],
+    "photo": {
+     "image": "/posts/DgR_aw-CJKE.webp",
+     "alt": "Genta beside a coffee table in the Conrad Suite at Conrad London St James",
+     "width": 480,
+     "height": 640
+    }
    }
   ],
   "closing": "For a first weekend I’d stay at The Adria and invite friends to Sunday lunch in Westminster. In June, with a pair of tennis rackets in the luggage, I’d have quite a different answer.",
@@ -1096,7 +1186,13 @@
     "keys": [
      "paris-hotel-demeure-montaigne",
      "paris-plaza-athenee"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/paris-plaza-athenee.webp",
+     "alt": "Two red bears in miniature chairs beside a Christmas tree at Hôtel Plaza Athénée in Paris",
+     "width": 1080,
+     "height": 1440
+    }
    },
    {
     "heading": "Saturday night aboard Don Juan II",
@@ -1107,7 +1203,13 @@
     ],
     "keys": [
      "paris-don-juan-ii"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/paris-don-juan-ii.webp",
+     "alt": "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris",
+     "width": 1080,
+     "height": 1440
+    }
    },
    {
     "heading": "Sunday under the arcades of Place des Vosges",
@@ -1118,7 +1220,13 @@
     "keys": [
      "paris-pavillon-de-la-reine",
      "paris-anne-le-pavillon-de-la-reine"
-    ]
+    ],
+    "photo": {
+     "image": "/img/visits/paris-pavillon-de-la-reine.webp",
+     "alt": "The vine-covered courtyard entrance to Le Pavillon de la Reine in Paris",
+     "width": 1200,
+     "height": 1600
+    }
    }
   ],
   "closing": "I’d take one last photograph on the way out. Stand just inside the arcade and let the two sides of the arch frame the square. Leave room in the middle for the person you came with.",
