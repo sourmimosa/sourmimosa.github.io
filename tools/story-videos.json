@@ -2,27 +2,32 @@
  "beijing-the-st-regis-beijing": [
   1280,
   720,
-  "The breakfast room at The St. Regis Beijing, with crimson chairs and tall windows overlooking the garden"
+  "Genta in the sitting area of his Junior Suite at The St. Regis Beijing",
+  true
  ],
  "chongqing-hot-pot-banquet-baguo": [
   1280,
   720,
-  "The banquet hall and a costumed performer beside the drum at Baguo in Chongqing"
+  "The lanterns and banquet tables at Baguo in Chongqing",
+  true
  ],
  "xi-an-wei-w-xi-an": [
   1280,
   720,
-  "Chefs preparing food behind bowls of clams, vegetables and noodles at WEI in W Xi’an"
+  "Chefs preparing food behind bowls of clams, vegetables and noodles at WEI in W Xi’an",
+  true
  ],
  "beijing-celestial-court-the-st-regis-beijing": [
   1280,
   720,
-  "A porcelain spoon dipping into a clear broth at Celestial Court, The St. Regis Beijing"
+  "Baked crab with ginger and lemongrass at Celestial Court in Beijing",
+  true
  ],
  "beijing-lobby-lounge-the-st-regis-beijing": [
   1280,
   720,
-  "A toast in the Lobby Lounge at The St. Regis Beijing beneath its tiered chandeliers"
+  "A toast in the Lobby Lounge at The St. Regis Beijing beneath its tiered chandeliers",
+  true
  ],
  "chengdu-zing-w-chengdu": [
   1280,
@@ -32,26 +37,37 @@
  "chengdu-spark-w-chengdu": [
   1280,
   720,
-  "Drinks on the table beneath the starry ceiling and globe lights at SPARK, W Chengdu"
+  "Violet lounge seating with a glowing table lamp at SPARK, W Chengdu",
+  true
  ],
  "chengdu-yun-fu-the-st-regis-chengdu": [
   1280,
   720,
-  "New Year pastries and porcelain teacups by a high window at Yun Fu, The St. Regis Chengdu"
+  "Festive pastries on a wooden tea stand overlooking Chengdu at Yun Fu",
+  true
  ],
  "xi-an-yen-w-xi-an": [
   1280,
   720,
-  "A server arranging lunch on the round dining table at YEN, W Xi’an"
+  "A round dining table set for lunch at YEN in W Xi’an",
+  true
  ],
  "chengdu-social-the-st-regis-chengdu": [
   1280,
   720,
-  "Mixing a bowl of noodles over breakfast at Social, The St. Regis Chengdu"
+  "Mixing a bowl of noodles over breakfast at Social, The St. Regis Chengdu",
+  true
  ],
  "chongqing-river-deck-regent-chongqing": [
   1280,
   720,
-  "Lanterns on the River Deck terrace at Regent Chongqing and the skyline reflected on the Jialing River"
+  "Lanterns on the River Deck terrace at Regent Chongqing and the skyline reflected on the Jialing River",
+  true
+ ],
+ "beijing-san-wu-tang-jen-beijing": [
+  1280,
+  720,
+  "Blue and white serving platters beside the open kitchen at San Wu Tang, JEN Beijing",
+  true
  ]
 }

@@ -18,12 +18,14 @@ async function build(){
  await p.goto(url+'/');await p.waitForSelector('.hero',{state:'attached',timeout:6000})
  const media=JSON.parse(read('tools/story-images.json'))
  const films=JSON.parse(read('tools/story-videos.json'))
- for(const [key,[w,h]] of Object.entries(media)){
+ for(const [key,[w,h,,asset=key]] of Object.entries(media)){
   assert(/^[a-z0-9-]+$/.test(key)&&w>0&&h>0,'Invalid story image '+key)
-  assert(fs.statSync('img/visits/'+key+'.webp').size>0,'Missing original '+key)
+  assert(asset===key||media[asset]&&media[asset].length===3&&w===media[asset][0]&&h===media[asset][1],'Invalid source '+key)
+  assert(fs.statSync('img/visits/'+asset+'.webp').size>0,'Missing original '+key)
  }
- for(const [key,[w,h,alt]] of Object.entries(films)){
+ for(const [key,[w,h,alt,hasPoster]] of Object.entries(films)){
   assert(/^[a-z0-9-]+$/.test(key)&&w>0&&h>0&&alt&&!media[key],'Invalid or conflicting story film '+key)
+  if(hasPoster)assert(fs.statSync('img/visits/'+key+'.webp').size>0,'Missing film poster '+key)
   assert(fs.statSync('img/visits/'+key+'.mp4').size>0,'Missing original film '+key)
  }
  await p.evaluate(({images,videos})=>{for(const [key,meta] of Object.entries(images))storyPhotos.set(key,meta);for(const [key,meta] of Object.entries(videos))storyVideos.set(key,meta)},{images:media,videos:films})
@@ -95,13 +97,13 @@ async function build(){
  const person={'@type':'Person',name:'Genta Mansyur',url:url+'/about/'}
  if(kind==='ProfilePage')schema.mainEntity=person
  if(kind==='Article')Object.assign(schema,{headline,author:person,mainEntityOfPage:canonical,...(photo?{image:url+'/'+photo}:{})})
- if(kind==='Article'&&video&&!photo)schema.video={'@type':'VideoObject',name:alt||headline,contentUrl:url+'/'+video,encodingFormat:'video/mp4'}
+ if(kind==='Article'&&video&&(!photo||video.startsWith('img/visits/')))schema.video={'@type':'VideoObject',name:alt||headline,contentUrl:url+'/'+video,encodingFormat:'video/mp4',...(photo?{thumbnailUrl:url+'/'+photo}:{})}
  const tags={'description':description,'og:type':kind==='Article'?'article':'website','og:title':fullTitle,'og:description':description,'og:image':url+'/'+pic,'og:image:alt':photo===pic?alt:'Sourmimosa by Genta Mansyur'}
  let html=layout.replace(/<meta property="og:image:(width|height)"[^>]*>\s*/g,'').replace(/<title>.*?<\/title>/,()=>'<title>'+escape(fullTitle)+'</title>')
  for(const [k,v] of Object.entries(tags))html=html.replace(new RegExp('("'+k+'" content=")[^"]*'),(_,a)=>a+escape(v))
  html=html.replace('</head>',()=>'<link rel="canonical" href="'+canonical+'"><meta property="og:url" content="'+canonical+'"><meta name="robots" content="max-image-preview:large"><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script></head>')
  html=html.replace('<body>','<body data-route="'+escape(route)+'" data-group="'+escape(group)+'"'+(route==='home'?' class="home"':'')+'>').replace(/<main id="main">[\s\S]*?<\/main>/,()=>'<main id="main">'+body+'</main>')
- if(kind==='Article'&&video&&!photo)html=html.replace('</head>',()=>'<meta property="og:video" content="'+escape(url+'/'+video)+'"><meta property="og:video:type" content="video/mp4"></head>')
+ if(kind==='Article'&&video&&(!photo||video.startsWith('img/visits/')))html=html.replace('</head>',()=>'<meta property="og:video" content="'+escape(url+'/'+video)+'"><meta property="og:video:type" content="video/mp4"></head>')
  html=fix(html).replaceAll('v=film-2026-1','v=seo1')
  if(route==='home')html=html.replace('app.js?v=seo1','app.js?v=story-art1')
  if(route!=='home')html=html.replace('<nav id="nav">','<nav id="nav">').replace('<a href="/'+route.split('/')[0].toLowerCase()+'/">','<a aria-current="page" href="/'+route.split('/')[0].toLowerCase()+'/">')

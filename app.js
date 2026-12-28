@@ -397,14 +397,15 @@ const storyVideos = new Map()
 function storyImage(key, name) {
  const meta=storyPhotos.get(key)
  if(!meta)return ''
- const [width,height,alt]=meta
- return `<img src="img/visits/${key}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
+ const [width,height,alt,asset=key]=meta
+ return `<img src="img/visits/${asset}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
 }
 function storyVideo(key, name){
  const meta=storyVideos.get(key)
  if(!meta)return ''
- const [width,height,alt]=meta
- return `<video src="img/visits/${key}.mp4" width="${width}" height="${height}" controls muted playsinline preload="auto" aria-label="${esc(alt||name)}"></video>`
+ const [width,height,alt,hasPoster]=meta
+ const poster=hasPoster?` poster="img/visits/${key}.webp"`:''
+ return `<video src="img/visits/${key}.mp4"${poster} width="${width}" height="${height}" controls muted playsinline preload="${hasPoster?'none':'auto'}" aria-label="${esc(alt||name)}"></video>`
 }
 async function story(entry,feature){
  const {city,name,category:type}=entry
