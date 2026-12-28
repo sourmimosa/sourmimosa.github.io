@@ -38,7 +38,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
      const token='"'+field+'" content="'; assert(html.includes(token),field)
      html=html.replace(new RegExp('("'+field+'" content=")[^"]*'),(_,s)=>s+e(value))
    }
-   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=1"><script defer src="/journal-index.js?v=2"></script></head>')
+   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=1"><script defer src="/journal-index.js?v=3"></script></head>')
    assert(html.split('<h1').length===2&&html.includes('href="'+canonical+'"'))
    write(route.slice(1)+'index.html',html);pages.push(route)
  }

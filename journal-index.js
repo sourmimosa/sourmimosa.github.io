@@ -45,7 +45,7 @@
     let group, count = 0
     for (const a of ordered) {
       const text = a.terms + ' ' + fold(a.title.textContent + ' ' + a.link.querySelector('.j-kicker').textContent)
-      const matches = (!tag.value || a.tag === tag.value) && words.every(word => text.includes(word))
+      const matches = (!tag.value || a.tag === tag.value) && words.every(word => (/^[a-z0-9]+$/.test(word) ? (' ' + text).includes(' ' + word) : text.includes(word)))
       a.link.hidden = !matches
       if (matches) {
         count++
