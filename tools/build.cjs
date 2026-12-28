@@ -116,7 +116,7 @@ async function build(){
    assert(seen.has(to),to);links.add(to)
   }
  }
- const extra=fs.existsSync('journal')?fs.readdirSync('journal',{recursive:true}).filter(x=>x.endsWith('index.html')&&fs.statSync('journal/'+x).isFile()).map(k=>'/journal/'+k.slice(0,-10)):[]
+ const extra=fs.existsSync('journal')?fs.readdirSync('journal',{recursive:true}).filter(x=>x.endsWith('index.html')&&fs.statSync('journal/'+x).isFile()&&!/\bname=["']robots["'][^>]*\bcontent=["'][^"]*noindex/i.test(read('journal/'+x))).map(k=>'/journal/'+k.slice(0,-10)):[]
  write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...new Set([...seen,...extra])].map(x=>'<url><loc>'+url+x+'</loc></url>').join('\n')+'\n</urlset>\n')
  write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+url+'/sitemap.xml\n')
  console.log({storiesMissingMedia:withoutMedia.length,pages:seen.size,articles:rows.length,titles:titles.size,descriptions:desc.size,orphans:[...seen].filter(x=>!links.has(x)).slice(0,12)})

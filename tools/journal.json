@@ -98,7 +98,7 @@
   {
     "slug": "mandarin-oriental-hyde-park-vs-mayfair",
     "city": "London",
-    "title": "Mandarin Oriental Hyde Park or Mayfair? Two Londons",
+    "title": "Mandarin Oriental Hyde Park or Mayfair? Where to Stay in London",
     "description": "Two Mandarin Orientals, two very different ways to experience London: grand Knightsbridge heritage or contemporary Hanover Square living.",
     "intro": [
       "The most useful difference between these two hotels is not the brand. It is what happens immediately outside the front door.",
@@ -113,13 +113,7 @@
         ],
         "keys": [
           "london-mandarin-oriental-hyde-park-london"
-        ],
-        "photo": {
-          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
-          "width": 1080,
-          "height": 1000,
-          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
-        }
+        ]
       },
       {
         "heading": "Mayfair: an urban residence",
@@ -129,13 +123,7 @@
         ],
         "keys": [
           "london-mandarin-oriental-mayfair-london"
-        ],
-        "photo": {
-          "image": "/img/visits/london-mandarin-oriental-mayfair-london.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Mandarin Oriental Mayfair, London, London"
-        }
+        ]
       }
     ],
     "closing": "Choose Hyde Park when the setting, history and green space are as important as the itinerary. Choose Mayfair when your days revolve around the West End and you want the hotel to feel like a private London address.",
@@ -239,25 +227,20 @@
     "slug": "bali-michelin-key-hotels-beyond-ubud",
     "city": "Bali",
     "title": "Four MICHELIN Key Resorts Across Bali",
-    "description": "From Mandapa's river valley to the Jimbaran shore and Uluwatu cliffs, choose a setting before a suite.",
+    "description": "From Nusa Dua’s monumental architecture to the Jimbaran shore and Uluwatu cliffs, choose a setting before a suite.",
     "intro": [
       "A distinction can help narrow down a resort shortlist, but in Bali the landscape is often the deciding factor. Four hotels from the archive highlight just how different a villa holiday can feel across the island."
     ],
     "sections": [
       {
-        "heading": "Mandapa: the river valley",
+        "heading": "The Apurva Kempinski Bali: Nusa Dua on a grand scale",
         "paragraphs": [
-          "The Ayung valley gives the resort a sense of being immersed in a landscape. Villa terraces, pool approaches and interiors that echo rice terraces make the scenery part of a stay rather than simply a photograph to collect on arrival."
+          "The Apurva Kempinski Bali brings the scale of a grand Indonesian resort to the Nusa Dua coastline. The building rises in terraces above the ocean, with architecture that draws on Indonesian heritage and a broad beachfront setting. Its two MICHELIN Keys make it a compelling alternative for travellers who prefer a resort with an expansive sense of arrival.",
+          "Where the clifftop resorts lean into privacy and dramatic views, The Apurva offers a wider resort experience, with multiple pools, restaurants and spaces to explore. Consider which room or villa outlook you prefer before reserving."
         ],
         "keys": [
-          "bali-mandapa-a-ritz-carlton-reserve"
-        ],
-        "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
-        }
+          "bali-the-apurva-kempinski"
+        ]
       },
       {
         "heading": "Bvlgari Resort: the cliff and ocean",
@@ -281,13 +264,7 @@
         ],
         "keys": [
           "bali-four-seasons-bali-at-jimbaran-bay"
-        ],
-        "photo": {
-          "image": "/img/visits/bali-four-seasons-bali-at-jimbaran-bay.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Sunset over Jimbaran Bay seen during the Four Seasons Bali visit"
-        }
+        ]
       },
       {
         "heading": "Jimbaran Puri: the slower shoreline",
@@ -306,11 +283,11 @@
         }
       }
     ],
-    "closing": "Start with the coast or inland landscape you want, then check the current MICHELIN selection and available villa categories.",
+    "closing": "Start with the coast and style of resort you want, then check the current MICHELIN selection and available villa categories.",
     "sources": [
       {
-        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+        "title": "The Apurva Kempinski Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cxo2J4OBHDV/"
       },
       {
         "title": "Bvlgari Resort Bali · Original Sourmimosa coverage",
@@ -323,6 +300,10 @@
       {
         "title": "Jimbaran Puri, A Belmond Hotel · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/DSeRfxzia5B/"
+      },
+      {
+        "title": "The Apurva Kempinski Bali · MICHELIN Guide",
+        "url": "https://guide.michelin.com/en/hotels-stays/nusa-dua/the-apurva-kempinski-bali-15641"
       }
     ],
     "category": "Hotels",
@@ -417,7 +398,8 @@
     "description": "From Princes Street to the castle, choose the Edinburgh hotel that best fits a winter weekend or a city break.",
     "intro": [
       "Edinburgh's railway-era grand hotels anchor opposite ends of Princes Street. Both connect the city's architecture to the pleasure of staying somewhere with history.",
-      "Their positions make the choice surprisingly practical."
+      "Their positions make the choice surprisingly practical.",
+      "For two nights, choose one address as your base rather than changing hotels. Use the first day for the Old Town and the second for the New Town and the west end."
     ],
     "sections": [
       {
@@ -465,10 +447,10 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/visits/edinburgh-the-balmoral.webp",
-    "width": 1571,
+    "image": "/img/journal/edinburgh-caledonian-facade.webp",
+    "width": 1600,
     "height": 2150,
-    "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral",
+    "alt": "Red sandstone façade of The Caledonian Edinburgh at the west end of Princes Street",
     "date": "2026-12-27"
   },
   {
@@ -561,13 +543,7 @@
         ],
         "keys": [
           "kyoto-sowaka-ryokan-kyoto"
-        ],
-        "photo": {
-          "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
-          "alt": "A leather chair framed by shoji screens overlooking the garden at Sowaka in Kyoto",
-          "width": 1800,
-          "height": 1013
-        }
+        ]
       },
       {
         "heading": "The Hotel Seiryu: a school with a second life",
@@ -576,13 +552,7 @@
         ],
         "keys": [
           "kyoto-the-hotel-seiryu-kyoto-kiyomizu"
-        ],
-        "photo": {
-          "image": "/img/visits/kyoto-the-hotel-seiryu-kyoto-kiyomizu.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "The illuminated stone garden at The Hotel Seiryu Kyoto Kiyomizu"
-        }
+        ]
       },
       {
         "heading": "Capella: new construction in dialogue with old streets",
@@ -592,13 +562,7 @@
         ],
         "keys": [
           "kyoto-capella-kyoto"
-        ],
-        "photo": {
-          "image": "/img/visits/kyoto-capella-kyoto.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Genta in a timber-framed interior at Capella Kyoto"
-        }
+        ]
       }
     ],
     "closing": "Choose the architecture that interests you, then allow enough time to experience the neighbourhood that shaped it.",
@@ -617,10 +581,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/kyoto-the-hotel-seiryu-kyoto-kiyomizu.webp",
-    "width": 720,
-    "height": 900,
-    "alt": "The illuminated stone garden at The Hotel Seiryu Kyoto Kiyomizu",
+    "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
+    "width": 1800,
+    "height": 1013,
+    "alt": "A leather chair framed by shoji screens overlooking the garden at Sowaka in Kyoto",
     "date": "2026-12-27"
   },
   {
@@ -656,13 +620,7 @@
         ],
         "keys": [
           "london-the-peninsula-london"
-        ],
-        "photo": {
-          "image": "/img/visits/london-the-peninsula-london.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Champagne service at Canton Blue, The Peninsula London"
-        }
+        ]
       },
       {
         "heading": "Mandarin Oriental Hyde Park: a historic park-side setting",
@@ -672,13 +630,7 @@
         ],
         "keys": [
           "london-mandarin-oriental-hyde-park-london"
-        ],
-        "photo": {
-          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
-          "width": 1080,
-          "height": 1000,
-          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
-        }
+        ]
       }
     ],
     "closing": "These are three archive selections, not the complete London Three-Key list. Use the room and neighbourhood to decide which suits the trip.",
@@ -707,7 +659,7 @@
     "slug": "shanghai-hotels-with-skyline-views",
     "city": "Shanghai",
     "title": "Three Hotel Perspectives on the Shanghai Skyline",
-    "description": "J Hotel, Regent on the Bund and The Ritz-Carlton Pudong reveal the skyline from different positions on the Huangpu.",
+    "description": "J Hotel, Regent on the Bund and The Ritz-Carlton Shanghai, Pudong reveal the skyline from different positions on the Huangpu.",
     "intro": [
       "A view of Shanghai is never just a view of tall buildings. What makes a window interesting is the relationship between the river, the old waterfront and the newer towers.",
       "Three hotel positions demonstrate that difference."
@@ -721,13 +673,7 @@
         ],
         "keys": [
           "shanghai-j-hotel-shanghai-tower"
-        ],
-        "photo": {
-          "image": "/img/visits/shanghai-j-hotel-shanghai-tower.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Curved sofas and a chandelier overlooking the city at J Hotel, Shanghai Tower"
-        }
+        ]
       },
       {
         "heading": "Regent: the skyline seen across the water",
@@ -737,16 +683,10 @@
         ],
         "keys": [
           "shanghai-regent-shanghai-on-the-bund"
-        ],
-        "photo": {
-          "image": "/img/visits/shanghai-regent-shanghai-on-the-bund.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Genta looking across the Huangpu River towards the Oriental Pearl Tower at Regent Shanghai on the Bund"
-        }
+        ]
       },
       {
-        "heading": "The Ritz-Carlton: looking back towards the Bund",
+        "heading": "The Ritz-Carlton Shanghai, Pudong: looking back towards the Bund",
         "paragraphs": [
           "A room in Pudong reverses the view. The historic waterfront becomes part of the composition, with the width of the river and a network of roads visible below.",
           "It invites a different understanding of the city, particularly as the lights appear at dusk."
@@ -812,13 +752,7 @@
         ],
         "keys": [
           "singapore-the-ritz-carlton-millenia-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-the-ritz-carlton-millenia-singapore.webp",
-          "alt": "Marina Bay and downtown skyline from a window at The Ritz-Carlton, Millenia Singapore",
-          "width": 629,
-          "height": 750
-        }
+        ]
       },
       {
         "heading": "21 Carpenter for a weekend on foot",
@@ -828,13 +762,7 @@
         ],
         "keys": [
           "singapore-21-carpenter-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-21-carpenter-singapore.webp",
-          "alt": "Warm timber panelling and colourful seating at 21 Carpenter Singapore",
-          "width": 629,
-          "height": 750
-        }
+        ]
       },
       {
         "heading": "Mondrian Singapore Duxton for a night out",
@@ -864,13 +792,7 @@
         ],
         "keys": [
           "singapore-shangri-la-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-shangri-la-singapore.webp",
-          "alt": "Chandelier, classic bed and window seating at Shangri-La Singapore",
-          "width": 629,
-          "height": 750
-        }
+        ]
       },
       {
         "heading": "Mandai Rainforest Resort by Banyan Tree for wildlife days",
@@ -880,13 +802,7 @@
         ],
         "keys": [
           "singapore-mandai-rainforest-resort-by-banyan-tree"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
-          "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore",
-          "width": 629,
-          "height": 750
-        }
+        ]
       },
       {
         "heading": "Raffles Singapore for heritage and city stays",
@@ -896,13 +812,7 @@
         ],
         "keys": [
           "singapore-raffles-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-raffles-singapore.webp",
-          "alt": "Genta on the palm-lined verandah at Raffles Singapore",
-          "width": 1200,
-          "height": 1500
-        }
+        ]
       },
       {
         "heading": "Raffles Sentosa Singapore for private villa stays",
@@ -912,13 +822,7 @@
         ],
         "keys": [
           "singapore-raffles-sentosa-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
-          "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
-          "width": 1400,
-          "height": 1867
-        }
+        ]
       },
       {
         "heading": "Crowne Plaza Changi Airport for a long connection",
@@ -928,13 +832,7 @@
         ],
         "keys": [
           "singapore-crowne-plaza-changi-airport-singapore"
-        ],
-        "photo": {
-          "image": "/img/visits/singapore-crowne-plaza-changi-airport-singapore.webp",
-          "alt": "Geometric facades and planted courtyard at Crowne Plaza Changi Airport Singapore",
-          "width": 629,
-          "height": 750
-        }
+        ]
       }
     ],
     "closing": "The most useful way to choose among these hotels is to decide which aspect of Singapore matters most for your trip: neighbourhood access, heritage, skyline views, resort facilities or onward travel. Each property offers a different starting point.",
@@ -1010,13 +908,7 @@
         ],
         "keys": [
           "bali-mandapa-a-ritz-carlton-reserve"
-        ],
-        "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
-          "width": 1200,
-          "height": 1600
-        }
+        ]
       },
       {
         "heading": "Capella Ubud, for a night under canvas",
@@ -1122,20 +1014,6 @@
         "keys": [
           "bangkok-park-hyatt-bangkok",
           "bangkok-penthouse-grill-bar-park-hyatt-bangkok"
-        ],
-        "photo": {
-          "image": "/img/visits/bangkok-park-hyatt-bangkok.webp",
-          "alt": "A sculptural light fitting above a curved seat at Park Hyatt Bangkok",
-          "width": 720,
-          "height": 900
-        },
-        "extraPhotos": [
-          {
-            "image": "/img/visits/bangkok-penthouse-grill-bar-park-hyatt-bangkok.webp",
-            "width": 629,
-            "height": 750,
-            "alt": "Sculptural chandeliers and live music stage at Penthouse Bar and Grill, Park Hyatt Bangkok"
-          }
         ]
       },
       {
@@ -1181,10 +1059,10 @@
         },
         "extraPhotos": [
           {
-            "image": "/img/visits/bangkok-capella-bangkok.webp",
+            "image": "/img/journal/bangkok-capella-room.webp",
             "width": 1613,
             "height": 2150,
-            "alt": "Chandeliers and cream sofas in the light-filled lobby at Capella Bangkok"
+            "alt": "Genta seated on the bed in a light-filled guestroom at Capella Bangkok"
           }
         ]
       }
@@ -1420,37 +1298,12 @@
     "slug": "where-to-stay-in-tokyo-by-area",
     "city": "Tokyo",
     "title": "Where to stay in Tokyo, neighbourhood by neighbourhood",
-    "description": "Eight hotels in six parts of Tokyo, with a guide to station exits, gallery days, late nights in Shibuya and a particularly lovely walk in Shiodome.",
+    "description": "Fifteen hotels across Tokyo, from Aoyama and Roppongi to Ginza, Shiodome, Marunouchi, Akasaka and Shibuya.",
     "intro": [
       "At Shibuya Station, two friends can both send a message saying ‘I’m outside’ and still be some considerable distance apart. Much depends on which bit of outside they’ve chosen.",
       "I’d start a Tokyo hotel search with the streets I want to walk home along. Once you’ve chosen a neighbourhood, save one more detail on your phone. Which station exit is nearest the front door?"
     ],
     "sections": [
-      {
-        "heading": "Shibuya with friends or for a fortnight",
-        "paragraphs": [
-          "If you’re taking the JR train to Hyatt House Tokyo Shibuya, look for the New South Gate and follow the signs towards Shibuya Sakura Stage. For a longer stay I’d happily settle in here. There’s a washer-dryer in the room and a kitchen for the spoils of a late visit to the supermarket.",
-          "A group of four might have more fun sharing a bunk room at sequence MIYASHITA PARK. Aim for the Hachikō exit on JR or B1 on the Metro. After 11pm the entrance through the park closes, so make a note of the hotel lift at the north end of the complex."
-        ],
-        "keys": [
-          "tokyo-hyatt-house-tokyo-shibuya",
-          "tokyo-sequence-miyashita-park"
-        ],
-        "photo": {
-          "image": "/img/visits/tokyo-hyatt-house-tokyo-shibuya.webp",
-          "alt": "Indoor swimming pool with city views at Hyatt House Tokyo Shibuya",
-          "width": 559,
-          "height": 750
-        },
-        "extraPhotos": [
-          {
-            "image": "/img/visits/tokyo-sequence-miyashita-park.webp",
-            "width": 629,
-            "height": 750,
-            "alt": "Facade of sequence MIYASHITA PARK, Tokyo"
-          }
-        ]
-      },
       {
         "heading": "Aoyama for a morning without a shopping list",
         "paragraphs": [
@@ -1465,20 +1318,24 @@
         "heading": "Roppongi for a particular exhibition",
         "paragraphs": [
           "For the Mori Art Museum, Grand Hyatt Tokyo has the considerable advantage of being part of Roppongi Hills. You can come down from the 53rd floor of Mori Tower, have lunch and disappear to your room for an hour before the cinema.",
-          "Check the exhibition dates before settling on this address. The museum closes between shows."
+          "Check the exhibition dates before settling on this address. The museum closes between shows.",
+          "The Ritz-Carlton, Tokyo offers a different perspective on Roppongi from Tokyo Midtown, high above the surrounding city. Choose Grand Hyatt for the convenience of Roppongi Hills, or The Ritz-Carlton for its high-floor outlook and proximity to Tokyo Midtown."
         ],
         "keys": [
-          "tokyo-grand-hyatt-tokyo"
+          "tokyo-grand-hyatt-tokyo",
+          "tokyo-the-ritz-carlton-tokyo"
         ]
       },
       {
         "heading": "Ginza for the hour before dinner",
         "paragraphs": [
           "At Hyatt Centric Ginza Tokyo, the terrace at NAMIKI667 gives you a good look at Namiki Dori from above. I’d come back here for a drink at the hour when people start to appear in the clothes you’ve spent the afternoon admiring in the windows.",
-          "If you’ve booked several dinners in Ginza, there’s a lot to be said for having a change of shoes close by."
+          "If you’ve booked several dinners in Ginza, there’s a lot to be said for having a change of shoes close by.",
+          "The Tokyo EDITION, Ginza is a smaller-scale alternative, with an intimate boutique-hotel atmosphere close to the neighbourhood’s shopping streets. Compare its location with Hyatt Centric if your evenings are centred on Ginza."
         ],
         "keys": [
-          "tokyo-hyatt-centric-ginza-tokyo"
+          "tokyo-hyatt-centric-ginza-tokyo",
+          "tokyo-the-tokyo-edition-ginza"
         ],
         "photo": {
           "image": "/img/visits/tokyo-hyatt-centric-ginza-tokyo.webp",
@@ -1491,10 +1348,12 @@
         "heading": "Shiodome for bay views and garden walks",
         "paragraphs": [
           "The view from a bay-facing suite at Conrad Tokyo is one of the strongest arguments for staying in Shiodome. Below the window, the bridges and islands of Hama-rikyu Gardens look small enough to trace with a fingertip.",
-          "Go down the following morning. One of those delicate lines turns out to be a bridge of Japanese cypress, 118 metres long. The garden pond takes in seawater with the tide. Look for sea bass on the way across."
+          "Go down the following morning. One of those delicate lines turns out to be a bridge of Japanese cypress, 118 metres long. The garden pond takes in seawater with the tide. Look for sea bass on the way across.",
+          "Park Hotel Tokyo, in the Shiodome Media Tower, is another option near Shiodome Station. Its art-focused rooms make a distinct alternative to Conrad Tokyo’s more expansive luxury-hotel setting."
         ],
         "keys": [
-          "tokyo-conrad-tokyo"
+          "tokyo-conrad-tokyo",
+          "tokyo-park-hotel-tokyo"
         ],
         "photo": {
           "image": "/img/visits/tokyo-conrad-tokyo.webp",
@@ -1519,9 +1378,47 @@
           "width": 600,
           "height": 750
         }
+      },
+      {
+        "heading": "Akasaka and Kioicho for a quieter central luxury base",
+        "paragraphs": [
+          "Akasaka and the neighbouring Kioicho area sit close to central Tokyo’s business districts and residential streets, with a selection of hotels that offer very different experiences. 1 Hotel Tokyo brings a nature-inspired design approach to the Akasaka area, while ANA InterContinental Tokyo offers a sizeable full-service hotel near Tameike-sanno.",
+          "The Prince Gallery Tokyo Kioicho offers a high-rise perspective over the city. Hotel New Otani Tokyo’s EXECUTIVE HOUSE ZEN is a more intimate hotel-within-a-hotel option, with access to the wider property and its celebrated Japanese garden. Compare the immediate station access and whether you would prefer contemporary views or a garden setting."
+        ],
+        "keys": [
+          "tokyo-1-hotel-tokyo",
+          "tokyo-ana-intercontinental-tokyo",
+          "tokyo-the-prince-gallery-tokyo-kioicho",
+          "tokyo-new-otani-tokyo-executive-house-zen"
+        ]
+      },
+      {
+        "heading": "Shibuya with friends or for a fortnight",
+        "paragraphs": [
+          "If you’re taking the JR train to Hyatt House Tokyo Shibuya, look for the New South Gate and follow the signs towards Shibuya Sakura Stage. For a longer stay I’d happily settle in here. There’s a washer-dryer in the room and a kitchen for the spoils of a late visit to the supermarket.",
+          "A group of four might have more fun sharing a bunk room at sequence MIYASHITA PARK. Aim for the Hachikō exit on JR or B1 on the Metro. After 11pm the entrance through the park closes, so make a note of the hotel lift at the north end of the complex."
+        ],
+        "keys": [
+          "tokyo-hyatt-house-tokyo-shibuya",
+          "tokyo-sequence-miyashita-park"
+        ],
+        "photo": {
+          "image": "/img/visits/tokyo-hyatt-house-tokyo-shibuya.webp",
+          "alt": "Indoor swimming pool with city views at Hyatt House Tokyo Shibuya",
+          "width": 559,
+          "height": 750
+        },
+        "extraPhotos": [
+          {
+            "image": "/img/visits/tokyo-sequence-miyashita-park.webp",
+            "width": 629,
+            "height": 750,
+            "alt": "Facade of sequence MIYASHITA PARK, Tokyo"
+          }
+        ]
       }
     ],
-    "closing": "For a week in Tokyo, I’d take the kitchen in Shibuya and keep the same address. By about the third morning, finding your way home without looking at the map is a pleasure in itself.",
+    "closing": "For a short luxury stay, choose the neighbourhood that matches your dinner reservations, walking plans and onward journey. Shibuya’s apartment-style options make more sense for a longer stay or a group of friends. By about the third morning, finding your way home without looking at the map is a pleasure in itself.",
     "sources": [
       {
         "title": "Hyatt House from Shibuya Station",
@@ -1574,6 +1471,34 @@
       {
         "title": "The ochanoma at HOSHINOYA Tokyo",
         "url": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/sp/ochanomalounge_stay/"
+      },
+      {
+        "title": "The Ritz-Carlton, Tokyo · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DH4_MnDpCk5/"
+      },
+      {
+        "title": "The Tokyo EDITION, Ginza · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DIDUWfzpkDE/"
+      },
+      {
+        "title": "Park Hotel Tokyo · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DRSOu2PCZCn/"
+      },
+      {
+        "title": "1 Hotel Tokyo · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdJqk9EH6mi/"
+      },
+      {
+        "title": "ANA InterContinental Tokyo · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DRHyUPOCUtp/"
+      },
+      {
+        "title": "The Prince Gallery Tokyo Kioicho · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CzBPNiYr4zq/"
+      },
+      {
+        "title": "Hotel New Otani Tokyo EXECUTIVE HOUSE ZEN · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DROLot6CctA/"
       }
     ],
     "category": "City guide",
@@ -3075,65 +3000,6 @@
     "width": 1613,
     "height": 2150,
     "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers",
-    "date": "2026-12-27"
-  },
-  {
-    "slug": "edinburgh-weekend-luxury-guide",
-    "city": "Edinburgh",
-    "title": "A Two-Night Edinburgh Weekend",
-    "description": "A compact city itinerary from Princes Street and the Old Town to a quiet evening in a grand hotel.",
-    "intro": [
-      "Edinburgh suits a weekend without a car. The Old and New Towns offer a remarkable concentration of architecture within walking distance, but the steep routes mean it pays to organise the days by neighbourhood."
-    ],
-    "sections": [
-      {
-        "heading": "Day one: arrive and explore the old city",
-        "paragraphs": [
-          "A stay at the Balmoral beside Waverley station makes it straightforward to leave luggage and explore the Royal Mile. Save a little afternoon daylight for Princes Street Gardens and the views towards the castle.",
-          "In the evening, a return to the hotel for dinner or whisky is a practical way to finish without another long walk."
-        ],
-        "keys": [
-          "edinburgh-the-balmoral"
-        ],
-        "photo": {
-          "image": "/img/visits/edinburgh-the-balmoral.webp",
-          "width": 1571,
-          "height": 2150,
-          "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral"
-        }
-      },
-      {
-        "heading": "Day two: the west end and a slower evening",
-        "paragraphs": [
-          "The Caledonian sits at the west end of Princes Street, well positioned for the Georgian streets of the New Town. Walk when the weather is kind and leave time for a meal in the hotel's historic public rooms or a castle-facing suite."
-        ],
-        "keys": [
-          "edinburgh-the-caledonian-edinburgh"
-        ],
-        "photo": {
-          "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
-          "width": 1350,
-          "height": 1800,
-          "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light"
-        }
-      }
-    ],
-    "closing": "Choose one of the two as a base rather than changing hotels unnecessarily. Reserving the right room and one special dinner is enough to anchor the trip.",
-    "sources": [
-      {
-        "title": "The Balmoral · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DgqNMgqiMw-/"
-      },
-      {
-        "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
-      }
-    ],
-    "category": "Itinerary",
-    "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
-    "width": 1350,
-    "height": 1800,
-    "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light",
     "date": "2026-12-27"
   },
   {
