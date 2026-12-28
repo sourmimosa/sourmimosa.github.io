@@ -397,8 +397,9 @@ const storyVideos = new Map()
 function storyImage(key, name) {
  const meta=storyPhotos.get(key)
  if(!meta)return ''
- const [width,height,alt,asset=key]=meta
- return `<img src="img/visits/${asset}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
+ const [width,height,alt,asset=key,caption]=meta
+ const image=`<img src="img/visits/${asset}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
+ return caption?`<figure style="margin:0">${image}<figcaption style="margin:12px auto 0;padding:0 10px 12px;max-width:48ch;font-size:14px;line-height:1.45;text-align:center;opacity:.78">${esc(caption)}</figcaption></figure>`:image
 }
 function storyVideo(key, name){
  const meta=storyVideos.get(key)
