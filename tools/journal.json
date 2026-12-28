@@ -105,7 +105,7 @@
     "alt": "Genta beneath red lanterns and leafy trees in the timber courtyard at Upper House Chengdu",
     "width": 1330,
     "height": 1800,
-    "description": "Four first trips through China, from a long weekend in Shanghai to three weeks via Beijing, Xi’an, Chengdu, Jiuzhaigou and Suzhou. Where I’d stay on each route.",
+    "description": "Four first trips through China, from a long weekend in Shanghai to three weeks via Beijing, Xi’an, Chengdu, Jiuzhaigou, Chongqing and Suzhou. Where I’d stay.",
     "intro": [
       "On day seven of a week in China, I’d be packing my bags in Shanghai. On day seven of a fortnight, I’d be arriving in Chengdu, walking through this courtyard under a canopy of red lanterns.",
       "After going back to China again and again, the question I ask friends planning a first trip is how many mornings they have. Three days can give you one glorious uninterrupted morning. Three weeks can give you the time to go all the way into the mountains of Sichuan and spend a day there doing very little.",
@@ -149,7 +149,7 @@
       },
       {
         "days": 14,
-        "line": "Add Xi’an and Chengdu",
+        "line": "Xi’an, Chengdu and two nights in Chongqing",
         "stages": [
           [
             "Beijing",
@@ -161,18 +161,24 @@
           ],
           [
             "Chengdu",
-            3
+            2
+          ],
+          [
+            "Chongqing",
+            2
           ],
           [
             "Shanghai",
-            4
+            3
           ]
         ],
         "paragraphs": [
           "Days 1 to 4. Keep the Beijing plan above and give the extra day to the Temple of Heaven and a long wander through the hutongs around Shichahai. I like leaving this day loose. It also gives you another chance to fit in the Forbidden City if your dates fall awkwardly.",
           "Days 5 and 6. Take the train to Xi’an and check into The Westin opposite the Big Wild Goose Pagoda. Spend the evening around the pagoda. Set aside the following morning for the Terracotta Warriors at the Emperor Qinshihuang’s Mausoleum Site Museum. Back in town, walk a stretch of the city wall and find a bowl of wide biangbiang noodles.",
-          "Days 7 to 9. Continue by rail to Chengdu. From Upper House Chengdu, Daci Temple makes an easy first outing. Give the next morning to the panda base and the afternoon to a teahouse in People’s Park. On your last full day, leave time for the lanes around Yulin and a hotpot dinner. Take the hotel pool seriously here. I still remember the oval of light reflected in the water.",
-          "Days 10 to 14. I’d fly to Shanghai on day 10. With four nights I’d take a river-facing room at Regent Shanghai on the Bund. Spend a day on each bank, keep one for the neighbourhoods further west and leave the final evening unplanned. A late lunch that turns into an early dinner is exactly what the extra night buys you."
+          "Days 7 and 8. Continue by rail to Chengdu. From Upper House Chengdu, Daci Temple makes an easy first outing. Give the next morning to the panda base and the afternoon to a teahouse in People’s Park. I’d be back in time for a swim. I still remember the oval of light reflected in the pool.",
+          "Day 9. Take a morning high-speed train to Chongqing. I’d check into Regent Chongqing on the north bank of the Jialing and have tea overlooking the river. After dark, head for the pedestrian walkway on Qiansimen Bridge. From there you can see the whole of Hongyadong lit up, storey upon storey, all the way down to the water.",
+          "Day 10. You’ve probably seen the viral clip of a train disappearing into a block of flats. At Liziba, watch one go through from the viewing platform below, then go upstairs and board the next one. Ride Line 2 towards Linjiangmen. The real pleasure of Chongqing is how often you step out at street level and find another street several floors below. Spend the afternoon exploring around Jiefangbei and save the evening for hotpot.",
+          "Days 11 to 14. Fly to Shanghai on day 11 and check into Regent Shanghai on the Bund. Spend the first full day on the west bank, starting around Wukang Road and ending at the river. Cross to Pudong the next day, then come back for one last walk along Suzhou Creek. Leave the final morning for breakfast and the journey home."
         ]
       },
       {
@@ -200,21 +206,26 @@
             1
           ],
           [
+            "Chongqing",
+            2
+          ],
+          [
             "Suzhou",
             2
           ],
           [
             "Shanghai",
-            5
+            3
           ]
         ],
         "paragraphs": [
-          "Days 1 to 9. Follow the two-week route as far as Chengdu. Before leaving for the mountains, ask your hotel to hold the larger case until your return. A small bag makes the station and the drive at the other end much easier.",
+          "Days 1 to 9. Follow the two-week route through day 8. Spend day 9 in Chengdu, lingering over lunch in Yulin. Ask the hotel to hold your larger case until you return from the mountains. A small bag makes the station and the drive at the other end much easier.",
           "Days 10 to 12. Take a morning train to Huanglongjiuzhai and arrange a car or shuttle for the onward journey. The station is still a drive from both the valley and the resorts. Confirm your hotel drop-off before booking. I’d give day 11 to Jiuzhaigou National Park, starting early and leaving the entire day for the lakes, waterfalls and forest paths.",
           "Day 12 is the one I’d protect most fiercely. At Rissai Valley I’d draw the curtains back, take breakfast slowly and spend the afternoon between the villa and the hillside paths. After the scale of Beijing and the pace of Chengdu, you can hear the change in the trip.",
-          "Day 13. Retrace the road and rail journey to Chengdu and stay overnight. The extra night keeps a delayed mountain transfer from swallowing a flight. Go back to the restaurant you were still thinking about on the train.",
-          "Days 14 and 15. Fly to Shanghai, ideally Hongqiao, and allow a generous gap before the onward train to Suzhou. Treat this as a travel day. I’d stay on Jinji Lake at Four Seasons. The next morning, start at the Humble Administrator’s Garden, then follow the canals around Pingjiang Road. Return to the island while there’s still daylight.",
-          "Days 16 to 21. A short train ride brings you back to Shanghai. I’d unpack once at Regent and give the Bund, the streets west of the centre and Pudong a day each. Spend the fourth full day going back to the part of the city you liked best. For me, it would be the stretch where Suzhou Creek meets the Huangpu. Day 21 is for the journey home."
+          "Day 13. Retrace the road and rail journey to Chengdu. Pick up your case, stay overnight and go back to the restaurant you were still thinking about on the train.",
+          "Days 14 and 15. Take the train to Chongqing and spend two nights at Regent Chongqing. Follow the Hongyadong and Liziba plan from days 9 and 10 above. After three nights of mountain views, I’d draw the curtains wide here and watch the boats move between the reflections of the towers.",
+          "Days 16 and 17. Fly from Chongqing to Shanghai, ideally Hongqiao, and allow a generous gap before the onward train to Suzhou. Treat this as a travel day. I’d stay on Jinji Lake at Four Seasons. The next morning, start at the Humble Administrator’s Garden, then follow the canals around Pingjiang Road. Return to the island while there’s still daylight.",
+          "Days 18 to 21. Take the short train ride back to Shanghai. I’d leave my bags at Regent and walk to the point where Suzhou Creek meets the Huangpu. You have two full days to divide between the neighbourhoods around Wukang Road, Yu Garden and the Pudong riverfront. Day 21 is for the journey home."
         ]
       }
     ],
@@ -325,6 +336,27 @@
         ]
       },
       {
+        "heading": "Chongqing · Regent Chongqing",
+        "keys": [
+          "chongqing-regent-chongqing"
+        ],
+        "paragraphs": [
+          "There’s a photograph from my stay here of little cakes on a red stand, a glass teapot and an entire city behind them. That’s the argument for a river-facing room in Jiangbeizui. In daylight you can trace the roads up the opposite hillside. By the time you’ve finished your tea, the bridges have lit up and the view has changed completely. I’d make the table by the window my first reservation in Chongqing."
+        ],
+        "photo": {
+          "image": "/img/journal/chongqing-regent-jialing-at-night.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Blue light along a bridge over the Jialing River with the Chongqing skyline beyond, seen from the River Deck at Regent Chongqing"
+        },
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/p/DFyx8xVyGcM/",
+            "title": "See my original coverage on Instagram"
+          }
+        ]
+      },
+      {
         "heading": "Suzhou · Four Seasons Hotel Suzhou",
         "keys": [
           "suzhou-four-seasons-suzhou"
@@ -367,7 +399,7 @@
         ]
       }
     ],
-    "closing": "If you’re choosing between seven days and fourteen, I’d take fourteen for Chengdu. If you’re choosing between fourteen and twenty-one, I’d take the extra week for that one empty day in the mountains.",
+    "closing": "If you’re choosing between seven days and fourteen, I’d take fourteen for the contrast between a lazy afternoon in a Chengdu teahouse and a night on the river in Chongqing. I’d take the third week for that one empty day in the mountains.",
     "sources": [
       {
         "title": "Train times and tickets at China Railway 12306",
@@ -396,6 +428,18 @@
       {
         "title": "From the railway station to Jiuzhaigou",
         "url": "https://www.travelchinaguide.com/cityguides/sichuan/chengdu-to-jiuzhaigou.htm"
+      },
+      {
+        "title": "Chongqing · Liziba Station",
+        "url": "https://www.ichongqing.info/2026/11/19/liziba-station"
+      },
+      {
+        "title": "Chongqing · Where to see Hongyadong",
+        "url": "https://www.ichongqing.info/2026/11/11/peoples-liberation-monument-jiefangbei-and-hongyadong"
+      },
+      {
+        "title": "Regent Chongqing · Rooms and suites",
+        "url": "https://www.ihg.com/regent/hotels/us/en/chongqing/ckgrh/hoteldetail/rooms-and-suites"
       },
       {
         "title": "Classical gardens of Suzhou · UNESCO",
