@@ -543,7 +543,13 @@
         ],
         "keys": [
           "kyoto-sowaka-ryokan-kyoto"
-        ]
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
+          "alt": "A leather chair framed by shoji screens overlooking the garden at Sowaka in Kyoto",
+          "width": 1800,
+          "height": 1013
+        }
       },
       {
         "heading": "The Hotel Seiryu: a school with a second life",
@@ -581,10 +587,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
-    "width": 1800,
-    "height": 1013,
-    "alt": "A leather chair framed by shoji screens overlooking the garden at Sowaka in Kyoto",
+    "image": "/img/journal/kyoto-sowaka-tatami-lounge.webp",
+    "width": 1209,
+    "height": 2150,
+    "alt": "A low lounge table, timber ceiling and shoji screens inside a guestroom at Sowaka in Kyoto",
     "date": "2026-12-27"
   },
   {
