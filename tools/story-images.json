@@ -89,6 +89,11 @@
   1800,
   "Genta on a shaded terrace looking across the palms at Club Med Bali"
  ],
+ "bali-cross-breakers-bali": [
+  1350,
+  1800,
+  "A white swim-up bar and submerged loungers in the palm-lined pool at Cross Bali Breakers in Jimbaran."
+ ],
  "bali-cuca": [
   629,
   750,
@@ -789,6 +794,11 @@
   1800,
   "The House on Sathorn seen through the glass beside a curving staircase at W Bangkok"
  ],
+ "bangkok-w-lounge-w-bangkok": [
+  1350,
+  1800,
+  "Two cocktails, olives and bar snacks under a table lamp at W Lounge, W Bangkok."
+ ],
  "beijing-conrad-beijing": [
   1440,
   1920,
@@ -839,6 +849,11 @@
   1536,
   2150,
   "Genta at a table beside orange bird panels in Zijin Mansion at Waldorf Astoria Beijing"
+ ],
+ "boracay-henann-palm-beach-resort-boracay": [
+  1473,
+  1800,
+  "White Beach and its coconut palms seen from a breakfast table at Henann Palm Beach Resort, Boracay."
  ],
  "busan-ananti-at-busan-village": [
   629,
@@ -909,6 +924,11 @@
   720,
   900,
   "Four Seasons Chiang Mai, Chiang Mai"
+ ],
+ "chiang-mai-hotel-des-artists": [
+  1350,
+  1800,
+  "The charcoal façade and white-framed balconies of Hotel des Artists Ping Silhouette reflected in the pool, Chiang Mai."
  ],
  "chiang-mai-sala-lanna-chiang-mai": [
   1312,
@@ -1255,6 +1275,11 @@
   750,
   "Crisp chicken wings served on a rectangular platter at Artoz Bar"
  ],
+ "jakarta-asia-restaurant-the-ritz-carlton-jakarta": [
+  1350,
+  1800,
+  "Curved tan leather booths and brass-framed screens in Asia Restaurant at The Ritz-Carlton Jakarta, Mega Kuningan."
+ ],
  "jakarta-atsumaru-izakaya": [
   1200,
   1600,
@@ -1270,6 +1295,11 @@
   824,
   "A serving of the fried chicken ice cream dessert at Bakerzin"
  ],
+ "jakarta-bel-etage-the-st-regis-jakarta": [
+  1350,
+  1800,
+  "Shellfish on crushed ice beside split lobsters at the Saturday brunch buffet at Bel Étage, The St. Regis Jakarta."
+ ],
  "jakarta-blackjack": [
   1350,
   1800,
@@ -1284,6 +1314,11 @@
   1013,
   1800,
   "Genta and two guests seated by the windows at Bouchon, Senopati"
+ ],
+ "jakarta-breman85": [
+  1350,
+  1800,
+  "Four drinks on the table in front of the colourful mural at Breman85, Plaza Indonesia, Jakarta."
  ],
  "jakarta-cafe-kissa": [
   1440,
@@ -1349,6 +1384,11 @@
   629,
   750,
   "Exercise equipment by garden-facing windows at Fairmont Jakarta"
+ ],
+ "jakarta-firstfilled": [
+  1350,
+  1800,
+  "A neon tumbler and the Firstfilled sign above a table at Cilandak Town Square, Jakarta."
  ],
  "jakarta-four-seasons-jakarta": [
   1440,
@@ -1430,10 +1470,20 @@
   750,
   "Illuminated bottle shelves behind the bar at JimBARan Lounge"
  ],
+ "jakarta-jja-the-st-regis-jakarta": [
+  1350,
+  1800,
+  "Oysters on the half shell beside a candle at J.J.A., The St. Regis Jakarta."
+ ],
  "jakarta-joelle": [
   629,
   750,
   "Set tables beside indoor palms at Joëlle Restaurant"
+ ],
+ "jakarta-jon-lou": [
+  1350,
+  1800,
+  "Pizza, pasta, tomato bruschetta and drinks on the table at Jon & Lou in SCBD Park, Jakarta."
  ],
  "jakarta-jw-marriott-jakarta": [
   1440,
@@ -1469,6 +1519,11 @@
   1200,
   1600,
   "Black-and-white xiao long bao in a bamboo steamer at LETEN Jakarta"
+ ],
+ "jakarta-lime-lightbar": [
+  1350,
+  1800,
+  "Four small bites served on a bamboo mat over shells and pebbles at LIME LightBar, Jakarta."
  ],
  "jakarta-liu-li-ayana-midplaza-jakarta": [
   629,
@@ -1626,6 +1681,11 @@
   750,
   "A prawn dish served in a dark bowl at Sea Grain Restaurant and Bar"
  ],
+ "jakarta-seasonal-taste-the-westin-jakarta": [
+  1350,
+  1800,
+  "Tables set beside a geometric screen under amber pendant lamps at Seasonal Tastes, The Westin Jakarta."
+ ],
  "jakarta-semaja-naaga": [
   629,
   750,
@@ -1655,6 +1715,11 @@
   1350,
   1800,
   "Sliced beef and vegetables laid out for shabu-shabu at Shiki Dharmawangsa"
+ ],
+ "jakarta-silo": [
+  1350,
+  1800,
+  "Slices of grilled steak arranged on a wooden board at SILO in Jakarta."
  ],
  "jakarta-skye": [
   1440,
@@ -3533,6 +3598,11 @@
   1800,
   "Genta on a sweeping staircase framed by mirrored panels at W Xi’an"
  ],
+ "xi-an-woobar-w-xi-an": [
+  1350,
+  1800,
+  "A yellow cocktail with a sliced fruit garnish on a W Hotels coaster in the lounge at WOOBAR, W Xi’an."
+ ],
  "xiamen-brasserie-one-waldorf-astoria-xiamen": [
   1200,
   1600,
@@ -3593,6 +3663,11 @@
   1600,
   "A riverside picnic at Garrya Bianti Yogyakarta, with tea and a woven basket beside the greenery"
  ],
+ "yogyakarta-m-club-lounge-yogyakarta-marriott-hotel": [
+  1350,
+  1800,
+  "The M Club logo on the glass entrance at Yogyakarta Marriott Hotel, with purple orchids at reception."
+ ],
  "yogyakarta-refresh-garrya-bianti-yogyakarta": [
   1200,
   1600,
@@ -3602,6 +3677,11 @@
   1440,
   1800,
   "A red-tiled pavilion beside water lilies at the former Sheraton Mustika Yogyakarta"
+ ],
+ "yogyakarta-soiree-lounge-grill-yogyakarta-marriott-hotel": [
+  1350,
+  1800,
+  "Sliced steak served on a golden-rimmed plate at Soirée Lounge & Grill, Yogyakarta Marriott Hotel."
  ],
  "yogyakarta-yogyakarta-kitchen-yogyakarta-marriott-hotel": [
   1200,
