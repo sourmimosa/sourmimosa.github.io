@@ -2237,7 +2237,13 @@
             "url": "https://www.instagram.com/reel/DYHuIdsTVWu/",
             "title": "Watch the original film · Grand Lisboa Palace Resort"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
+          "width": 1573,
+          "height": 2150,
+          "alt": "Genta in the formal gardens of Grand Lisboa Palace Resort Macau, with the hotel towers behind the fountain."
+        }
       }
     ],
     "closing": "These four hotels illustrate the range of the Hotel Edit, rather than ranking the properties by price or number of Keys. The full film contains many more destinations.",
@@ -3354,7 +3360,13 @@
             "url": "https://www.instagram.com/reel/DS1qCj_EfVv/",
             "title": "Watch the original film · Nour Villas Uluwatu"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/bali-nour-pool-garden-original.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "The turquoise private pool and tropical greenery from Nour Villas, Uluwatu"
+        }
       },
       {
         "heading": "The Westin Ubud: an infinity edge against the forest",
@@ -3403,10 +3415,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/bali-nour-villas-uluwatu.webp",
-    "width": 1080,
-    "height": 1440,
-    "alt": "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali",
+    "image": "/img/journal/bali-nour-pool-terrace-afternoon.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Paired loungers and a shaded private pool terrace overlooking the greenery at Nour Villas, Uluwatu",
     "date": "2026-12-27"
   },
   {
@@ -3796,10 +3808,10 @@
           "paris-don-juan-ii"
         ],
         "photo": {
-          "image": "/img/visits/paris-don-juan-ii.webp",
-          "width": 1080,
-          "height": 1440,
-          "alt": "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris"
+          "image": "/img/journal/paris-don-juan-window-table-original.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A set table beside the windows of Don Juan II, with the illuminated Eiffel Tower outside"
         }
       },
       {
@@ -5253,10 +5265,10 @@
           "paris-don-juan-ii"
         ],
         "photo": {
-          "image": "/img/visits/paris-don-juan-ii.webp",
-          "width": 1080,
-          "height": 1440,
-          "alt": "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris"
+          "image": "/img/journal/paris-don-juan-service-original.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A member of the service team presenting wine at Don Juan II, Paris"
         },
         "coverage": [
           {
