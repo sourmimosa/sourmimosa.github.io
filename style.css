@@ -504,11 +504,10 @@ summary:after{flex:none}
 /* Elite Luxury Guide: original cover films and lightweight stills. */
 .edition .book .guide-visual{width:100%;min-width:0}
 .edition .book .guide-kv{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#151610;border:0}
-.guide-cover-link{display:table;margin:12px 0 0;color:var(--ink);font:14px/1.5 DM,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
 .edition .book .guide-volume{margin-top:22px;padding:14px 0;border-bottom:1px solid var(--rule)}
 .edition .book .guide-volume summary{font:15px/1.5 DM,Arial,sans-serif;cursor:pointer;gap:10px}
 .edition .book .guide-volume[open] .guide-visual{margin-top:15px}
-@media(max-width:700px){.edition .book .guide-kv{width:100%;max-height:none}.edition .book .guide-cover-link{margin-bottom:8px}}
+@media(max-width:700px){.edition .book .guide-kv{width:100%;max-height:none}}
 
 /* Guide artwork must display the entire 4:5 composition, not crop the embedded title.
    Explicit image heights override the HTML intrinsic height on every screen size. */
@@ -520,8 +519,3 @@ a.issue:hover figure img,a.issue:focus-visible figure img{transform:none}
 .issues .issue h3{line-height:1.12;overflow-wrap:anywhere}
 @media(min-width:1360px){.intro .issues{grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 1.6vw}}
 @media(max-width:700px){.issues{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
-
-/* Keep the full film opt-in, separate from the short muted preview. */
-.edition .guide-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;margin-top:13px}
-.edition .book .guide-actions .guide-cover-link{display:inline-block;margin:0;padding:3px 0 6px;line-height:1.45}
-.edition .guide-actions a:hover,.edition .guide-actions a:focus-visible{color:#77502f}

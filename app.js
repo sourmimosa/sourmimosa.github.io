@@ -102,7 +102,7 @@ function guideImage(e,thumb=false){
 function guideVisual(e){
  const slug=guideMedia[e.title],poster=guidePoster(e)
  if(!slug)return guideImage(e)
- return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster.slice(1)}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video><div class="guide-actions"><a class="guide-cover-link" href="img/elite-hd/${slug}-full.mp4" target="_blank" rel="noopener">Watch full video in HD</a><a class="guide-cover-link" href="${poster.slice(1)}" target="_blank" rel="noopener">View HD cover</a></div></div>`
+ return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster.slice(1)}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video></div>`
 }
 const allGuideTitles=()=>[...new Set([...highlights,...editions.map(e=>e.title)])]
 function covers(titles){
