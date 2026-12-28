@@ -177,12 +177,12 @@
         "keys": [
           "paris-comice"
         ],
-        "photo": {
-          "image": "/img/visits/paris-comice.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DhM6o3ASvW_/",
+            "title": "Watch the original film · Comice"
+          }
+        ]
       },
       {
         "heading": "Il Carpaccio: Italian cooking in a Parisian setting",
@@ -333,12 +333,12 @@
         "keys": [
           "tokyo-the-tokyo-edition-ginza"
         ],
-        "photo": {
-          "image": "/img/journal/tokyo-edition-ginza.webp",
-          "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
-          "width": 1400,
-          "height": 1884
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DIDthHMJamg/",
+            "title": "Watch the original film · The Tokyo EDITION, Ginza"
+          }
+        ]
       },
       {
         "heading": "Toranomon, for a different perspective",
@@ -1266,12 +1266,12 @@
         "keys": [
           "bangkok-four-seasons-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-four-seasons-bangkok.webp",
-          "alt": "The sculptural ceiling above reception at Four Seasons Bangkok",
-          "width": 1200,
-          "height": 1600
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DTz3fF4gYs-/",
+            "title": "Watch the original film · Four Seasons Bangkok"
+          }
+        ]
       }
     ],
     "closing": "The one thing I’d keep out of the schedule is an early breakfast appointment the next day. You’ve chosen the room for the balcony. Take your coffee out there and let the boats set the pace.",
@@ -1551,12 +1551,12 @@
         "keys": [
           "hong-kong-ando"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-ando.webp",
-          "alt": "Finishing two plates at Andō in Hong Kong",
-          "width": 720,
-          "height": 900
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYUPR5MJ0RJ/",
+            "title": "Watch the original film · ando"
+          }
+        ]
       },
       {
         "heading": "TATE: the art of the ingredient",
@@ -1568,12 +1568,12 @@
         "keys": [
           "hong-kong-tate-dining-room"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-tate-dining-room.webp",
-          "alt": "Delicate sweets arranged on a green tray at TATE in Hong Kong",
-          "width": 720,
-          "height": 900
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYYemLJpqD6/",
+            "title": "Watch the original film · TATE"
+          }
+        ]
       },
       {
         "heading": "Amber: contemporary French cuisine reimagined",
@@ -1585,12 +1585,12 @@
         "keys": [
           "hong-kong-amber-the-landmark-mandarin-oriental"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
-          "alt": "A dark, round dish with a glint of gold at Amber, The Landmark Mandarin Oriental, Hong Kong",
-          "width": 720,
-          "height": 900
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DJLIu6ThMVA/",
+            "title": "Watch the original film · Amber - The Landmark, Mandarin Oriental"
+          }
+        ]
       }
     ],
     "closing": "For Cantonese lunch with a view, start at Man Wah. For a tasting menu with a deeply personal culinary vocabulary, choose Andō; for an ingredient-led exploration of form and flavour, TATE; and for an ambitious reinterpretation of contemporary French cooking, Amber. Each offers a distinct reason to explore Hong Kong’s dining scene.",
@@ -1960,10 +1960,10 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/visits/hong-kong-mandarin-oriental-hong-kong.webp",
-    "width": 1571,
+    "image": "/img/journal/mandarin-oriental-hong-kong-renovated-room.webp",
+    "width": 1588,
     "height": 2150,
-    "alt": "Genta seated by the window at Mandarin Oriental, Hong Kong, overlooking Victoria Harbour",
+    "alt": "Genta in a bathrobe in the soft green bedroom at Mandarin Oriental, Hong Kong",
     "date": "2026-12-27"
   },
   {
@@ -1984,12 +1984,12 @@
         "keys": [
           "bali-four-seasons-bali-at-jimbaran-bay"
         ],
-        "photo": {
-          "image": "/img/visits/bali-four-seasons-bali-at-jimbaran-bay.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Sunset over Jimbaran Bay seen during the Four Seasons Bali visit"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DahQR1fSy5c/",
+            "title": "Watch the original film · Four Seasons Bali at Jimbaran Bay"
+          }
+        ]
       },
       {
         "heading": "Raffles: the pleasures of a secluded villa",
@@ -2000,12 +2000,12 @@
         "keys": [
           "bali-raffles-bali"
         ],
-        "photo": {
-          "image": "/img/bali.webp",
-          "width": 720,
-          "height": 1280,
-          "alt": "The villa pool at Raffles Bali looking towards the ocean at sunset"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CzwV6G4hheF/",
+            "title": "Watch the original film · Raffles Bali"
+          }
+        ]
       }
     ],
     "closing": "Both reward a slower itinerary. Decide whether the beach or the privacy of your own villa will be at the heart of it.",
@@ -2080,10 +2080,10 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/visits/oxford-old-parsonage-hotel-36-st-giles.webp",
-    "width": 1603,
+    "image": "/img/journal/oxford-radcliffe-camera-view.webp",
+    "width": 1612,
     "height": 2150,
-    "alt": "The bed, sitting area and artwork in Apartment 1 at 36 St Giles, Oxford",
+    "alt": "Genta looking across to the Radcliffe Camera and Oxford’s historic skyline",
     "date": "2026-12-27"
   },
   {
@@ -2104,12 +2104,12 @@
         "keys": [
           "bangkok-the-ritz-carlton-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-the-ritz-carlton-bangkok.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "The Ritz-Carlton, Bangkok, Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLUKPA-JzXz/",
+            "title": "Watch the original film · The Ritz-Carlton, Bangkok"
+          }
+        ]
       },
       {
         "heading": "Dusit Thani: views and a familiar Bangkok address",
@@ -2119,12 +2119,12 @@
         "keys": [
           "bangkok-dusit-thani-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Dusit Thani Bangkok, Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLaZWKFJdNJ/",
+            "title": "Watch the original film · Dusit Thani Bangkok"
+          }
+        ]
       },
       {
         "heading": "Andaz: a contemporary One Bangkok base",
@@ -2135,12 +2135,12 @@
         "keys": [
           "bangkok-andaz-one-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-andaz-one-bangkok.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Andaz One Bangkok, Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dd_4YKoo-4N/",
+            "title": "Watch the original film · Andaz One Bangkok"
+          }
+        ]
       }
     ],
     "closing": "Whichever you choose, reserve a confirmed park-facing category if the view is central to your plans.",
@@ -2159,70 +2159,88 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/visits/bangkok-the-ritz-carlton-bangkok.webp",
-    "width": 720,
-    "height": 900,
-    "alt": "The Ritz-Carlton, Bangkok, Bangkok",
+    "image": "/img/covers/bangkok.jpg",
+    "width": 1536,
+    "height": 2048,
+    "alt": "Genta in a bathtub overlooking Lumphini Park and Bangkok skyline at The Ritz-Carlton, Bangkok",
     "date": "2026-12-27"
   },
   {
     "slug": "michelin-keys-2026-behind-the-hotel-edit",
     "city": "Across destinations",
     "title": "The Hotel Edit: A Year of MICHELIN Key Hotels",
-    "description": "A closer look at the idea behind Sourmimosa’s 2026 Hotel Edit, through three very different hotel experiences.",
+    "description": "Four distinctive hotels from the 2026 Hotel Edit: futuristic architecture, restored heritage, railway romance and palace-inspired gardens.",
     "intro": [
-      "The Hotel Edit was assembled from the year's hotel photography and films. Beyond the distinctions in the credits, the collection is an invitation to consider how a place makes travellers feel.",
-      "Three examples from the film illustrate the contrast."
+      "A MICHELIN Key is one way of recognising an exceptional hotel, but it is the individual character of a stay that makes it worth remembering. The 2026 Hotel Edit contains many different interpretations of luxury, not simply a collection of the most decorated properties.",
+      "These four addresses from the original film tell unusually different stories: futuristic engineering, restored heritage, the romance of rail travel, and palace-inspired architecture and gardens."
     ],
     "sections": [
       {
-        "heading": "An interior with a point of view",
+        "heading": "Morpheus Macau: architecture as an experience",
         "paragraphs": [
-          "The Siam's shaded pool and palm-filled atrium make the owner’s collection and bold architectural framing central to the experience. It is the sort of hotel whose circulation is worth exploring slowly, because each turn reveals a different relationship between objects, plants and daylight."
+          "Zaha Hadid Architects gave Morpheus a striking identity well beyond the familiar casino-resort setting. The steel framework wraps around dramatic apertures in the building, while the towering atrium lets the visitor experience the architecture from within. The hotel is as much an exploration of form and movement as it is an address in Cotai.",
+          "Take time to explore the public interiors and look at how the sculptural exterior changes from different vantage points. The engineering is part of the experience, not merely the backdrop."
         ],
         "keys": [
-          "bangkok-the-siam"
+          "macau-morpheus-city-of-dreams"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-the-siam.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYKX2vWJMX_/",
+            "title": "Watch the original film · Morpheus - City of Dreams"
+          }
+        ]
       },
       {
-        "heading": "A stay shaped by its landscape",
+        "heading": "Amanyangyun: a landscape with a past",
         "paragraphs": [
-          "Mandapa builds the experience around the Ayung River valley. Details of rice terraces in the rooms echo the landscape outside.",
-          "The outdoor areas are not a decorative backdrop; they provide the reason to reserve time at the resort rather than treating it simply as a base."
+          "On the outskirts of Shanghai, historic Ming and Qing-era homes and mature camphor trees rescued from a region facing inundation give Amanyangyun an uncommon sense of continuity. Contemporary interiors sit alongside restored buildings, making this a particularly rewarding choice for travellers interested in architecture, craft and cultural heritage.",
+          "Give the gardens and courtyards as much time as the accommodation. Here, the relationship to history is an important reason to choose the resort."
         ],
         "keys": [
-          "bali-mandapa-a-ritz-carlton-reserve"
+          "shanghai-amanyangyun"
         ],
-        "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dcbfpewylmj/",
+            "title": "Watch the original film · Amanyangyun"
+          }
+        ]
       },
       {
-        "heading": "A city landmark with a sense of history",
+        "heading": "InterContinental Khao Yai: a hotel built around the romance of rail travel",
         "paragraphs": [
-          "In London, a grand red-brick exterior and a quieter position beside Hyde Park provide a contrast to the contemporary environments elsewhere in the film. The public rooms show another kind of luxury, built around ceremony and a recognisable neighbourhood."
+          "Bill Bensley’s railway-inspired resort takes a playful approach to hospitality. Heritage railway carriages were repurposed into accommodation, creating a sense of travelling somewhere without necessarily leaving the grounds.",
+          "For travellers who enjoy design with a narrative, the distinctive room and carriage categories make this a particularly interesting hotel to research before booking."
         ],
         "keys": [
-          "london-mandarin-oriental-hyde-park-london"
+          "khao-yai-intercontinental-khao-yai-resort"
         ],
-        "photo": {
-          "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
-          "width": 1080,
-          "height": 1000,
-          "alt": "Red brick façade of Mandarin Oriental Hyde Park, London"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLxVBj1JAEL/",
+            "title": "Watch the original film · InterContinental Khao Yai Resort"
+          }
+        ]
+      },
+      {
+        "heading": "Grand Lisboa Palace: a resort built around its own imagined palace",
+        "paragraphs": [
+          "The Grand Lisboa Palace takes a different architectural direction in Cotai. Its formal gardens, symmetrical design and European-inspired façades set it apart from the futuristic silhouettes of neighbouring resorts. The architecture is one reason to experience the property beyond its entertainment floors.",
+          "Spend time looking at the garden-facing buildings from the outdoor spaces, where the scale of the design becomes especially clear."
+        ],
+        "keys": [
+          "macau-grand-lisboa-palace-resort"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYHuIdsTVWu/",
+            "title": "Watch the original film · Grand Lisboa Palace Resort"
+          }
+        ]
       }
     ],
-    "closing": "Explore the full Hotel Edit film directory for all the properties represented in the 2026 cut, rather than reading these three examples as a ranking.",
+    "closing": "These four hotels illustrate the range of the Hotel Edit, rather than ranking the properties by price or number of Keys. The full film contains many more destinations.",
     "sources": [
       {
         "title": "The Hotel Edit 2026 · Original film",
@@ -2233,23 +2251,39 @@
         "url": "https://www.sourmimosa.com/films/2026-hotels/"
       },
       {
-        "title": "The Siam · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
+        "title": "Morpheus - City of Dreams · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DYKWblsCWZI/"
       },
       {
-        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+        "title": "Amanyangyun · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DcbfODjH9Fv/"
       },
       {
-        "title": "Mandarin Oriental Hyde Park, London · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DeR9tbTiJYB/"
+        "title": "InterContinental Khao Yai Resort · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DLxUgCspdyb/"
+      },
+      {
+        "title": "Morpheus · Architecture and hotel information",
+        "url": "https://www.cityofdreamsmacau.com/en/hotels/morpheus"
+      },
+      {
+        "title": "Amanyangyun · History of the camphor trees and historic houses",
+        "url": "https://www.aman.com/resorts/amanyangyun/experiences/king-camphor-tree"
+      },
+      {
+        "title": "InterContinental Khao Yai · Railway-inspired accommodation",
+        "url": "https://www.ihg.com/intercontinental/hotels/gb/en/khao-yai/bkksw/hoteldetail"
+      },
+      {
+        "url": "https://www.instagram.com/p/DYHtfxXHwI2/",
+        "title": "Grand Lisboa Palace Resort · Original Sourmimosa coverage"
       }
     ],
     "category": "Films",
-    "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-    "width": 1200,
-    "height": 1600,
-    "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
+    "image": "/img/journal/glp-pool-and-palace-facade.webp",
+    "width": 1614,
+    "height": 2150,
+    "alt": "The palace-inspired hotel façade rises behind the outdoor pool at Grand Lisboa Palace, Macau",
     "date": "2026-12-27"
   },
   {
@@ -2270,11 +2304,17 @@
           "london-helene-darroze-at-the-connaught"
         ],
         "photo": {
-          "image": "/img/visits/london-helene-darroze-at-the-connaught.webp",
+          "image": "/img/journal/london-helene-darroze-course.webp",
           "width": 1600,
           "height": 2133,
-          "alt": "Genta with the kitchen team at Hélène Darroze at The Connaught, London"
-        }
+          "alt": "A carefully presented course at Hélène Darroze at The Connaught"
+        },
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DeXgZh0Ie40/",
+            "title": "Watch the original film · Hélène Darroze at The Connaught"
+          }
+        ]
       },
       {
         "heading": "Hong Kong: precision and texture",
@@ -2285,12 +2325,12 @@
         "keys": [
           "hong-kong-amber-the-landmark-mandarin-oriental"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Amber - The Landmark, Mandarin Oriental, Hong Kong"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DJLIu6ThMVA/",
+            "title": "Watch the original film · Amber - The Landmark, Mandarin Oriental"
+          }
+        ]
       },
       {
         "heading": "Paris: an elaborate setting, exacting food",
@@ -2302,11 +2342,17 @@
           "paris-le-clarence"
         ],
         "photo": {
-          "image": "/img/visits/paris-le-clarence.webp",
+          "image": "/img/journal/paris-le-clarence-chef-visit.webp",
           "width": 1613,
           "height": 2150,
-          "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris"
-        }
+          "alt": "Genta with the chef and dining companion in the kitchen at Le Clarence, Paris"
+        },
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DhKcAfZSx1P/",
+            "title": "Watch the original film · Le Clarence"
+          }
+        ]
       }
     ],
     "closing": "Visit the full Dining Edit directory to explore the restaurants in the film. Distinctions and menus reflect their applicable editions and may change.",
@@ -2343,9 +2389,9 @@
     "slug": "kyoto-michelin-key-hotels-design",
     "city": "Kyoto",
     "title": "Three MICHELIN Key Hotels for a Kyoto Stay",
-    "description": "A thoughtful comparison of HOTEL THE MITSUI, Capella Kyoto and The Ritz-Carlton, each shaped by its local setting.",
+    "description": "Three distinct Kyoto hotels: HOTEL THE MITSUI, Banyan Tree Higashiyama and The Ritz-Carlton, each shaped by its setting.",
     "intro": [
-      "Kyoto offers a number of MICHELIN Key hotels, from new interpretations of the city's townhouse tradition to properties built around historic gardens and river views. Three very different addresses in the archive make a useful starting point."
+      "Kyoto offers a number of MICHELIN Key hotels, including addresses designed around historic gardens, hilltop city views and the Kamo River. These three hotels in the archive offer quite different ways to experience the city."
     ],
     "sections": [
       {
@@ -2357,28 +2403,28 @@
         "keys": [
           "kyoto-hotel-the-mitsui"
         ],
-        "photo": {
-          "image": "/img/visits/kyoto-hotel-the-mitsui.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "The illuminated courtyard garden at HOTEL THE MITSUI KYOTO"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C-IsC5NSORU/",
+            "title": "Watch the original film · HOTEL THE MITSUI"
+          }
+        ]
       },
       {
-        "heading": "Capella Kyoto: a modern interpretation of the neighbourhood",
+        "heading": "Banyan Tree Higashiyama: a hilltop retreat",
         "paragraphs": [
-          "The hotel draws on the architectural language of Miyagawa-cho, using a courtyard, timber and stone to create an intimate sequence of spaces. Its position near Kennin-ji and the theatre makes the surrounding streets an important part of the stay.",
-          "Ask about the specific room layout if a private bath is a priority."
+          "Above Kyoto’s Higashiyama district, this contemporary Japanese retreat sits close to Kiyomizu-dera, with bamboo and natural hot-spring bathing part of the setting. Its elevated position offers a very different relationship with the city from the riverfront or castle districts.",
+          "Check the specific room outlook and onsen facilities before booking, especially if the historic cityscape is an important part of the stay."
         ],
         "keys": [
-          "kyoto-capella-kyoto"
+          "kyoto-banyan-tree-higashiyama-kyoto"
         ],
-        "photo": {
-          "image": "/img/visits/kyoto-capella-kyoto.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Genta in a timber-framed interior at Capella Kyoto"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DdVWV-ky7T5/",
+            "title": "Watch the original film · Banyan Tree Higashiyama Kyoto"
+          }
+        ]
       },
       {
         "heading": "The Ritz-Carlton: a life beside the Kamo River",
@@ -2389,12 +2435,12 @@
         "keys": [
           "kyoto-the-ritz-carlton-kyoto"
         ],
-        "photo": {
-          "image": "/img/visits/kyoto-the-ritz-carlton-kyoto.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "The facade and Japanese garden at The Ritz-Carlton, Kyoto"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DHHDdvXTBrU/",
+            "title": "Watch the original film · The Ritz-Carlton, Kyoto"
+          }
+        ]
       }
     ],
     "closing": "Choose a hotel according to the part of Kyoto you want to return to, and check the current guide and room details before booking.",
@@ -2404,19 +2450,23 @@
         "url": "https://www.instagram.com/p/Cn9ygsNheNC/"
       },
       {
-        "title": "Capella Kyoto · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DdSqQNuHw9x/"
+        "title": "Banyan Tree Higashiyama Kyoto · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdURioVH7Tj/"
       },
       {
         "title": "The Ritz-Carlton, Kyoto · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/DHF_JK0psCN/"
+      },
+      {
+        "title": "Banyan Tree Higashiyama Kyoto · Official hotel overview",
+        "url": "https://www.banyantree.com/japan/kyoto"
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/kyoto-the-ritz-carlton-kyoto.webp",
-    "width": 960,
-    "height": 1200,
-    "alt": "The facade and Japanese garden at The Ritz-Carlton, Kyoto",
+    "image": "/img/visits/kyoto-hotel-the-mitsui.webp",
+    "width": 720,
+    "height": 900,
+    "alt": "The illuminated courtyard garden at HOTEL THE MITSUI KYOTO",
     "date": "2026-12-27"
   },
   {
@@ -2437,12 +2487,12 @@
         "keys": [
           "bangkok-potong"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-potong.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "A delicately presented course at POTONG, Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DAT1VF-h8YR/",
+            "title": "Watch the original film · POTONG"
+          }
+        ]
       },
       {
         "heading": "Nawa: Thai cooking reconsidered",
@@ -2453,12 +2503,12 @@
         "keys": [
           "bangkok-nawa"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-nawa.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "A dish in dark ceramic at Nawa Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DAjLDCfy-5T/",
+            "title": "Watch the original film · Nawa"
+          }
+        ]
       },
       {
         "heading": "Maison Dunand: the Alps in Sathorn",
@@ -2517,12 +2567,12 @@
         "keys": [
           "taipei-circum"
         ],
-        "photo": {
-          "image": "/img/visits/taipei-circum.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "A small bowl garnished with chopped herbs at Circum in Taipei"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DCB9sWdSKHu/",
+            "title": "Watch the original film · Circum-"
+          }
+        ]
       },
       {
         "heading": "Chuan Ya: Chinese cooking with an elegant setting",
@@ -2533,12 +2583,12 @@
         "keys": [
           "taipei-chuan-ya"
         ],
-        "photo": {
-          "image": "/img/visits/taipei-chuan-ya.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Window-side tables under a mirrored ceiling at Chuan Ya in Taipei"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DNGVwwmJfAt/",
+            "title": "Watch the original film · Chuan Ya"
+          }
+        ]
       }
     ],
     "closing": "Book both only if time permits. Meals will be more memorable when you have time to appreciate what is different between them.",
@@ -2577,12 +2627,12 @@
         "keys": [
           "hong-kong-amber-the-landmark-mandarin-oriental"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-amber-the-landmark-mandarin-oriental.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Amber - The Landmark, Mandarin Oriental, Hong Kong"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DJLIu6ThMVA/",
+            "title": "Watch the original film · Amber - The Landmark, Mandarin Oriental"
+          }
+        ]
       },
       {
         "heading": "Mi Xun: the vegetarian table and Sichuan tradition",
@@ -2593,12 +2643,12 @@
         "keys": [
           "chengdu-mi-xun-teahouse-the-upper-house-chengdu"
         ],
-        "photo": {
-          "image": "/img/visits/chengdu-mi-xun-teahouse-the-upper-house-chengdu.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Red lanterns and outdoor tables at Mi Xun Teahouse, Chengdu"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DZzPm_XShsZ/",
+            "title": "Watch the original film · Mi Xun Teahouse - The Upper House Chengdu"
+          }
+        ]
       }
     ],
     "closing": "Treat the Green Star as an invitation to ask better questions about ingredients and practices, rather than as a guarantee that the two experiences will taste alike.",
@@ -2636,12 +2686,12 @@
         "keys": [
           "hong-kong-k11-artus"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-k11-artus.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Genta in the living area of a K11 ARTUS residence"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYNEIu4JWpR/",
+            "title": "Watch the original film · K11 Artus"
+          }
+        ]
       },
       {
         "heading": "Kowloon Shangri-La: the classic waterfront outlook",
@@ -2651,12 +2701,12 @@
         "keys": [
           "hong-kong-kowloon-shangri-la-hong-kong"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-kowloon-shangri-la-hong-kong.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Guest room overlooking Victoria Harbour at Kowloon Shangri-La"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DJCav9fzKvo/",
+            "title": "Watch the original film · Kowloon Shangri-La, Hong Kong"
+          }
+        ]
       },
       {
         "heading": "Mondrian: a more contemporary framing",
@@ -2666,12 +2716,12 @@
         "keys": [
           "hong-kong-mondrian-hong-kong"
         ],
-        "photo": {
-          "image": "/img/visits/hong-kong-mondrian-hong-kong.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Seating by the harbour-facing window at Mondrian Hong Kong"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DJRSCI4JBA9/",
+            "title": "Watch the original film · Mondrian Hong Kong"
+          }
+        ]
       }
     ],
     "closing": "All three require checking the view category. A harbour named in the hotel description is not necessarily the view from every room.",
@@ -2713,12 +2763,12 @@
         "keys": [
           "jakarta-four-seasons-jakarta"
         ],
-        "photo": {
-          "image": "/img/visits/jakarta-four-seasons-jakarta.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "A richly coloured interior at Four Seasons Hotel Jakarta"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C7kI6R6BRT2/",
+            "title": "Watch the original film · Four Seasons Jakarta"
+          }
+        ]
       },
       {
         "heading": "The St. Regis: a more ceremonial city weekend",
@@ -2729,12 +2779,12 @@
         "keys": [
           "jakarta-the-st-regis-jakarta"
         ],
-        "photo": {
-          "image": "/img/visits/jakarta-the-st-regis-jakarta.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "The illuminated interior of The St. Regis Jakarta"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C8AHzG-yBh6/",
+            "title": "Watch the original film · The St. Regis Jakarta"
+          }
+        ]
       },
       {
         "heading": "The Langham: a skyline address in SCBD",
@@ -2744,12 +2794,12 @@
         "keys": [
           "jakarta-the-langham-jakarta"
         ],
-        "photo": {
-          "image": "/img/visits/jakarta-the-langham-jakarta.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "The tower and planted grounds at The Langham, Jakarta"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CdJGcAdBU1K/",
+            "title": "Watch the original film · The Langham, Jakarta"
+          }
+        ]
       }
     ],
     "closing": "Make the reservation around your preferred room and the parts of the hotel you actually want to use.",
@@ -2791,12 +2841,12 @@
         "keys": [
           "macau-mandarin-oriental-macau"
         ],
-        "photo": {
-          "image": "/img/visits/macau-mandarin-oriental-macau.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "A painted gold folding fan in the guest room at Mandarin Oriental, Macau"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DKXD4IqJDK5/",
+            "title": "Watch the original film · Mandarin Oriental, Macau"
+          }
+        ]
       },
       {
         "heading": "Grand Lisboa Palace: a resort built around spectacle and gardens",
@@ -2807,10 +2857,10 @@
           "macau-grand-lisboa-palace-resort"
         ],
         "photo": {
-          "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
-          "width": 1573,
+          "image": "/img/journal/glp-garden-view-from-room.webp",
+          "width": 1593,
           "height": 2150,
-          "alt": "Formal gardens and the palace-inspired buildings at Grand Lisboa Palace, Macau"
+          "alt": "View over the formal gardens and palace-inspired resort buildings from a guest room at Grand Lisboa Palace, Macau"
         }
       },
       {
@@ -2821,12 +2871,12 @@
         "keys": [
           "macau-banyan-tree-macau"
         ],
-        "photo": {
-          "image": "/img/visits/macau-banyan-tree-macau.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "The pool terrace and exterior of Banyan Tree Macau"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DKIvp_9TkVt/",
+            "title": "Watch the original film · Banyan Tree Macau"
+          }
+        ]
       }
     ],
     "closing": "Spend some time in the historic city as well as Cotai, and choose a hotel that makes the time between excursions feel like part of the holiday.",
@@ -2855,9 +2905,9 @@
     "slug": "singapore-beyond-marina-bay",
     "city": "Singapore",
     "title": "Three Singapore Stays Beyond Marina Bay",
-    "description": "A former remittance house, a rainforest resort and a private Sentosa villa show three alternative versions of Singapore.",
+    "description": "A former remittance house, a rainforest resort and the lively waterfront of Sentosa Cove offer three alternative versions of Singapore.",
     "intro": [
-      "The familiar Marina Bay skyline is only one route through Singapore. These three places demonstrate what changes when the hotel is chosen around heritage, nature or a slower island holiday instead."
+      "The familiar Marina Bay skyline is only one route through Singapore. These three addresses demonstrate what changes when the hotel is chosen around heritage, nature or a marina-side island holiday instead."
     ],
     "sections": [
       {
@@ -2868,12 +2918,12 @@
         "keys": [
           "singapore-21-carpenter-singapore"
         ],
-        "photo": {
-          "image": "/img/visits/singapore-21-carpenter-singapore.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Warm timber panelling and colourful seating at 21 Carpenter Singapore"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C_LmElfyII6/",
+            "title": "Watch the original film · 21 Carpenter Singapore"
+          }
+        ]
       },
       {
         "heading": "Mandai: a quieter morning among trees",
@@ -2884,28 +2934,28 @@
         "keys": [
           "singapore-mandai-rainforest-resort-by-banyan-tree"
         ],
-        "photo": {
-          "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLC0J8xJbGq/",
+            "title": "Watch the original film · Mandai Rainforest Resort by Banyan Tree"
+          }
+        ]
       },
       {
-        "heading": "Raffles Sentosa: the villa as a retreat",
+        "heading": "W Singapore: the energy of Sentosa Cove",
         "paragraphs": [
-          "A garden and private pool turn the island into a holiday of its own. The woodland setting is very different from staying in a tower downtown.",
-          "Keep one morning unplanned so the surroundings, rather than a list of attractions, set the pace."
+          "In Sentosa Cove, the pace of the city changes around the marina. W Singapore offers a colourful contemporary take on a resort stay, with a large outdoor pool at the centre of its social life.",
+          "Leave a few hours for the waterfront and the pool, instead of treating the island simply as a base for visiting central Singapore."
         ],
         "keys": [
-          "singapore-raffles-sentosa-singapore"
+          "singapore-w-singapore-sentosa-cove"
         ],
-        "photo": {
-          "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
-          "width": 1400,
-          "height": 1867,
-          "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Co094HmOMB_/",
+            "title": "Watch the original film · W Singapore - Sentosa Cove"
+          }
+        ]
       }
     ],
     "closing": "Return to Marina Bay when you want to see the skyline, but do not let it determine every hotel decision.",
@@ -2919,15 +2969,19 @@
         "url": "https://www.instagram.com/p/DK_6Vtppslz/"
       },
       {
-        "title": "Raffles Sentosa Singapore · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DaGYx68n0y0/"
+        "title": "W Singapore - Sentosa Cove · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CyiMhKErGkB/"
+      },
+      {
+        "title": "W Singapore, Sentosa Cove · Pool and resort experiences",
+        "url": "https://www.marriott.com/en-us/hotels/sinwh-w-singapore-sentosa-cove/experiences/"
       }
     ],
     "category": "City guide",
-    "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
-    "width": 1400,
-    "height": 1867,
-    "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
+    "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore",
     "date": "2026-12-27"
   },
   {
@@ -2947,12 +3001,12 @@
         "keys": [
           "bangkok-the-siam"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-the-siam.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DT8U7TlAWuS/",
+            "title": "Watch the original film · The Siam"
+          }
+        ]
       },
       {
         "heading": "Spend an afternoon on the southern riverfront",
@@ -2963,12 +3017,12 @@
         "keys": [
           "bangkok-four-seasons-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-four-seasons-bangkok.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "The bronze wall and suspended sculpture above reception at Four Seasons Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DTz3fF4gYs-/",
+            "title": "Watch the original film · Four Seasons Bangkok"
+          }
+        ]
       },
       {
         "heading": "Reserve time for the view itself",
@@ -2978,12 +3032,12 @@
         "keys": [
           "bangkok-capella-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-capella-bangkok.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dd8e8qGICHs/",
+            "title": "Watch the original film · Capella Bangkok"
+          }
+        ]
       }
     ],
     "closing": "Book boats, dining and access in advance where necessary, and keep enough space in the itinerary for Bangkok's traffic, weather and the changing river.",
@@ -3012,11 +3066,27 @@
     "slug": "kuala-lumpur-petronas-twin-towers-hotels",
     "city": "Kuala Lumpur",
     "title": "Three Hotels for a Petronas Twin Towers View",
-    "description": "Grand Hyatt, Traders and Four Seasons put the towers and KLCC Park into very different relationships with the room.",
+    "description": "W Kuala Lumpur, Grand Hyatt and Traders reveal the Petronas Twin Towers from three different angles, from rooftop pool to KLCC Park.",
     "intro": [
-      "The Petronas Twin Towers are best appreciated from more than one distance. A hotel room with the right orientation gives a changing view of the architecture throughout the day."
+      "The Petronas Twin Towers are best appreciated from more than one distance. A rooftop pool, a room with the right orientation or a view across KLCC Park can give the architecture a completely different presence."
     ],
     "sections": [
+      {
+        "heading": "W Kuala Lumpur: the towers beside the rooftop pool",
+        "paragraphs": [
+          "W Kuala Lumpur is especially compelling for its direct relationship with the towers. The WET Deck places the skyline beside the pool, turning the city’s best-known landmark into the centrepiece of a relaxed afternoon or evening.",
+          "For the accommodation itself, confirm which category faces the Petronas Twin Towers. There is a difference between a rooftop view enjoyed by hotel guests and the outlook from an individual room."
+        ],
+        "keys": [
+          "kuala-lumpur-w-kuala-lumpur"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CpARvW4uzBL/",
+            "title": "Watch the original film · W Kuala Lumpur"
+          }
+        ]
+      },
       {
         "heading": "Grand Hyatt: the towers at eye level",
         "paragraphs": [
@@ -3026,12 +3096,12 @@
         "keys": [
           "kuala-lumpur-grand-hyatt-kuala-lumpur"
         ],
-        "photo": {
-          "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DIWOM7jpPuX/",
+            "title": "Watch the original film · Grand Hyatt Kuala Lumpur"
+          }
+        ]
       },
       {
         "heading": "Traders: the green foreground",
@@ -3048,26 +3118,14 @@
           "height": 750,
           "alt": "The Petronas Twin Towers seen through a window at Traders Hotel Kuala Lumpur"
         }
-      },
-      {
-        "heading": "Four Seasons: the closest relationship with KLCC",
-        "paragraphs": [
-          "The hotel is beside the towers rather than across a wide green space. Park-facing rooms show the paths and trees below, while the immediate neighbourhood makes an evening walk an easy addition to dinner.",
-          "Compare exact room outlooks before assuming the towers will fit into your window."
-        ],
-        "keys": [
-          "kuala-lumpur-four-seasons-kuala-lumpur"
-        ],
-        "photo": {
-          "image": "/img/visits/kuala-lumpur-four-seasons-kuala-lumpur.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "A white bath beside the city-facing windows at Four Seasons Kuala Lumpur"
-        }
       }
     ],
     "closing": "The most useful booking question is not 'does the hotel have a view?' but 'what will I actually see from the room I am reserving?'.",
     "sources": [
+      {
+        "title": "W Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CyfHwHirUO5/"
+      },
       {
         "title": "Grand Hyatt Kuala Lumpur · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/DIWNlCDJkzd/"
@@ -3077,15 +3135,15 @@
         "url": "https://www.instagram.com/p/DIp9cFIpLO8/"
       },
       {
-        "title": "Four Seasons Kuala Lumpur · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DIL7oDGJgvj/"
+        "title": "W Kuala Lumpur · Hotel and WET Deck",
+        "url": "https://www.marriott.com/en-us/hotels/kulwh-w-kuala-lumpur/overview/"
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/kuala-lumpur-four-seasons-kuala-lumpur.webp",
-    "width": 960,
-    "height": 1200,
-    "alt": "A white bath beside the city-facing windows at Four Seasons Kuala Lumpur",
+    "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
+    "width": 629,
+    "height": 750,
+    "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur",
     "date": "2026-12-27"
   },
   {
@@ -3106,12 +3164,12 @@
         "keys": [
           "hanoi-capella-hanoi"
         ],
-        "photo": {
-          "image": "/img/visits/hanoi-capella-hanoi.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Red chairs and elaborate lighting in a dining room at Capella Hanoi"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DdhRutaScJ9/",
+            "title": "Watch the original film · Capella Hanoi"
+          }
+        ]
       },
       {
         "heading": "Metropole: the long history of a city address",
@@ -3122,12 +3180,12 @@
         "keys": [
           "hanoi-sofitel-legend-metropole-hanoi"
         ],
-        "photo": {
-          "image": "/img/visits/hanoi-sofitel-legend-metropole-hanoi.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "A lounge with dark wood, French doors and tall windows at the Sofitel Legend Metropole Hanoi"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DdZGaGyytWt/",
+            "title": "Watch the original film · Sofitel Legend Metropole Hanoi"
+          }
+        ]
       }
     ],
     "closing": "Keep two nights for the city and one good dining reservation. A short Hanoi visit is more rewarding when the days have room to breathe.",
@@ -3151,10 +3209,10 @@
   {
     "slug": "hotel-bathtubs-worth-booking",
     "city": "Across destinations",
-    "title": "Three Hotel Bathtubs Worth Looking For",
-    "description": "A forest-facing bath in Bali, an illuminated Bangkok bathroom and a marble bathroom above Jakarta.",
+    "title": "Four Hotel Bathtubs Worth Looking For",
+    "description": "A forest-facing bath, a hammered copper tub and two remarkable skyline perspectives in Bali, Singapore and Shanghai.",
     "intro": [
-      "A photograph of a beautiful bath can tell you surprisingly little unless you know the room it belongs to. These three examples highlight very different reasons to make a bathroom part of your choice of accommodation."
+      "A photograph of a beautiful bath can tell you surprisingly little unless you know the room it belongs to. These four addresses highlight very different reasons to make a bathroom part of your choice of accommodation: the landscape, the design of the tub itself, and the architecture outside the window."
     ],
     "sections": [
       {
@@ -3166,43 +3224,60 @@
         "keys": [
           "bali-buahan-a-banyan-tree-escape-bali"
         ],
-        "photo": {
-          "image": "/img/visits/bali-buahan-a-banyan-tree-escape-bali.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Open-air bath looking into the forest at Buahan, a Banyan Tree Escape, Bali"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C7BE1OYLL3g/",
+            "title": "Watch the original film · Buahan, A Banyan Tree Escape - Bali"
+          }
+        ]
       },
       {
-        "heading": "W Bangkok: an expressive urban bathroom",
+        "heading": "Capella Ubud: a sculptural copper bathtub",
         "paragraphs": [
-          "The freestanding bath and illuminated vanity show how a bathroom can be part of a bold modern room rather than a purely functional enclosed space. The layout should still be checked if sharing with another guest."
+          "In Capella Ubud, the tented camps make bathing a part of their theatrical interpretation of a forest retreat. Several of the accommodation categories feature freestanding hammered copper baths, a detail that gives the bathroom an identity of its own.",
+          "Check the specific tent category and its bathroom layout; pools, terraces and the outlook differ across the camp."
         ],
         "keys": [
-          "bangkok-w-bangkok"
+          "bali-capella-ubud"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-w-bangkok.webp",
-          "width": 525,
-          "height": 750,
-          "alt": "Freestanding bath and illuminated vanity at W Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DUqpovHErcc/",
+            "title": "Watch the original film · Capella Ubud"
+          }
+        ]
       },
       {
-        "heading": "The Westin Jakarta: bathing above the city",
+        "heading": "The Ritz-Carlton, Millenia Singapore: bathing beside the skyline",
         "paragraphs": [
-          "Marble, a chandelier and a generously arranged tub give the bathroom a particularly ceremonial quality. Upstairs in a high-rise setting, the appeal is a retreat from the busy streets below.",
-          "Check photographs of the precise room layout if these features matter to your stay."
+          "The hotel’s octagonal bathroom windows are perhaps its most recognisable design detail. A soaking tub with a Marina Bay outlook turns the famous Singapore skyline into part of the ritual of settling into the room.",
+          "Reserve the correct view category and confirm the bathroom orientation, particularly if Marina Bay Sands is the perspective you want."
         ],
         "keys": [
-          "jakarta-the-westin-jakarta"
+          "singapore-the-ritz-carlton-millenia-singapore"
         ],
-        "photo": {
-          "image": "/img/visits/jakarta-the-westin-jakarta.webp",
-          "width": 525,
-          "height": 750,
-          "alt": "Marble bathroom with a chandelier and a bathtub at The Westin Jakarta"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CdTDBa8hAew/",
+            "title": "Watch the original film · The Ritz-Carlton Millenia, Singapore"
+          }
+        ]
+      },
+      {
+        "heading": "Grand Hyatt Shanghai: a high-rise bath in Pudong",
+        "paragraphs": [
+          "From its position inside Jin Mao Tower, Grand Hyatt Shanghai offers a very different city outlook. The original visit includes the bath with the Oriental Pearl Tower visible beyond the window, an especially memorable combination of room design and urban architecture.",
+          "Not every bathroom has the same outlook; ask the hotel for photographs of the exact category rather than assuming the skyline view will extend into the bath."
+        ],
+        "keys": [
+          "shanghai-grand-hyatt-shanghai"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DXdXvnSCXcI/",
+            "title": "Watch the original film · Grand Hyatt Shanghai"
+          }
+        ]
       }
     ],
     "closing": "Treat these as room-specific details, not standards that every room at a property will necessarily share.",
@@ -3212,12 +3287,28 @@
         "url": "https://www.instagram.com/p/Cz3Ckyir5e_/"
       },
       {
-        "title": "W Bangkok · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/CyNITuqrmAq/"
+        "title": "Capella Ubud · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUqn8bRCaQe/"
       },
       {
-        "title": "The Westin Jakarta · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/CyaKl9SL74Z/"
+        "title": "The Ritz-Carlton Millenia, Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C0ZQBaeLN0E/"
+      },
+      {
+        "title": "Grand Hyatt Shanghai · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DXdXar9iSrD/"
+      },
+      {
+        "title": "Capella Ubud · Tent accommodation and copper baths",
+        "url": "https://capellahotels.com/en/capella-ubud/accommodation"
+      },
+      {
+        "title": "The Ritz-Carlton, Millenia Singapore · Signature accommodation",
+        "url": "https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/rooms/signature-accommodations/"
+      },
+      {
+        "title": "Grand Hyatt Shanghai · Rooms and suites",
+        "url": "https://www.hyatt.com/grand-hyatt/en-US/shagh-grand-hyatt-shanghai/rooms"
       }
     ],
     "category": "Hotels",
@@ -3244,12 +3335,12 @@
         "keys": [
           "bali-nour-villas-uluwatu"
         ],
-        "photo": {
-          "image": "/img/visits/bali-nour-villas-uluwatu.webp",
-          "width": 1080,
-          "height": 1440,
-          "alt": "A private pool and parasol above the treetops at Nour Villas Uluwatu in Bali"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DS1qCj_EfVv/",
+            "title": "Watch the original film · Nour Villas Uluwatu"
+          }
+        ]
       },
       {
         "heading": "The Westin Ubud: an infinity edge against the forest",
@@ -3307,10 +3398,11 @@
   {
     "slug": "hotel-breakfasts-with-a-view",
     "city": "Across destinations",
-    "title": "Three Hotel Breakfasts With a View",
-    "description": "A Paris rooftop, an Ubud valley and Tokyo Tower provide three ways to enjoy the first meal of the day.",
+    "title": "Four Hotel Breakfasts With a View",
+    "description": "The Eiffel Tower, Oriental Pearl Tower, Indian Ocean and Tokyo Tower make four memorable settings for the first meal of the day.",
     "intro": [
-      "Breakfast is one of the easiest parts of a travel day to underestimate. A room or table with a remarkable outlook can make it worth reserving the first hour rather than immediately heading out."
+      "Breakfast is one of the easiest parts of a travel day to underestimate. A room or table with a remarkable outlook can make it worth reserving the first hour rather than immediately heading out.",
+      "From the city rooftops of Paris and the extraordinary architecture of Shanghai and Tokyo to the ocean in Bali, each breakfast offers a different view rather than simply a different room."
     ],
     "sections": [
       {
@@ -3330,19 +3422,36 @@
         }
       },
       {
-        "heading": "Mandapa: breakfast over the valley",
+        "heading": "The Ritz-Carlton Shanghai, Pudong: breakfast with the Oriental Pearl Tower",
         "paragraphs": [
-          "The valley and its green slopes are especially compelling in the earlier light. Make the first meal a chance to spend time outdoors and take in the setting rather than rushing straight off to Ubud."
+          "The Oriental Pearl Tower is the unmistakable focal point of a skyline-facing breakfast at The Ritz-Carlton Shanghai, Pudong. Scena di Angelo serves breakfast and is renowned for the outlook over the tower and the Bund.",
+          "Request a window-side table if the view is important, as it depends on the position of the table and the weather."
         ],
         "keys": [
-          "bali-mandapa-a-ritz-carlton-reserve"
+          "shanghai-the-ritz-carlton-shanghai-pudong"
         ],
-        "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DQbuSsdiY4u/",
+            "title": "Watch the original film · The Ritz-Carlton Shanghai, Pudong"
+          }
+        ]
+      },
+      {
+        "heading": "Jumeirah Bali: breakfast by the ocean",
+        "paragraphs": [
+          "A breakfast at Jumeirah Bali takes on a different rhythm altogether. At Segaran Dining Terrace, the Indian Ocean is the backdrop to the first meal of the day.",
+          "Leave time to enjoy the coastal setting rather than scheduling an early excursion immediately afterwards."
+        ],
+        "keys": [
+          "bali-jumeirah-bali"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Das8uptyqko/",
+            "title": "Watch the original film · Jumeirah Bali"
+          }
+        ]
       },
       {
         "heading": "The Tokyo EDITION: breakfast with Tokyo Tower",
@@ -3353,12 +3462,12 @@
         "keys": [
           "tokyo-the-tokyo-edition-toranomon"
         ],
-        "photo": {
-          "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
-          "width": 1400,
-          "height": 1867,
-          "alt": "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CpWr9mABc44/",
+            "title": "Watch the original film · The Tokyo EDITION, Toranomon"
+          }
+        ]
       }
     ],
     "closing": "Choose the breakfast for the place and view as much as the food, and leave time to enjoy it.",
@@ -3368,12 +3477,24 @@
         "url": "https://www.instagram.com/p/DhLjpWVn-DN/"
       },
       {
-        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+        "title": "The Ritz-Carlton Shanghai, Pudong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DQZlJ6ukp1v/"
+      },
+      {
+        "title": "Jumeirah Bali · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Das7ntpH9NP/"
       },
       {
         "title": "The Tokyo EDITION, Toranomon · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/Cyz2PKuLsko/"
+      },
+      {
+        "title": "The Ritz-Carlton Shanghai, Pudong · Scena di Angelo breakfast and skyline dining",
+        "url": "https://www.ritzcarlton.com/en/hotels/shasz-the-ritz-carlton-shanghai-pudong/dining/"
+      },
+      {
+        "title": "Jumeirah Bali · Breakfast Journey at Segaran",
+        "url": "https://www.jumeirah.com/en/stay/bali/jumeirah-bali/experiences/breakfast-journey-at-segaran"
       }
     ],
     "category": "Hotels",
@@ -3401,12 +3522,12 @@
         "keys": [
           "taipei-horizon-club-shangri-la-far-eastern-taipei"
         ],
-        "photo": {
-          "image": "/img/visits/taipei-horizon-club-shangri-la-far-eastern-taipei.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Genta looking towards Taipei 101 from the Horizon Club at Shangri-La Taipei"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/p/DCCEgNRxUtM/",
+            "title": "View the original photography · Horizon Club - Shangri-La Far Eastern, Taipei"
+          }
+        ]
       },
       {
         "heading": "Club InterContinental: the rhythm of a resort day",
@@ -3466,7 +3587,7 @@
     "slug": "hotels-worth-staying-in-all-day",
     "city": "Across destinations",
     "title": "Three Hotels Worth Staying In All Day",
-    "description": "An inland Bali retreat, a Singapore garden hotel and a Bangkok riverside retreat for a slower kind of travel.",
+    "description": "A retreat in Bali, a garden hotel in Singapore and an opera-inspired Hanoi address for a slower kind of travel.",
     "intro": [
       "Sometimes the best itinerary for a hotel is deliberately short. The opportunity to use its rooms, pool, restaurants and outdoor spaces can be the reason for the trip."
     ],
@@ -3479,12 +3600,12 @@
         "keys": [
           "bali-mandapa-a-ritz-carlton-reserve"
         ],
-        "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DUxjLilCZ0G/",
+            "title": "Watch the original film · Mandapa, a Ritz-Carlton Reserve"
+          }
+        ]
       },
       {
         "heading": "The Singapore EDITION: an indoor and outdoor garden",
@@ -3494,27 +3615,28 @@
         "keys": [
           "singapore-the-singapore-edition"
         ],
-        "photo": {
-          "image": "/img/visits/singapore-the-singapore-edition.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Curved staircase with illuminated steps at The Singapore EDITION"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/C_cKq7ySAGP/",
+            "title": "Watch the original film · The Singapore EDITION"
+          }
+        ]
       },
       {
-        "heading": "Capella Bangkok: watching life on the river",
+        "heading": "Capella Hanoi: a day in the world of opera",
         "paragraphs": [
-          "A river-facing room makes the Chao Phraya a constantly changing presence rather than a backdrop to a brief photograph. Plan an afternoon for the pool or wellness areas and leave the evening unhurried."
+          "Capella Hanoi’s theatrical interiors make the hotel itself an experience rather than merely a place to return to between activities. The individually styled rooms and suites draw on the world of opera, with memorabilia and a series of distinctive spaces to explore throughout the day.",
+          "Reserve time for the Auriga Spa or a relaxed afternoon at Diva’s Lounge. With the hotel’s dining and wellness offerings close at hand, it is an especially compelling address for a day with no fixed sightseeing itinerary."
         ],
         "keys": [
-          "bangkok-capella-bangkok"
+          "hanoi-capella-hanoi"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-capella-bangkok.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DdhRutaScJ9/",
+            "title": "Watch the original film · Capella Hanoi"
+          }
+        ]
       }
     ],
     "closing": "Before booking an all-day stay, make sure the facilities that matter will be available to you on those dates.",
@@ -3528,15 +3650,23 @@
         "url": "https://www.instagram.com/p/C2uDQE-LVsg/"
       },
       {
-        "title": "Capella Bangkok · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/Dd8c9IwiBoc/"
+        "title": "Capella Hanoi · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DdhQ_Frn-54/"
+      },
+      {
+        "title": "Capella Hanoi · Official hotel overview",
+        "url": "https://capellahotels.com/en/capella-hanoi"
+      },
+      {
+        "title": "Diva’s Lounge · Dining and afternoon tea",
+        "url": "https://capellahotels.com/en/capella-hanoi/dining/divas-lounge"
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/singapore-the-singapore-edition.webp",
-    "width": 629,
-    "height": 750,
-    "alt": "Curved staircase with illuminated steps at The Singapore EDITION",
+    "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
     "date": "2026-12-27"
   },
   {
@@ -3557,12 +3687,12 @@
         "keys": [
           "bangkok-dusit-thani-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "Dusit Thani Bangkok, Bangkok"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLaZWKFJdNJ/",
+            "title": "Watch the original film · Dusit Thani Bangkok"
+          }
+        ]
       },
       {
         "heading": "The Balmoral: a room within Edinburgh’s architectural drama",
@@ -3636,10 +3766,10 @@
           "paris-la-grande-table-plaza-athenee"
         ],
         "photo": {
-          "image": "/img/dining.webp",
-          "width": 1080,
-          "height": 1920,
-          "alt": "The gilded dining room at La Grande Table, Hôtel Plaza Athénée, Paris"
+          "image": "/img/journal/paris-la-grande-table-room.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "The gilded dining room and chandeliers at La Grande Table, Hôtel Plaza Athénée"
         }
       },
       {
@@ -3690,10 +3820,10 @@
       }
     ],
     "category": "Dining",
-    "image": "/img/dining.webp",
-    "width": 1080,
-    "height": 1920,
-    "alt": "The gilded dining room at La Grande Table, Hôtel Plaza Athénée, Paris",
+    "image": "/img/journal/paris-la-grande-table-mirror.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Reflections and gilded chandeliers in the dining room at La Grande Table, Hôtel Plaza Athénée",
     "date": "2026-12-27"
   },
   {
@@ -3729,12 +3859,12 @@
         "keys": [
           "singapore-raffles-sentosa-singapore"
         ],
-        "photo": {
-          "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
-          "width": 1400,
-          "height": 1867,
-          "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DaGZXb7y76x/",
+            "title": "Watch the original film · Raffles Sentosa Singapore"
+          }
+        ]
       },
       {
         "heading": "The Singapore EDITION: a contemporary evening",
@@ -3791,12 +3921,12 @@
         "keys": [
           "bali-mauri"
         ],
-        "photo": {
-          "image": "/img/visits/bali-mauri.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Mango sorbet with diced fruit at MAURI in Seminyak"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dak6mwUyR6K/",
+            "title": "Watch the original film · Mauri"
+          }
+        ]
       },
       {
         "heading": "Syrco BASÈ: ingredients and the producers behind them",
@@ -3807,12 +3937,12 @@
         "keys": [
           "bali-syrco-base"
         ],
-        "photo": {
-          "image": "/img/visits/bali-syrco-base.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Wooden beams, curtains and tables in the dining room at Syrco Base in Ubud"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DEiFAndyY19/",
+            "title": "Watch the original film · Syrco BASÈ"
+          }
+        ]
       },
       {
         "heading": "Apéritif: the pleasure of a tasting menu",
@@ -3823,12 +3953,12 @@
         "keys": [
           "bali-aperitif-restaurant-viceroy-bali"
         ],
-        "photo": {
-          "image": "/img/visits/bali-aperitif-restaurant-viceroy-bali.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Delicately plated beef course on dark tableware at Apéritif Restaurant, Viceroy Bali"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DEfhYd0S3le/",
+            "title": "Watch the original film · Apéritif Restaurant - Viceroy Bali"
+          }
+        ]
       },
       {
         "heading": "Secret Cave: a dinner for one party",
@@ -3838,12 +3968,12 @@
         "keys": [
           "bali-secret-cave-dinner-raffles-bali"
         ],
-        "photo": {
-          "image": "/img/visits/bali-secret-cave-dinner-raffles-bali.webp",
-          "width": 600,
-          "height": 750,
-          "alt": "Dessert with delicate sugar curves and red flowers at the Secret Cave Dinner, Raffles Bali"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CzlvvoarZk8/",
+            "title": "Watch the original film · Secret Cave Dinner - Raffles Bali"
+          }
+        ]
       }
     ],
     "closing": "Reserve the setting and the kind of cooking that genuinely suit the occasion. The photographed dishes illustrate earlier visits, rather than guaranteed future menus.",
@@ -3884,17 +4014,17 @@
       {
         "heading": "A sense of place is more powerful than decoration alone",
         "paragraphs": [
-          "At The Siam, the antiques, architecture and tropical planting belong together. They give the hotel a coherent character that a traveller can discover gradually.",
-          "Good design encourages a person to notice their surroundings rather than simply pass through them."
+          "Sowaka in Kyoto shows how the proportions of a traditional room, timber details and carefully framed views can give a stay its own distinctive sense of place. Thoughtful interiors invite travellers to notice their surroundings rather than pass through them.",
+          "The strongest design is not simply a collection of attractive pieces. It makes a particular place easier to understand."
         ],
         "keys": [
-          "bangkok-the-siam"
+          "kyoto-sowaka-ryokan-kyoto"
         ],
         "photo": {
-          "image": "/img/visits/bangkok-the-siam.webp",
-          "width": 960,
-          "height": 1200,
-          "alt": "The pool at The Siam framed by a leafy arch in Bangkok"
+          "image": "/img/journal/kyoto-sowaka-bedroom-traditions.webp",
+          "width": 1800,
+          "height": 1013,
+          "alt": "Traditional timber and tatami guest-room interior at Sowaka, Kyoto"
         }
       },
       {
@@ -3906,10 +4036,10 @@
           "edinburgh-the-caledonian-edinburgh"
         ],
         "photo": {
-          "image": "/img/visits/edinburgh-the-caledonian-edinburgh.webp",
-          "width": 1350,
-          "height": 1800,
-          "alt": "The bedroom at The Caledonian Edinburgh in the afternoon light"
+          "image": "/img/journal/edinburgh-caledonian-suite-living.webp",
+          "width": 1583,
+          "height": 2150,
+          "alt": "A separate sitting area by the window in the suite at The Caledonian Edinburgh"
         }
       },
       {
@@ -3921,35 +4051,32 @@
         "keys": [
           "paris-comice"
         ],
-        "photo": {
-          "image": "/img/visits/paris-comice.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DhM6o3ASvW_/",
+            "title": "Watch the original film · Comice"
+          }
+        ]
       },
       {
         "heading": "The most memorable detail may be outside the room",
         "paragraphs": [
-          "Mandapa's valley, the changing light on the greenery and the design that connects the interiors to the landscape remind guests why they travelled in the first place. The hotel is most successful when it makes that place easier to appreciate."
+          "At Waldorf Astoria Chengdu the outlook from the tall windows makes the city part of the experience. Breakfast beside the high-rise windows gives time to observe the skyline rather than simply photograph it.",
+          "The most useful relationship between a hotel and its surroundings is the opportunity to enjoy the place at a slower pace."
         ],
         "keys": [
-          "bali-mandapa-a-ritz-carlton-reserve"
+          "chengdu-waldorf-astoria-chengdu"
         ],
         "photo": {
-          "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud"
+          "image": "/img/journal/waldorf-astoria-chengdu-breakfast.webp",
+          "width": 1579,
+          "height": 2150,
+          "alt": "Genta enjoying breakfast beside the windows of Waldorf Astoria Chengdu"
         }
       }
     ],
     "closing": "The best luxury experiences give travellers something more useful than a perfect photograph: the space, attention and freedom to experience a place at their own pace.",
     "sources": [
-      {
-        "title": "The Siam · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DT8RzyzgZBm/"
-      },
       {
         "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
@@ -3959,97 +4086,20 @@
         "url": "https://www.instagram.com/reel/DhM6o3ASvW_/"
       },
       {
-        "title": "Mandapa, a Ritz-Carlton Reserve · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DUxh04zCQ-M/"
+        "url": "https://www.instagram.com/p/DHrEUnTzP_E/",
+        "title": "Sowaka Ryokan Kyoto · Original Sourmimosa coverage"
+      },
+      {
+        "url": "https://www.instagram.com/p/DfvwJ5GiB66/",
+        "title": "Waldorf Astoria Chengdu · Original Sourmimosa coverage"
       }
     ],
     "category": "Travel notes",
-    "image": "/img/visits/paris-comice.webp",
-    "width": 1613,
+    "image": "/img/journal/edinburgh-caledonian-grand-stair.webp",
+    "width": 1612,
     "height": 2150,
-    "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris",
+    "alt": "The Caledonian Edinburgh grand stair and chandelier",
     "date": "2026-12-27"
-  },
-  {
-    "slug": "london-museum-weekend-kensington-knightsbridge",
-    "city": "London",
-    "category": "Itinerary",
-    "title": "A London Museum Weekend in Kensington and Knightsbridge",
-    "description": "Three hotels for a weekend of art, design and gardens, with South Kensington’s museums within easy reach.",
-    "intro": [
-      "There is a very different way to spend a London weekend from racing between the sights of Westminster and the West End. Start instead with South Kensington, where a few streets contain an extraordinary concentration of museums and galleries.",
-      "These three hotels offer distinct bases for the same neighbourhood. Pick one according to what you want to do when the museums close: retreat to a townhouse, linger somewhere filled with history, or make the most of the broader amenities of a larger hotel."
-    ],
-    "sections": [
-      {
-        "heading": "The Adria: an intimate base for Exhibition Road",
-        "paragraphs": [
-          "From this Victorian townhouse in South Kensington, the Victoria and Albert Museum and Natural History Museum are natural anchors for the day. Allow an entire morning for the design collections rather than trying to combine several museums into one hurried visit.",
-          "After a day among the exhibits, The Adria offers a welcome change of scale. Its sitting rooms and individually decorated bedrooms feel residential in a way that is particularly appealing on a short trip."
-        ],
-        "keys": [
-          "london-the-adria"
-        ],
-        "photo": {
-          "image": "/img/visits/london-the-adria.webp",
-          "width": 1586,
-          "height": 2150,
-          "alt": "Genta at the foot of a four-poster bed beneath a chandelier at The Adria in London"
-        }
-      },
-      {
-        "heading": "The Milestone: a different side of Kensington",
-        "paragraphs": [
-          "Across from Kensington Gardens, The Milestone is an appealing choice when you want the visit to extend beyond museums. Give yourself time for a walk through the gardens, and for the historic interiors of the hotel itself.",
-          "The rooms offer a particularly English approach to collecting and decoration, from patterned textiles to furniture and art. The archive photographs of the suite capture why it makes sense to leave an afternoon unplanned."
-        ],
-        "keys": [
-          "london-the-milestone-hotel"
-        ],
-        "photo": {
-          "image": "/img/visits/london-milestone-suite-window.webp",
-          "width": 1528,
-          "height": 2150,
-          "alt": "Genta beside the stained-glass windows and drinks trolley in his suite at The Milestone Hotel, London"
-        }
-      },
-      {
-        "heading": "Jumeirah Carlton Tower: from galleries to Cadogan Gardens",
-        "paragraphs": [
-          "Knightsbridge shifts the balance towards shopping, restaurants and a grander hotel experience. Jumeirah Carlton Tower looks across Cadogan Gardens, and the spacious setting makes it a useful base for days when the party wants different activities.",
-          "Spend part of the weekend around South Kensington, then reserve time back at the hotel. The wellness facilities provide another option when you have had enough of walking through museums."
-        ],
-        "keys": [
-          "london-jumeirah-carlton-tower"
-        ],
-        "photo": {
-          "image": "/img/visits/london-jumeirah-carlton-tower.webp",
-          "width": 1720,
-          "height": 2150,
-          "alt": "Genta in the chandelier-lit sitting room at Jumeirah Carlton Tower, London"
-        }
-      }
-    ],
-    "closing": "For a two-night stay, choose one base and leave space between visits. A single exceptional exhibition, an evening in the neighbourhood and a slow morning in the hotel may be all the weekend needs.",
-    "sources": [
-      {
-        "title": "The Adria · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/De-aDNViGHj/"
-      },
-      {
-        "title": "The Milestone Hotel · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/Df9sC9MCDre/"
-      },
-      {
-        "title": "Jumeirah Carlton Tower · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/Df2BXkzCNao/"
-      }
-    ],
-    "date": "2026-12-27",
-    "image": "/img/visits/london-milestone-suite-window.webp",
-    "width": 1528,
-    "height": 2150,
-    "alt": "Genta beside the stained-glass windows and drinks trolley in his suite at The Milestone Hotel, London"
   },
   {
     "slug": "paris-le-marais-place-des-vosges-weekend",
@@ -4072,10 +4122,10 @@
           "paris-pavillon-de-la-reine"
         ],
         "photo": {
-          "image": "/img/visits/paris-pavillon-de-la-reine.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "Vine-covered courtyard and entrance to Le Pavillon de la Reine in Paris"
+          "image": "/img/journal/paris-pavillon-suite-selfie.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A mirror selfie in the suite at Le Pavillon de la Reine"
         }
       },
       {
@@ -4143,12 +4193,12 @@
         "keys": [
           "tokyo-palace-hotel-tokyo"
         ],
-        "photo": {
-          "image": "/img/visits/tokyo-palace-hotel-tokyo.webp",
-          "width": 1200,
-          "height": 1600,
-          "alt": "The green canopy of the Imperial Palace gardens beside the curved terraces of Palace Hotel Tokyo"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dc3geF9SW9I/",
+            "title": "Watch the original film · Palace Hotel Tokyo"
+          }
+        ]
       },
       {
         "heading": "The Tokyo EDITION, Toranomon: a garden in the sky",
@@ -4160,12 +4210,12 @@
         "keys": [
           "tokyo-the-tokyo-edition-toranomon"
         ],
-        "photo": {
-          "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
-          "width": 1400,
-          "height": 1867,
-          "alt": "Breakfast overlooking Tokyo Tower at The Tokyo EDITION, Toranomon"
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/CpWr9mABc44/",
+            "title": "Watch the original film · The Tokyo EDITION, Toranomon"
+          }
+        ]
       }
     ],
     "closing": "Choose Palace Hotel for a quieter relationship with the historic landscape. Choose Toranomon for the drama of the modern skyline and the rare pleasure of greenery at height.",
@@ -4282,10 +4332,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/paris-raffles-le-royal-monceau-paris.webp",
-    "width": 1440,
-    "height": 1800,
-    "alt": "Genta on the balcony at Le Royal Monceau in Paris"
+    "image": "/img/journal/paris-royal-monceau-facade.webp",
+    "width": 1720,
+    "height": 2150,
+    "alt": "The entrance and façade of Le Royal Monceau, Raffles Paris"
   },
   {
     "slug": "three-ways-to-stay-in-san-francisco-and-half-moon-bay",
@@ -4363,10 +4413,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/san-francisco-four-seasons-san-francisco-at-embarcadero.webp",
-    "width": 1062,
-    "height": 1440,
-    "alt": "Genta reading beside a window overlooking downtown San Francisco at Four Seasons Embarcadero"
+    "image": "/img/journal/san-francisco-embarcadero-golden-gate-skyline.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "San Francisco skyline and the Golden Gate Bridge as seen from Four Seasons at Embarcadero"
   },
   {
     "slug": "london-from-the-river-and-the-city",
@@ -4426,10 +4476,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/london-park-hyatt-london-river-thames.webp",
+    "image": "/img/journal/london-pan-pacific-city-view.webp",
     "width": 1613,
     "height": 2150,
-    "alt": "The suite living room at Park Hyatt London River Thames, with a cream corner sofa and amber armchair overlooking the river."
+    "alt": "Genta by the guestroom windows overlooking the Gherkin at Pan Pacific London"
   },
   {
     "slug": "two-perspectives-on-admiralty-hong-kong",
@@ -4452,10 +4502,10 @@
           "hong-kong-the-upper-house-hong-kong"
         ],
         "photo": {
-          "image": "/img/visits/hong-kong-the-upper-house-hong-kong.webp",
-          "width": 1500,
-          "height": 2000,
-          "alt": "Sunlit loungers beneath white parasols on the Lawn at The Upper House, Hong Kong"
+          "image": "/img/journal/upper-house-living-room.webp",
+          "width": 1590,
+          "height": 2150,
+          "alt": "Genta seated on the sofa in the harbour-facing living room at Upper House Hong Kong"
         }
       },
       {
@@ -4488,46 +4538,144 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/hong-kong-the-upper-house-hong-kong.webp",
-    "width": 1500,
-    "height": 2000,
-    "alt": "Sunlit loungers beneath white parasols on the Lawn at The Upper House, Hong Kong"
+    "image": "/img/journal/upper-house-harbour-window.webp",
+    "width": 1561,
+    "height": 2150,
+    "alt": "Genta looking out through the corner windows at Upper House Hong Kong towards Victoria Harbour"
   },
   {
     "slug": "a-residence-on-wireless-road",
     "city": "Bangkok",
     "category": "Hotels",
-    "title": "A Residence on Wireless Road",
-    "description": "A two-bedroom residence on Wireless Road brings space, a kitchen and a greener outlook to a longer Bangkok stay.",
+    "title": "Five Hotels Along Bangkok’s Wireless Road",
+    "description": "Five distinct hotels along Wireless Road, from the Phloen Chit junction to the edge of Lumphini Park.",
     "intro": [
-      "Not every Bangkok hotel stay needs to revolve around a riverside resort. Sometimes the most valuable luxury is a room that gives its occupants more ways to settle into the city.",
-      "The documented two-bedroom stay at Oriental Residence Bangkok is a useful example. It offers a different hospitality proposition from a conventional suite: the rhythm of an apartment with the convenience of a hotel."
+      "Wireless Road offers a particularly interesting cross-section of Bangkok hospitality. Walk from Phloen Chit through the embassy district towards One Bangkok and Lumphini Park, and the character of the accommodation changes considerably.",
+      "These five documented addresses can each be found along Wireless Road itself. They work for different priorities, from city-centre design and transport to residential space and the greener outlook near the park."
     ],
     "sections": [
       {
-        "heading": "The appeal of the two-bedroom residence",
+        "heading": "The Okura Prestige: Japanese-inspired hospitality at 57 Wireless Road",
         "paragraphs": [
-          "The first detail is the outlook. In the suite photograph, daylight enters from broad windows with the Bangkok skyline visible beyond the sitting area. The original visit also recorded the green view towards the park in the embassy district.",
-          "A dining table beside the windows makes the view part of ordinary routines, rather than something reserved for a special moment. The separate living area gives companions space to spend an evening without staying in the bedrooms.",
-          "Two bathrooms, a full kitchen and laundry facilities were documented in this residence. Those practical amenities make a difference over several nights, especially when travelling with family or friends who keep different schedules.",
-          "Wireless Road offers a more residential feel within central Bangkok. Before booking, confirm both the outlook and the facilities in the particular residence category, since those are the details that make this experience compelling."
+          "Near the Phloen Chit intersection, The Okura Prestige combines contemporary Japanese-inspired design with a convenient central address and direct access towards the BTS station. It is especially useful when the hotel is a base for exploring the city, rather than the only destination."
+        ],
+        "keys": [
+          "bangkok-the-okura-prestige-bangkok"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DUQaBgIicBi/",
+            "title": "Watch the original film · The Okura Prestige Bangkok"
+          }
+        ]
+      },
+      {
+        "heading": "Park Hyatt: a design-focused stay at 88 Wireless Road",
+        "paragraphs": [
+          "Set above Central Embassy, Park Hyatt Bangkok places the city’s retail and dining streets close at hand. The sculptural architecture is a striking counterpoint to the more residential character farther along the road."
+        ],
+        "keys": [
+          "bangkok-park-hyatt-bangkok"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLr4M95peFi/",
+            "title": "Watch the original film · Park Hyatt Bangkok"
+          }
+        ]
+      },
+      {
+        "heading": "Oriental Residence: a longer stay at 110 Wireless Road",
+        "paragraphs": [
+          "The documented two-bedroom residence offers a living area, dining table, kitchen and laundry facilities, giving it a considerably different rhythm from a conventional hotel room. The photographs from the stay capture both the city outlook and the greenery of the embassy district.",
+          "It is the address to consider when privacy, everyday convenience and a separate living room matter. Confirm the exact suite category and facilities before booking."
         ],
         "keys": [
           "bangkok-oriental-residence-bangkok"
         ],
-        "photo": {
-          "image": "/img/visits/bangkok-oriental-residence-bangkok.webp",
-          "width": 1573,
-          "height": 2150,
-          "alt": "Genta beside the windows in a suite at Oriental Residence Bangkok, looking out over the city."
-        }
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dd9cVHlosMt/",
+            "title": "Watch the original film · Oriental Residence Bangkok"
+          }
+        ]
+      },
+      {
+        "heading": "The Ritz-Carlton: a park-side perspective at 189 Wireless Road",
+        "paragraphs": [
+          "Near the southern stretch of the road, The Ritz-Carlton, Bangkok offers a different perspective from the shops around Phloen Chit. Look for room categories overlooking Lumphini Park if greenery and a quieter skyline are part of the reason for choosing the hotel."
+        ],
+        "keys": [
+          "bangkok-the-ritz-carlton-bangkok"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DLUKPA-JzXz/",
+            "title": "Watch the original film · The Ritz-Carlton, Bangkok"
+          }
+        ]
+      },
+      {
+        "heading": "Andaz One Bangkok: an expressive neighbourhood stay at 201 Wireless Road",
+        "paragraphs": [
+          "At One Bangkok, Andaz takes a more contemporary lifestyle approach, with the park on the doorstep and the wider district’s dining and shopping within reach. It is a natural option for travellers who enjoy exploring both the hotel and the surrounding neighbourhood."
+        ],
+        "keys": [
+          "bangkok-andaz-one-bangkok"
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/Dd_4YKoo-4N/",
+            "title": "Watch the original film · Andaz One Bangkok"
+          }
+        ]
       }
     ],
-    "closing": "Consider Oriental Residence when privacy, living space and everyday convenience matter more than the spectacle of a resort.",
+    "closing": "Choose according to the rhythm of the stay: access to Phloen Chit, residential space in the embassy district or proximity to Lumphini Park. SO/ Bangkok is another park-facing option nearby, on North Sathorn Road rather than Wireless Road itself.",
     "sources": [
+      {
+        "title": "The Okura Prestige Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DUQZQ-mic72/"
+      },
+      {
+        "title": "Park Hyatt Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DLqqSyjSGQx/"
+      },
       {
         "title": "Oriental Residence Bangkok · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/Dd9b7MzCM4c/"
+      },
+      {
+        "title": "The Ritz-Carlton, Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DLUKPA-JzXz/"
+      },
+      {
+        "title": "Andaz One Bangkok · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DeBzBJlCJ3Z/"
+      },
+      {
+        "title": "The Okura Prestige Bangkok · Location",
+        "url": "https://www.okurabangkok.com/contact-location"
+      },
+      {
+        "title": "Park Hyatt Bangkok · Location",
+        "url": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok/hotel-info"
+      },
+      {
+        "title": "Oriental Residence Bangkok · Accommodation and address",
+        "url": "https://www.oriental-residence.com/bangkok/accommodation"
+      },
+      {
+        "title": "The Ritz-Carlton, Bangkok · Location",
+        "url": "https://www.ritzcarlton.com/en-us/hotels/bkkrb-the-ritz-carlton-bangkok/overview/"
+      },
+      {
+        "title": "Andaz One Bangkok · Location",
+        "url": "https://www.hyatt.com/andaz/en-US/bkkaz-andaz-one-bangkok/hotel-info"
+      },
+      {
+        "title": "SO/ Bangkok · North Sathorn Road location",
+        "url": "https://so-hotels.com/en/bangkok/"
       }
     ],
     "date": "2026-12-27",
@@ -4574,10 +4722,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/chengdu-waldorf-astoria-chengdu.webp",
+    "image": "/img/journal/waldorf-astoria-chengdu-at-height.webp",
     "width": 1613,
     "height": 2150,
-    "alt": "Genta at the corner windows of his room at Waldorf Astoria Chengdu"
+    "alt": "Genta beneath the Waldorf Astoria monogram with Chengdu unfolding beyond the windows"
   },
   {
     "slug": "three-distinct-london-dining-rooms",
@@ -4655,10 +4803,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/london-alex-dilling-hotel-cafe-royal.webp",
-    "width": 1571,
+    "image": "/img/journal/london-regent-street-city.webp",
+    "width": 1613,
     "height": 2150,
-    "alt": "Genta at a table in the dining room of Alex Dilling at Hotel Café Royal"
+    "alt": "Regent Street St James and the Westminster skyline photographed from Hotel Café Royal, London"
   },
   {
     "slug": "cantonese-dining-and-design-in-three-cities",
@@ -4685,7 +4833,13 @@
           "width": 1613,
           "height": 2150,
           "alt": "Char siu with green peppercorns at Duddell’s, Hong Kong"
-        }
+        },
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYPfq-RJebJ/",
+            "title": "Watch the original film · Duddell's"
+          }
+        ]
       },
       {
         "heading": "Palace Garden, Macau",
@@ -4701,7 +4855,21 @@
           "width": 1613,
           "height": 2150,
           "alt": "A set table beneath the crystal chandelier and floral wall panel at Palace Garden, Grand Lisboa Palace Resort Macau."
-        }
+        },
+        "extraPhotos": [
+          {
+            "image": "/img/journal/palace-garden-dim-sum-final-carousel.webp",
+            "width": 1720,
+            "height": 2150,
+            "alt": "A collection of four plated courses from the Palace Garden dining carousel"
+          }
+        ],
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DYHusLKzm7D/",
+            "title": "Watch the original film · Palace Garden - Grand Lisboa Palace Resort"
+          }
+        ]
       },
       {
         "heading": "Zijin Mansion, Beijing",
@@ -4717,7 +4885,13 @@
           "width": 1536,
           "height": 2150,
           "alt": "Genta at a table beside orange bird panels in Zijin Mansion at Waldorf Astoria Beijing"
-        }
+        },
+        "coverage": [
+          {
+            "url": "https://www.instagram.com/reel/DXwlBUXJb6N/",
+            "title": "Watch the original film · Zijin Mansion - Waldorf Astoria Beijing"
+          }
+        ]
       }
     ],
     "closing": "These three restaurants are connected by a culinary tradition, not by a uniform experience. The art, embroidered interiors and regional influences are precisely what makes each worth exploring on its own.",
@@ -4736,10 +4910,10 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/hong-kong-duddell-s.webp",
+    "image": "/img/journal/palace-garden-dining-table.webp",
     "width": 1613,
     "height": 2150,
-    "alt": "Char siu with green peppercorns at Duddell’s, Hong Kong"
+    "alt": "Genta and his dining companion beside the circular embroidered bird panel at Palace Garden, Macau"
   },
   {
     "slug": "from-breakfast-to-afternoon-tea-in-the-bay-area",
@@ -4817,24 +4991,23 @@
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/san-francisco-orafo-four-seasons-san-francisco-at-embarcadero.webp",
-    "width": 1080,
-    "height": 1440,
-    "alt": "The dining room at Orafo at Four Seasons Hotel San Francisco at Embarcadero"
+    "image": "/img/journal/san-francisco-orafo-breakfast.webp",
+    "width": 1612,
+    "height": 2150,
+    "alt": "A breakfast spread during the Four Seasons at Embarcadero stay"
   },
   {
     "slug": "breakfast-above-victoria-harbour",
     "city": "Hong Kong",
     "category": "Dining",
     "title": "Breakfast Above Victoria Harbour",
-    "description": "A documented breakfast at Restaurant Petrus captures Victoria Harbour from the 56th floor of Island Shangri-La.",
+    "description": "Two high-rise breakfast settings in Admiralty: Restaurant Petrus at Island Shangri-La and Salisterra at Upper House Hong Kong.",
     "intro": [
-      "Petrus is a restaurant whose setting is capable of changing considerably between daytime and evening. The documented Sourmimosa experience took place at breakfast, when morning light put the harbour and the interior in the same frame.",
-      "It is a useful perspective for hotel guests who might otherwise know the restaurant only through its formal evening identity."
+      "There are few better ways to appreciate Victoria Harbour in daylight than from a restaurant high above Admiralty. Two particularly interesting options are Restaurant Petrus, at Island Shangri-La, and the contemporary Mediterranean restaurant Salisterra, at Upper House. Their interiors make quite different settings for the morning."
     ],
     "sections": [
       {
-        "heading": "Breakfast with the harbour outside",
+        "heading": "Restaurant Petrus: breakfast above the city",
         "paragraphs": [
           "Classical European furnishings and chandeliers give the room a theatrical quality, but the morning light softens the composition. Large windows frame the city far below, making a window-side breakfast a memorable way to begin a day in Admiralty.",
           "The photograph from the original visit shows two guests seated together by the tall windows. It records the atmosphere of the breakfast rather than a particular tasting menu.",
@@ -4850,19 +5023,37 @@
           "height": 2150,
           "alt": "Genta and a guest by the tall windows at Restaurant Petrus, Island Shangri-La, Hong Kong"
         }
+      },
+      {
+        "heading": "Salisterra: breakfast on the 49th floor",
+        "paragraphs": [
+          "Salisterra occupies the 49th floor of Upper House Hong Kong. Its contemporary, intimate setting takes the skyline in a different direction from the grand European furnishings at Petrus. The restaurant serves breakfast, and the tall windows provide views across Victoria Harbour.",
+          "Ask about the available breakfast arrangements and a window-facing table when making a reservation. The precise outlook changes with the seat and the weather."
+        ],
+        "keys": [
+          "hong-kong-the-upper-house-hong-kong"
+        ]
       }
     ],
-    "closing": "For an Admiralty stay, this is a breakfast setting worth asking about, particularly when the view of Victoria Harbour is a priority.",
+    "closing": "For a morning in Admiralty, either restaurant offers a reason to spend time over breakfast rather than rush straight into the city. Confirm current service and table availability before booking.",
     "sources": [
       {
         "title": "Petrus - Island Shangri-La, Hong Kong · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/reel/DfcoLpJo0kK/"
+      },
+      {
+        "title": "The Upper House Hong Kong · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DfqYiyBCPgQ/"
+      },
+      {
+        "title": "Salisterra · Official breakfast menu and location",
+        "url": "https://www.upperhouse.com/en/hongkong/restaurants-and-bars/salisterra/"
       }
     ],
     "date": "2026-12-27",
-    "image": "/img/visits/hong-kong-petrus-island-shangri-la-hong-kong.webp",
-    "width": 1564,
+    "image": "/img/journal/petrus-harbour-breakfast-view.webp",
+    "width": 1561,
     "height": 2150,
-    "alt": "Genta and a guest by the tall windows at Restaurant Petrus, Island Shangri-La, Hong Kong"
+    "alt": "Breakfast overlooking Victoria Harbour through the tall windows of Restaurant Petrus, Hong Kong"
   }
 ]
