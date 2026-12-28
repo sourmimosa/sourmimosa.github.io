@@ -101,13 +101,13 @@
     "category": "Itinerary",
     "city": "China",
     "date": "2026-12-28",
-    "image": "/img/journal/china-shanghai-bund-after-dark.webp",
-    "alt": "Genta looking out over the illuminated skyline of Pudong at The Shanghai EDITION",
-    "width": 720,
-    "height": 960,
+    "image": "/img/journal/china-chengdu-lantern-courtyard.webp",
+    "alt": "Genta beneath red lanterns and leafy trees in the timber courtyard at Upper House Chengdu",
+    "width": 1330,
+    "height": 1800,
     "description": "Four first trips through China, from a long weekend in Shanghai to three weeks via Beijing, Xi’an, Chengdu, Jiuzhaigou and Suzhou. Where I’d stay on each route.",
     "intro": [
-      "I have a photograph of Shanghai taken from a hotel chair. On the other side of the glass the Oriental Pearl Tower is lit up, the boats are moving and I’m still sitting there. I’d allowed ten minutes for that view.",
+      "On day seven of a week in China, I’d be packing my bags in Shanghai. On day seven of a fortnight, I’d be arriving in Chengdu, walking through this courtyard under a canopy of red lanterns.",
       "After going back to China again and again, the question I ask friends planning a first trip is how many mornings they have. Three days can give you one glorious uninterrupted morning. Three weeks can give you the time to go all the way into the mountains of Sichuan and spend a day there doing very little.",
       "These are four trips I’d put together from my own stays. I count the day you arrive and the day you leave. For a week or longer, I’d book an arrival in Beijing and fly home from Shanghai."
     ],
@@ -249,10 +249,10 @@
           "I remember the glint of gold on the reception desk. The art at Parkview Green carries on from the lobby into a building you can spend a rainy afternoon exploring. I’d choose it for someone who wants a contemporary counterpoint to two very full days of imperial history. Allow for the ride to the palace."
         ],
         "photo": {
-          "image": "/img/journal/beijing-eclat-gilded-horse.webp",
-          "alt": "A gilded equestrian sculpture in the lobby of Hotel Éclat Beijing",
-          "width": 720,
-          "height": 960
+          "image": "/img/journal/china-beijing-eclat-library.webp",
+          "alt": "Genta with a book in a wood-panelled seating area at Hotel Éclat Beijing, under the steel beams of Parkview Green",
+          "width": 1333,
+          "height": 1800
         },
         "coverage": [
           {
@@ -270,9 +270,9 @@
           "I’d take the room that looks towards the pagoda, even on a brief stay. There’s something lovely about seeing the monument again in the morning light after walking around it the night before. The warriors are well outside the centre, so arrange that journey separately."
         ],
         "photo": {
-          "image": "/img/journal/westin-xian-pagoda-light.webp",
-          "alt": "An illuminated model of the Big Wild Goose Pagoda inside The Westin Xi’an",
-          "width": 1440,
+          "image": "/img/journal/china-xian-westin-courtyard.webp",
+          "alt": "Genta in an embroidered black cloak beside a reflecting pool and rows of red lanterns at The Westin Xi’an",
+          "width": 1350,
           "height": 1800
         },
         "coverage": [
@@ -312,10 +312,10 @@
           "In the villa, the window frames divide the mountains into a series of tall portraits. This is where I’d put the biggest share of a three-week hotel budget. Ask the resort to help arrange both the station transfer and the separate journey to the park entrance."
         ],
         "photo": {
-          "image": "/img/journal/rissai-valley-mountain-window.webp",
-          "alt": "Genta looking through the tall windows of a villa towards the mountains at Rissai Valley",
-          "width": 1080,
-          "height": 1440
+          "image": "/img/journal/china-rissai-valley-tea.webp",
+          "alt": "Afternoon tea beside a mountain-facing window at Rissai Valley, a Ritz-Carlton Reserve",
+          "width": 1350,
+          "height": 1800
         },
         "coverage": [
           {
@@ -354,10 +354,10 @@
           "At Regent, the Oriental Pearl Tower is close enough to feel like part of the room. I’d make the most of that view on the last few days of a longer journey, when a free hour in the afternoon starts to feel precious."
         ],
         "photo": {
-          "image": "/img/visits/shanghai-regent-shanghai-on-the-bund.webp",
-          "alt": "Genta facing the Oriental Pearl Tower from Regent Shanghai on the Bund",
-          "width": 629,
-          "height": 750
+          "image": "/img/journal/china-regent-bund-staircase.webp",
+          "alt": "Genta on the illuminated spiral staircase at Regent Shanghai on the Bund",
+          "width": 1439,
+          "height": 1800
         },
         "coverage": [
           {
