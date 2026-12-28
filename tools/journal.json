@@ -850,13 +850,7 @@
         ],
         "keys": [
           "singapore-mandai-rainforest-resort-by-banyan-tree"
-        ],
-        "photo": {
-          "image": "/img/journal/mandai-rainforest-terrace-trees.webp",
-          "width": 1440,
-          "height": 1920,
-          "alt": "Genta stretched out on a terrace overlooking trees at Mandai Rainforest Resort by Banyan Tree"
-        }
+        ]
       },
       {
         "heading": "Raffles Singapore for heritage and city stays",
@@ -3116,10 +3110,10 @@
       }
     ],
     "category": "City guide",
-    "image": "/img/visits/singapore-mandai-rainforest-resort-by-banyan-tree.webp",
-    "width": 629,
-    "height": 750,
-    "alt": "Curved shingled roofs and lush trees at Mandai Rainforest Resort by Banyan Tree Singapore",
+    "image": "/img/journal/mandai-rainforest-terrace-trees.webp",
+    "width": 1440,
+    "height": 1920,
+    "alt": "Genta stretched out on a terrace overlooking trees at Mandai Rainforest Resort by Banyan Tree",
     "date": "2026-12-27"
   },
   {
