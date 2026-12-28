@@ -450,7 +450,7 @@
   {
     "slug": "twenty-ritz-carlton-hotels-and-reserves",
     "city": "Asia and California",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Twenty Ritz-Carlton Addresses, from the Ayung Valley to Nob Hill",
     "description": "An illustrated notebook of 18 Ritz-Carlton hotels and two Reserves, including a lake in Nikko, a pair of Shanghai city stays and the Pacific at Half Moon Bay.",
     "intro": [
@@ -1926,7 +1926,7 @@
   {
     "slug": "eleven-w-hotels-after-the-lights-come-on",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Eleven W Hotels After the Lights Come On",
     "description": "From bamboo in Seminyak to neon in Osaka, a collection of eleven W hotels and the best places to watch the light change.",
     "intro": [
@@ -2431,7 +2431,7 @@
   {
     "slug": "every-capella-hotel-in-my-portfolio",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Inside Six Capella Hotels",
     "description": "From the curved windows at Galaxy Macau to Ubud’s pool in the trees, six Capella hotels and the details that give each address its own character.",
     "intro": [
@@ -3162,7 +3162,7 @@
   {
     "slug": "the-mandarin-oriental-collection-in-my-travel-archive",
     "city": "Asia and London",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Nine Mandarin Orientals and the View from Inside",
     "description": "A lantern in Taipei, a breakfast window in Hong Kong and a residence in Mayfair are among the details that distinguish nine Mandarin Oriental hotels.",
     "intro": [
@@ -3631,7 +3631,7 @@
   {
     "slug": "the-four-seasons-collection-in-my-travel-archive",
     "city": "Asia and California",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "From Rodeo Drive to Jinji Lake with Four Seasons",
     "description": "From a corner suite above San Francisco to an Italian table in Beijing, seven Four Seasons addresses in photographs and two more on film.",
     "intro": [
@@ -4554,7 +4554,7 @@
   {
     "slug": "the-edition-collection-in-my-travel-archive",
     "city": "Shanghai · Singapore · Tokyo",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Four EDITION Hotels, from the Bund to Tokyo Tower",
     "description": "The rooftops, courtyards and street-level rooms that distinguish the Shanghai, Singapore, Ginza and Toranomon hotels in the Sourmimosa EDITION collection.",
     "intro": [
@@ -5115,7 +5115,7 @@
   {
     "slug": "the-raffles-collection-in-my-travel-archive",
     "city": "Asia and Paris",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Eight Ways to Spend an Afternoon at Raffles",
     "description": "Eight Raffles addresses through the hours between lunch and dinner, from a suite balcony in Paris to the courtyards of Singapore and Jimbaran at dusk.",
     "intro": [
@@ -5527,7 +5527,7 @@
   {
     "slug": "the-st-regis-collection-in-my-travel-archive",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "A Bronze Horse, a Spring and Seven More Reasons to Visit St. Regis",
     "description": "Nine St. Regis hotels in Asia, from the Drawing Room in Kuala Lumpur to the waters of Langkawi and the garden above Honmachi in Osaka.",
     "intro": [
@@ -5966,7 +5966,7 @@
   {
     "slug": "ayana-bali-four-hotels-jakarta-and-flores",
     "city": "Indonesia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Four Choices in Jimbaran and Two More Ways to Stay at AYANA",
     "description": "How to choose between the four AYANA stays on Bali’s Jimbaran cliffs, plus a room in central Jakarta and a sea view off the coast of Flores.",
     "intro": [
@@ -6408,7 +6408,7 @@
   {
     "slug": "the-grand-hyatt-collection-in-my-travel-archive",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Eleven Grand Hyatts and the Pleasure of Getting There",
     "description": "From a garden bridge in Bali to the sky lobby in Kuala Lumpur, eleven Grand Hyatt hotels reveal their character on the way to the room.",
     "intro": [
@@ -6919,7 +6919,7 @@
   {
     "slug": "ten-intercontinental-hotels-what-to-ask-for",
     "city": "Asia, London and San Francisco",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Ten InterContinental Hotels and the Room I’d Ask For",
     "description": "A red Ferris wheel in Osaka, a railway carriage in Khao Yai and a favourite suite in Mayfair, with room notes from ten InterContinental hotels.",
     "intro": [
@@ -7344,9 +7344,9 @@
   {
     "slug": "the-waldorf-astoria-collection-in-my-travel-archive",
     "city": "China and Japan",
-    "category": "Hotels",
-    "title": "Four Waldorf Astorias and the Art of Looking Up",
-    "description": "A gallery on the Bund, hanging chairs over Osaka and a garden in Xiamen offer three very different answers to the question of where to find the best view.",
+    "category": "Hotel Collections",
+    "title": "Five Waldorf Astorias and the Art of Looking Up",
+    "description": "From the chandelier above a Shanghai gallery to the bronze façade in Beijing, five Waldorf Astoria hotels in China and Japan reward a second look.",
     "intro": [
       "In Chengdu a pair of towers framed by my hotel window drew my eye straight to the skyline. In Shanghai it was worth turning away from the river long enough to look up through the hotel itself.",
       "Where’s the best view in a Waldorf Astoria? In Osaka, I’d take my swimming costume to find it."
@@ -7435,6 +7435,28 @@
           "height": 1920,
           "alt": "Genta in front of a painted headboard beneath the illuminated ceiling at Waldorf Astoria Chengdu"
         }
+      },
+      {
+        "heading": "Beijing, a glimpse of bronze off Wangfujing",
+        "paragraphs": [
+          "In the photograph I kept of Waldorf Astoria Beijing, the name runs across a low bronze wall. Look up past the lettering and the same colour climbs the building in long, narrow strips between the windows.",
+          "I came here for dinner at Zijin Mansion. The orange panels behind my table were embroidered with birds. A little further down, on the plate, the kitchen had shaped shrimp dim sum into a golden fish. If I went back to stay, I’d be curious to see how the light falls in the private garden of the Hutong Courtyard Villa."
+        ],
+        "keys": [
+          "beijing-waldorf-astoria-beijing"
+        ],
+        "photo": {
+          "image": "/img/visits/beijing-waldorf-astoria-beijing.webp",
+          "alt": "The bronze entrance sign at Waldorf Astoria Beijing",
+          "width": 720,
+          "height": 900
+        },
+        "coverage": [
+          {
+            "title": "Watch my dinner at Zijin Mansion, Waldorf Astoria Beijing",
+            "url": "https://www.instagram.com/reel/DXwlBUXJb6N/"
+          }
+        ]
       }
     ],
     "closing": "If you have only a few minutes on the Bund, take the detour to the upper gallery. It’s one of those rare places where the light coming into a building can hold its own against the view outside.",
@@ -7458,22 +7480,17 @@
       {
         "title": "Waldorf Astoria Chengdu · Sourmimosa",
         "url": "https://www.instagram.com/p/DfvwJ5GiB66/"
+      },
+      {
+        "title": "Waldorf Astoria Beijing · Hutong suites and villas",
+        "url": "https://www.hilton.com/en-gb/hotels/bjswawa-waldorf-astoria-beijing/rooms/hutong-suites-villas/"
+      },
+      {
+        "title": "Waldorf Astoria Beijing · Zijin Mansion",
+        "url": "https://www.hilton.com/en-gb/hotels/bjswawa-waldorf-astoria-beijing/dining/zijin-mansion/"
       }
     ],
     "date": "2026-12-28",
-    "films": [
-      {
-        "title": "A table at Zijin Mansion in Beijing",
-        "key": "beijing-waldorf-astoria-beijing",
-        "url": "https://www.instagram.com/reel/DXwlBUXJb6N/",
-        "photo": {
-          "image": "/img/visits/beijing-waldorf-astoria-beijing.webp",
-          "alt": "The bronze entrance sign at Waldorf Astoria Beijing",
-          "width": 720,
-          "height": 900
-        }
-      }
-    ],
     "image": "/img/journal/waldorf-xiamen-pool.webp",
     "width": 1440,
     "height": 1919,
@@ -7761,12 +7778,12 @@
   {
     "slug": "the-shangri-la-collection-in-my-travel-archive",
     "city": "Asia",
-    "category": "Hotels",
-    "title": "Six Shangri-La Hotels, from Garden Wings to Harbour Windows",
-    "description": "How the choice of wing, balcony or window changes a Shangri-La stay in Manila, Hong Kong, Bangkok, Singapore and Taipei.",
+    "category": "Hotel Collections",
+    "title": "Seven Shangri-La Hotels, from Victoria Harbour to the Reef at Mactan",
+    "description": "Where I’d ask for a balcony, a garden wing or a higher floor at seven Shangri-La hotels in Manila, Hong Kong, Bangkok, Singapore, Taipei and Cebu.",
     "intro": [
       "At Island Shangri-La in Hong Kong I went straight to the window. Across the harbour, another Shangri-La offered the chance to look back at the same stretch of water from Kowloon.",
-      "In Singapore, choosing a wing can change a stay as much as crossing a harbour. These six addresses are the ones where I’d spend a little extra time with the room descriptions before booking."
+      "In Singapore, choosing a wing can change a stay as much as crossing a harbour. At these seven addresses, I’d spend a little extra time with the room descriptions before booking."
     ],
     "sections": [
       {
@@ -7894,6 +7911,27 @@
           "height": 1528,
           "alt": "The corner bedroom and sunset over Victoria Harbour at Island Shangri-La in Hong Kong"
         }
+      },
+      {
+        "keys": [
+          "cebu-shangri-la-mactan"
+        ],
+        "heading": "Shangri-La Mactan, Cebu",
+        "paragraphs": [
+          "From above, you can follow the curve of the pool through the palms all the way to the strip of sand. I’d book an Ocean Wing Panorama Room for the two chairs on the balcony facing the beach. The question over coffee is how soon to go down to the water. There’s a six-hectare marine sanctuary just offshore, with coral and clams to look for on a morning snorkel."
+        ],
+        "coverage": [
+          {
+            "title": "My film from Shangri-La Mactan, Cebu",
+            "url": "https://www.instagram.com/reel/CfxoCM4lN3J/"
+          }
+        ],
+        "photo": {
+          "image": "/img/journal/cebu-mactan-gardens.webp",
+          "alt": "The pool, palm gardens and shoreline seen from above at Shangri-La Mactan, Cebu",
+          "width": 1280,
+          "height": 720
+        }
       }
     ],
     "closing": "My first question in Hong Kong would be which side of the harbour I want to wake up on. In Singapore and Manila I’d ask where the trees are, and how close I can get to them.",
@@ -7925,22 +7963,17 @@
       {
         "title": "Island Shangri-La, Hong Kong · Sourmimosa",
         "url": "https://www.instagram.com/p/DfcoBM1iKYi/"
+      },
+      {
+        "title": "Shangri-La Mactan, Cebu · Ocean Wing Panorama Room",
+        "url": "https://www.shangri-la.com/en/cebu/mactanresort/rooms-suites/rooms/ocean-wing/ocean-wing-panorama-room/"
+      },
+      {
+        "title": "Shangri-La Mactan, Cebu · Marine sanctuary",
+        "url": "https://www.shangri-la.com/cebu/mactanresort/about/corporate-social-responsibility/sustainability-shine/"
       }
     ],
     "date": "2026-12-28",
-    "films": [
-      {
-        "title": "Shangri-La Mactan, Cebu",
-        "key": "cebu-shangri-la-mactan",
-        "url": "https://www.instagram.com/reel/CfxoCM4lN3J/",
-        "photo": {
-          "image": "/img/journal/cebu-mactan-gardens.webp",
-          "alt": "The pool, palm gardens and shoreline seen from above at Shangri-La Mactan, Cebu",
-          "width": 1280,
-          "height": 720
-        }
-      }
-    ],
     "image": "/img/journal/shangri-la-bangkok-palm-garden.webp",
     "width": 1440,
     "height": 1920,
@@ -8121,7 +8154,7 @@
   {
     "slug": "andaz-five-hotels-and-their-neighbourhoods",
     "city": "Asia and California",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "How Five Andaz Hotels Bring the Neighbourhood Inside",
     "description": "From the lanes of Xujiahui to a corner suite on Sunset Boulevard, the details that tell you where you are in five Andaz hotels.",
     "intro": [
@@ -8492,7 +8525,7 @@
   {
     "slug": "the-banyan-tree-collection-in-my-travel-archive",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Five Banyan Tree Hotels with a Different Idea of a Garden",
     "description": "Bamboo in Kyoto, a forest in Bali and a reservoir in Singapore connect this collection of five Banyan Tree hotels and retreats.",
     "intro": [
@@ -8914,12 +8947,12 @@
   {
     "slug": "a-table-at-seven-jw-marriott-hotels",
     "city": "Asia",
-    "category": "Hotels",
-    "title": "Seven JW Marriott Hotels and the Art of Meeting for a Meal",
-    "description": "Cantonese cooking in Admiralty, jazz by a lake in Hanoi and a plate of batagor in Jakarta. Seven ideas for getting friends together over a meal.",
+    "category": "Hotel Collections",
+    "title": "Eight JW Marriott Hotels and the Art of Meeting for a Meal",
+    "description": "Dim sum in Medan, jazz by a lake in Hanoi and a seat at the teppan in Surabaya. Eight ideas for getting friends together over a meal.",
     "intro": [
       "Read a little further than the word “goose” on a menu in Hong Kong and you may find aged radish, dried fish roe and saffron. It’s details like these that make me want to go through the menu at Man Ho twice before ordering.",
-      "These are the tables I’d suggest for a get-together at seven JW Marriott hotels, from a long dim sum lunch in Medan to an evening of French cooking and jazz in Hanoi."
+      "These are the tables I’d suggest for a get-together at eight JW Marriott hotels, from a long dim sum lunch in Medan to an evening of French cooking and jazz in Hanoi."
     ],
     "sections": [
       {
@@ -9068,6 +9101,27 @@
           "height": 1800,
           "alt": "A potted plant silhouetted against the glass office towers of Mega Kuningan at JW Marriott Jakarta"
         }
+      },
+      {
+        "keys": [
+          "surabaya-jw-marriott-surabaya"
+        ],
+        "heading": "Surabaya, side by side at Imari",
+        "paragraphs": [
+          "There’s a particular pleasure in taking a friend to dinner and sitting side by side. At Imari, the Japanese restaurant at JW Marriott Hotel Surabaya, I’d ask for two places at the teppan and order seafood. You can pick up the conversation between courses, then turn back together at the sound of the next piece hitting the hot plate. For a quieter evening, I’d move over to the sushi bar."
+        ],
+        "coverage": [
+          {
+            "title": "My film from JW Marriott Surabaya",
+            "url": "https://www.instagram.com/reel/CgPFaQ_u0H_/"
+          }
+        ],
+        "photo": {
+          "image": "/img/visits/surabaya-jw-marriott-surabaya.webp",
+          "alt": "Morning light through the sheer curtains of a guest room at JW Marriott Hotel Surabaya",
+          "width": 629,
+          "height": 750
+        }
       }
     ],
     "closing": "If I were arranging dinner for a few friends who’d never met, I’d start at Man Ho. Deciding what to share should give everyone plenty to talk about before the first dish arrives.",
@@ -9107,22 +9161,13 @@
       {
         "title": "JW Marriott Surabaya · My original review",
         "url": "https://maps.app.goo.gl/iQFw1mpNvXTufFo29"
+      },
+      {
+        "title": "JW Marriott Hotel Surabaya · Imari Japanese Restaurant",
+        "url": "https://www.marriott.com/en-us/hotels/subjw-jw-marriott-hotel-surabaya/dining/"
       }
     ],
     "date": "2026-12-28",
-    "films": [
-      {
-        "title": "JW Marriott Surabaya",
-        "key": "surabaya-jw-marriott-surabaya",
-        "url": "https://www.instagram.com/reel/CgPFaQ_u0H_/",
-        "photo": {
-          "image": "/img/visits/surabaya-jw-marriott-surabaya.webp",
-          "alt": "Morning light through the sheer curtains of a guest room at JW Marriott Hotel Surabaya",
-          "width": 629,
-          "height": 750
-        }
-      }
-    ],
     "image": "/img/journal/jw-marriott-hong-kong-harbour-window.webp",
     "width": 1440,
     "height": 1920,
@@ -9447,7 +9492,7 @@
   {
     "slug": "the-conrad-collection-in-my-travel-archive",
     "city": "Asia · London · Los Angeles",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Eight Conrad Hotels and a Day Out from Each One",
     "description": "Eight outings from Conrad hotels, including a birthday in Tokyo, a concert across the road in Los Angeles and a day among the lakes of Sichuan.",
     "intro": [
@@ -9990,7 +10035,7 @@
   {
     "slug": "seven-luxury-collection-hotels-beyond-the-front-door",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "The First Hour Outside Seven Luxury Collection Hotels",
     "description": "A dawn walk among the deer in Nara, a boat off Lombok and a closer look at Bugis in Singapore, with four more ideas for an hour outdoors.",
     "intro": [
@@ -10429,7 +10474,7 @@
   {
     "slug": "the-sofitel-collection-in-my-travel-archive",
     "city": "Asia and Paris",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "From Hanoi to Paris, Six Sofitel Addresses on Foot",
     "description": "Walk from the Metropole to Hoan Kiem Lake, follow the water in Seoul and Nusa Dua, and find the fashion houses around Sofitel Paris Le Faubourg.",
     "intro": [
@@ -10866,13 +10911,14 @@
   },
   {
     "slug": "swissotel-jakarta-pik-avenue-or-mega-kuningan",
-    "city": "Jakarta",
-    "title": "Swissôtel Jakarta PIK Avenue or Swissôtel Living Mega Kuningan?",
-    "category": "Hotels",
-    "description": "I took my laptop to both Swissôtels in Jakarta. The difference between the two became clear as soon as I pulled up a chair for breakfast.",
+    "city": "Jakarta · Osaka · Singapore",
+    "title": "Four Swissôtels and the First Hour After Check-in",
+    "category": "Hotel Collections",
+    "description": "Two tables in Jakarta, the trains beneath Namba and a balcony over Marina Bay. How I’d choose a Swissôtel for a stopover, a long stay or a first visit.",
     "intro": [
       "My laptop turns up in the photographs from both Swissôtels I tried in Jakarta. You can tell quite a lot about the kind of trip I’d plan at each one by looking at the table underneath it.",
-      "In Pantai Indah Kapuk, a small round table fits into the corner of a window. In Mega Kuningan I could have invited friends over for breakfast and still had space to work."
+      "In Pantai Indah Kapuk, a small round table fits into the corner of a window. In Mega Kuningan I could have invited friends over for breakfast and still had space to work.",
+      "In Osaka and Singapore I’d make the same decision by looking out of the window. In one photograph you can trace the train tracks almost to the foot of the hotel. In the other you can pick out the ships beyond Marina Bay."
     ],
     "sections": [
       {
@@ -10918,9 +10964,53 @@
           "height": 1920,
           "alt": "Genta on a curved sofa looking out at the towers from Swissôtel Living Jakarta Mega Kuningan"
         }
+      },
+      {
+        "heading": "Osaka, straight off the train at Namba",
+        "paragraphs": [
+          "Look at the bottom left of my photograph from Swissôtel Nankai Osaka. The lines running through the city are the best argument I have for staying here on a first trip. Take the Nankai train from Kansai Airport to Namba and, by the time you step off, your hotel is already overhead.",
+          "With a late afternoon arrival I’d leave the suitcase upstairs and go straight out to eat. You can spend a good part of the evening wandering the streets around Namba before you have to work out how to get anywhere else in Osaka."
+        ],
+        "keys": [
+          "osaka-swissotel-nankai-osaka"
+        ],
+        "photo": {
+          "image": "/img/visits/osaka-swissotel-nankai-osaka.webp",
+          "width": 900,
+          "height": 1600,
+          "alt": "The Osaka skyline and the tracks at Namba seen from Swissôtel Nankai Osaka"
+        },
+        "coverage": [
+          {
+            "title": "Watch my film from Swissôtel Nankai Osaka",
+            "url": "https://www.instagram.com/reel/C8hD9MfyZSq/"
+          }
+        ]
+      },
+      {
+        "heading": "Singapore, an evening on the balcony",
+        "paragraphs": [
+          "At Swissôtel The Stamford I’d try to check in before sunset. In daylight you can see the two spiky domes of the Esplanade almost at your feet, the curve of the bay and, in the distance, a whole fleet of ships. I’d want a second look once the lights came on.",
+          "There’s a small distinction worth making when you book. The 40-square-metre Premier Marina Bay Room has a balcony, but the outlook can be towards the Singapore River or the bay. If you’re after the angle in my photograph, I’d send it to the hotel and ask which rooms face that way."
+        ],
+        "keys": [
+          "singapore-swissotel-the-stamford-singapore"
+        ],
+        "photo": {
+          "image": "/img/visits/singapore-swissotel-the-stamford-singapore.webp",
+          "width": 1346,
+          "height": 1679,
+          "alt": "Marina Bay, the Esplanade and Singapore’s business district as seen from Swissôtel The Stamford"
+        },
+        "coverage": [
+          {
+            "title": "See my photographs from Swissôtel The Stamford",
+            "url": "https://www.instagram.com/p/C0S8eo1rPHi/"
+          }
+        ]
       }
     ],
-    "closing": "If I’m packing up again in the morning, I’d take the window seat in PIK. If I’m unpacking properly, the washing machine in Mega Kuningan gets my vote.",
+    "closing": "I can tell how long I’m likely to stay in Jakarta by which table I want for breakfast. For a single evening away, it’s the choice between heading straight out into Namba and watching the lights come on over Marina Bay.",
     "sources": [
       {
         "title": "My photographs from Swissôtel Jakarta PIK Avenue",
@@ -10933,6 +11023,22 @@
       {
         "title": "My photographs from Swissôtel Living Jakarta Mega Kuningan",
         "url": "https://www.instagram.com/p/DI6XSHMJcox/"
+      },
+      {
+        "title": "Watch my film from Swissôtel Nankai Osaka",
+        "url": "https://www.instagram.com/reel/C8hD9MfyZSq/"
+      },
+      {
+        "title": "See my photographs from Swissôtel The Stamford",
+        "url": "https://www.instagram.com/p/C0S8eo1rPHi/"
+      },
+      {
+        "title": "Swissôtel Nankai Osaka · Airport and station access",
+        "url": "https://swissotelnankaiosaka.com/swissotel-nankai-osaka/faq/"
+      },
+      {
+        "title": "Swissôtel The Stamford · Premier Marina Bay Room",
+        "url": "https://www.swissotel.com/hotels/singapore-stamford/accommodation/premier-marina-bay-room/"
       }
     ],
     "date": "2026-12-28",
@@ -11051,7 +11157,7 @@
   {
     "slug": "the-park-hyatt-collection-in-my-travel-archive",
     "city": "Bangkok · Kuala Lumpur · London",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Three Park Hyatts, Three Ways to See a City",
     "description": "What stayed with me at Park Hyatt Bangkok, Park Hyatt Kuala Lumpur and Park Hyatt London River Thames, from a rooftop bar to a riverside suite.",
     "intro": [
@@ -11210,7 +11316,7 @@
   {
     "slug": "five-autograph-collection-hotels-in-five-objects",
     "city": "Asia and Dubai",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Five Autograph Collection Hotels in Five Objects",
     "description": "A railway roof, a clawfoot bath, a glass of tamarind, a crisp lumpia and a connecting door tell the stories of five very different hotels.",
     "intro": [
@@ -11527,7 +11633,7 @@
   {
     "slug": "five-kempinski-hotels-where-to-look",
     "city": "Southeast Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "Five Kempinski Hotels Worth a Second Look",
     "description": "A fountain in Jakarta, two Bangkok gardens, a hidden Merlion in Singapore and a table beneath the fish in Nusa Dua.",
     "intro": [
@@ -11833,13 +11939,13 @@
   },
   {
     "slug": "the-upper-house-from-hong-kong-to-shanghai",
-    "city": "Hong Kong · Shanghai",
-    "title": "Two Views from Upper House, Hong Kong and Shanghai",
-    "category": "Hotels",
-    "description": "A timber frame above Victoria Harbour and a series of terraces over Jing’an reveal two very different ways to spend an afternoon above the city.",
+    "city": "Hong Kong · Shanghai · Chengdu",
+    "title": "Upper House in Three Photographs, from Hong Kong to Chengdu",
+    "category": "Hotel Collections",
+    "description": "A harbour framed in timber, a terrace over Jing’an and an oval of light in the water. Three photographs from Upper House in Hong Kong, Shanghai and Chengdu.",
     "intro": [
-      "I came to Upper House Hong Kong after visiting the houses in Chengdu and Shanghai. In Admiralty, a screen of slender timber slats rises behind the bed. In the next room, the harbour wraps around the corner of the sofa.",
-      "In Shanghai, I took my camera outside. From the penthouse terrace the ship-shaped outline of The Louis cuts across a sea of people on the street below. Both pictures make a good argument for choosing a room by the way it frames the city."
+      "I came to Upper House Hong Kong after visiting the houses in Chengdu and Shanghai. In Admiralty, I had my photograph taken beside the timber screen behind the bed. A few steps away, the same warm wood frames a sweep of Victoria Harbour.",
+      "In Shanghai, I took my camera outside. From the penthouse terrace the ship-shaped outline of The Louis cuts across a sea of people on the street below. The third photograph comes from Chengdu. There isn’t a patch of sky in it."
     ],
     "sections": [
       {
@@ -11881,9 +11987,31 @@
             "url": "https://www.instagram.com/p/DclMy-8CV2S/"
           }
         ]
+      },
+      {
+        "heading": "Chengdu, an oval of light in the water",
+        "paragraphs": [
+          "At Upper House Chengdu, I managed to get the ceiling of the swimming pool into the same photograph twice. Look at the narrow arc of gold at the bottom of the frame. It’s the reflection of one of the rings of light overhead.",
+          "Upstairs, the courtyard is all straight lines. Dark brick walls and bamboo mark the short distance between the shops of Taikoo Li and a table at Mi Xun Teahouse. I’d order tea here after a swim and leave enough of the afternoon for the vegetarian Sichuan cooking, inspired by the kitchens of nearby Daci Temple."
+        ],
+        "keys": [
+          "chengdu-the-upper-house-chengdu"
+        ],
+        "photo": {
+          "image": "/img/journal/upper-house-chengdu-indoor-pool.webp",
+          "alt": "Rings of gold light reflected in the indoor swimming pool at Upper House Chengdu",
+          "width": 720,
+          "height": 960
+        },
+        "coverage": [
+          {
+            "title": "See the original photographs · Chengdu",
+            "url": "https://www.instagram.com/p/DZzOdrZn6HL/"
+          }
+        ]
       }
     ],
-    "closing": "I’d ask about the harbour aspect in Hong Kong and the outdoor seating in Shanghai. The terraces belong to the penthouse in this story, so it’s worth looking at the exact room before you book.",
+    "closing": "I’d ask about the harbour aspect in Hong Kong and check the exact room in Shanghai, where those terraces belonged to the penthouse. In Chengdu, I’d leave enough time for a swim.",
     "sources": [
       {
         "title": "The Upper House Hong Kong · Original Sourmimosa coverage",
@@ -11896,6 +12024,18 @@
       {
         "title": "See the original photographs · Hong Kong",
         "url": "https://www.instagram.com/p/DfqYiyBCPgQ/?img_index=4"
+      },
+      {
+        "title": "See the original photographs · Chengdu",
+        "url": "https://www.instagram.com/p/DZzOdrZn6HL/"
+      },
+      {
+        "title": "Upper House Chengdu · The courtyard and the hotel",
+        "url": "https://www.upperhouse.com/en/chengdu/"
+      },
+      {
+        "title": "Upper House Chengdu · Mi Xun Teahouse",
+        "url": "https://www.upperhouse.com/en/chengdu/restaurants-and-bars/mi-xun-teahouse/"
       }
     ],
     "date": "2026-12-28",
@@ -12026,7 +12166,7 @@
   {
     "slug": "seven-sheraton-hotels-how-to-time-a-visit",
     "city": "Southeast Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "From a Jakarta Stopover to Sunset on Manila Bay at Seven Sheratons",
     "description": "A lakeside jog near Jakarta airport, a boat across Bangkok and the best hour for a top-floor seat in Manila, with four more stops along the way.",
     "intro": [
@@ -12396,12 +12536,12 @@
   {
     "slug": "seven-pullman-hotels-what-to-order-nearby",
     "city": "Southeast Asia",
-    "category": "Hotels",
-    "title": "Seven Pullman Hotels and a Lunch Break Worth Taking",
-    "description": "Chendol crème brûlée on Orchard Road, a crab lunch in Kuala Lumpur and a terrace by the pool in West Jakarta, with a detour to the beaches of Bali and Lombok.",
+    "category": "Hotel Collections",
+    "title": "Eight Pullman Hotels and a Lunch Break Worth Taking",
+    "description": "Chendol crème brûlée in Singapore, crab in Kuala Lumpur and two very different lunch stops in Jakarta, with a detour to the beaches of Bali and Lombok.",
     "intro": [
       "The part of a shopping trip I’m happiest to plan is lunch. On Singapore’s Orchard Road I’d happily work backwards from dessert, particularly if a spoon can still uncover the flavours of chendol under a thin sheet of caramel.",
-      "Here are seven Pullman addresses to build a day around, starting in the busiest shopping streets and finishing with two beaches in Indonesia."
+      "Here are eight Pullman addresses to build a day around, starting in the busiest shopping streets and finishing with two beaches in Indonesia."
     ],
     "sections": [
       {
@@ -12465,6 +12605,27 @@
           "width": 1440,
           "height": 1800,
           "alt": "Large stones surrounded by raked gravel in a garden at Pullman Jakarta Central Park"
+        }
+      },
+      {
+        "keys": [
+          "jakarta-pullman-jakarta-thamrin"
+        ],
+        "heading": "Central Jakarta, a pause on Thamrin at Sana Sini",
+        "paragraphs": [
+          "When one friend wants to shop at Grand Indonesia and another has plans at Plaza Indonesia, I’d give them a time to meet at Sana Sini. The restaurant at Pullman Jakarta Indonesia sits close to both malls, by the Hotel Indonesia roundabout. On a weekday, I’d make a circuit of the open kitchens before picking up a plate. It’s worth seeing what’s being carved before committing to lunch."
+        ],
+        "coverage": [
+          {
+            "title": "My film from Pullman Jakarta Indonesia on Thamrin",
+            "url": "https://www.instagram.com/reel/C7esrYmBMd1/"
+          }
+        ],
+        "photo": {
+          "image": "/img/visits/jakarta-pullman-jakarta-thamrin.webp",
+          "alt": "Sculptural seating and a glass chandelier at Pullman Jakarta Indonesia Thamrin CBD",
+          "width": 478,
+          "height": 750
         }
       },
       {
@@ -12589,22 +12750,13 @@
       {
         "title": "Pullman Lombok Merujani Mandalika Beach Resort · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/CquojdWrgCA/"
+      },
+      {
+        "title": "Pullman Jakarta Indonesia · Sana Sini",
+        "url": "https://www.pullmanjakartaindonesia.com/restaurants-and-bars/sana-sini/"
       }
     ],
     "date": "2026-12-28",
-    "films": [
-      {
-        "title": "Pullman Jakarta Indonesia on Thamrin",
-        "key": "jakarta-pullman-jakarta-thamrin",
-        "url": "https://www.instagram.com/reel/C7esrYmBMd1/",
-        "photo": {
-          "image": "/img/visits/jakarta-pullman-jakarta-thamrin.webp",
-          "alt": "Sculptural seating and a glass chandelier at Pullman Jakarta Indonesia Thamrin CBD",
-          "width": 478,
-          "height": 750
-        }
-      }
-    ],
     "image": "/img/journal/pullman-orchard-geometric-art.webp",
     "width": 1440,
     "height": 1800,
@@ -12774,7 +12926,7 @@
   {
     "slug": "six-westin-hotels-a-free-afternoon",
     "city": "Asia",
-    "category": "Hotels",
+    "category": "Hotel Collections",
     "title": "An Afternoon to Spare at Six Westin Hotels",
     "description": "What fits between lunch and dinner at six Westins, from a museum inside a hotel in Xi’an to a swim level with the treetops in Ubud.",
     "intro": [

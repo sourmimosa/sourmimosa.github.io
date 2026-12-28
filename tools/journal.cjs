@@ -22,7 +22,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
    for(const s of p.sources) assert(new URL(s.url).protocol==='https:')
  }
  const label=p=>'<span class="tag j-kicker">'+e(p.city)+' &nbsp; / &nbsp; '+e(p.category)+'</span>'
- const image=(p,first=false)=>'<figure><img src="'+e(p.image)+'" alt="'+e(p.alt)+'" width="'+p.width+'" height="'+p.height+'" decoding="async" '+(first?'fetchpriority="high"':'loading="lazy"')+'></figure>'
+ const image=(p,first=false)=>'<figure><img src="'+e(p.image)+'" alt="'+e(p.alt)+'" width="'+p.width+'" height="'+p.height+'" decoding="async" '+(first?'fetchpriority="high"':'loading="lazy"')+'>'+(p.credit?'<figcaption class="tag" style="display:block;margin-top:.6em">'+e(p.credit)+'</figcaption>':'')+'</figure>'
  const tile=(p,tag='h2')=>'<a class="j-card" href="'+path(p)+'">'+image(p)+label(p)+'<'+tag+'>'+e(p.title)+'</'+tag+'></a>'
  // The Journal lead and initial index follow the handpicked editorial order.
  const latest=[...posts]
@@ -42,7 +42,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
      const token='"'+field+'" content="'; assert(html.includes(token),field)
      html=html.replace(new RegExp('("'+field+'" content=")[^"]*'),(_,s)=>s+e(value))
    }
-   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=1"><script defer src="/journal-index.js?v=3"></script></head>')
+   if(!entry)html=html.replace('</head>','<link rel="stylesheet" href="/journal-index.css?v=2"><script defer src="/journal-index.js?v=4"></script></head>')
    assert(html.split('<h1').length===2&&html.includes('href="'+canonical+'"'))
    write(route.slice(1)+'index.html',html);pages.push(route)
  }
@@ -95,7 +95,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
        const nights=t.stages.map(([city,d])=>e(city)+' ('+d+')').join(' · ')
        return '<h2 style="scroll-margin-top:120px" id="days-'+t.days+'">'+t.days+' days<br><i>'+e(t.line)+'</i></h2><div style="border-left:1px solid #988363;padding-left:1.15em;margin:1.6em 0 2em"><span class="tag">'+(t.days-1)+' nights</span><div style="margin-top:5px">'+nights+'</div></div>'+t.paragraphs.map(text=>'<p>'+e(text).replace(/^(Days? [0-9]+(?: to [0-9]+)?\.) /,'<strong>$1</strong> ')+'</p>').join('')+'<p><a class="tag" href="#stays">Where to stay</a></p>'
      }).join('')+'<h2 id="stays" style="scroll-margin-top:120px;border-top:1px solid var(--rule);padding-top:1em"><i>Where to stay</i></h2>':''
-   const body=paras(p.intro)+travel+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+[s.photo,...(s.extraPhotos||[])].filter(uniquePhoto).map(m=>'<div class="j-section-photo" style="margin:1.5em 0">'+image(m)+'</div>').join('')+(s.coverage||[]).map(c=>'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(c.url)+'">'+e(c.title)+'</a></p>').join('')+'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>').join('')+'<p class="j-end">'+e(p.closing)+'</p>'
+   const body=paras(p.intro)+travel+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+[s.photo,...(s.extraPhotos||[])].filter(uniquePhoto).map(m=>'<div class="j-section-photo" style="margin:1.5em 0">'+image(m)+'</div>').join('')+(s.coverage||[]).map(c=>'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(c.url)+'">'+e(c.title)+'</a></p>').join('')+(s.keys.length?'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>':'')).join('')+'<p class="j-end">'+e(p.closing)+'</p>'
    const films=p.films?.length?'<aside aria-label="On film"><h2>On film</h2>'+p.films.map(f=>(uniquePhoto(f.photo)?'<div class="j-section-photo" style="margin:1.5em 0">'+image(f.photo)+'</div>':'')+'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(f.url)+'">Watch on Instagram · '+e(f.title)+'</a></p><div class="j-places"><span class="tag">In the archive</span>'+link(f.key)+'</div>').join('')+'</aside>':''
    const refs='<aside class="j-notes"><p>This guide draws on the Sourmimosa archive, which includes hosted stays and meals.</p><details><summary>Sources and booking information</summary><ul>'+p.sources.map(s=>'<li><a rel="noopener" href="'+e(s.url)+'">'+e(s.title)+'</a></li>').join('')+'</ul></details></aside>'
    const next=[...posts.slice(i+1),...posts.slice(0,i)].sort((a,b)=>Number(b.city===p.city)-Number(a.city===p.city)).slice(0,2)
