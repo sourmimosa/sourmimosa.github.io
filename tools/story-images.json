@@ -265,9 +265,9 @@
   "Andaz One Bangkok, Bangkok"
  ],
  "bangkok-banyan-tree-bangkok": [
-  525,
-  750,
-  "Illuminated rooftop bar at Banyan Tree Bangkok at night"
+  1440,
+  1800,
+  "A broad window seat in afternoon light at Banyan Tree Bangkok"
  ],
  "bangkok-caleo-the-ritz-carlton-bangkok": [
   629,
@@ -1025,9 +1025,9 @@
   "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur"
  ],
  "kuala-lumpur-park-hyatt-kuala-lumpur": [
-  720,
-  900,
-  "Park Hyatt Kuala Lumpur, Kuala Lumpur"
+  1440,
+  1920,
+  "Genta by the window facing the Petronas Twin Towers at Park Hyatt Kuala Lumpur"
  ],
  "kuala-lumpur-pool-bar-grill-four-seasons-kuala-lumpur": [
   629,
@@ -1075,9 +1075,9 @@
   "Genta in the WET Deck pool at W Kuala Lumpur with the Petronas Twin Towers in the background"
  ],
  "kyoto-banyan-tree-higashiyama-kyoto": [
-  720,
-  900,
-  "Banyan Tree Higashiyama Kyoto, Kyoto"
+  3072,
+  4096,
+  "Genta at the broad window overlooking Kyoto rooftops from Banyan Tree Higashiyama Kyoto"
  ],
  "kyoto-blue-bottle-kyoto": [
   518,
@@ -1150,9 +1150,9 @@
   "Genta by the marble coffee table and fireplace in the Conrad Suite at Conrad London St. James"
  ],
  "london-da-terra": [
-  720,
-  900,
-  "Da Terra, London"
+  1152,
+  1536,
+  "A carefully plated tasting-menu course with red ingredients, colourful droplets and delicate garnishes at Da Terra, London"
  ],
  "london-dinner-by-heston-blumenthal-mo-hyde-park-london": [
   720,
@@ -1255,14 +1255,14 @@
   "8 1/2 Otto e Mezzo Bombana Macau - Galaxy Macau, Macau"
  ],
  "macau-banyan-tree-macau": [
-  720,
-  900,
-  "Banyan Tree Macau, Macau"
+  1440,
+  1920,
+  "Genta in the indoor pool beneath a crystal ceiling installation at Banyan Tree Macau"
  ],
  "macau-capella-at-galaxy-macau": [
-  629,
-  750,
-  "Genta by the curved windows of a suite at Capella at Galaxy Macau"
+  1440,
+  1920,
+  "Genta beside curved glass overlooking the city from a suite at Capella at Galaxy Macau"
  ],
  "macau-grand-lisboa-palace-resort": [
   1573,
@@ -1284,10 +1284,20 @@
   750,
   "A painted gold folding fan in the guest room at Mandarin Oriental, Macau"
  ],
+ "macau-morpheus-city-of-dreams": [
+  1720,
+  2150,
+  "Genta in front of the geometric steel lattice at Morpheus, City of Dreams, Macau"
+ ],
  "macau-palace-garden-grand-lisboa-palace-resort": [
   1613,
   2150,
   "A set table beneath the crystal chandelier and floral wall panel at Palace Garden, Grand Lisboa Palace Resort Macau."
+ ],
+ "macau-raffles-at-galaxy-macau": [
+  1613,
+  2150,
+  "Genta beside a black grand piano under the crystal chandelier at Raffles at Galaxy Macau"
  ],
  "macau-the-ritz-carlton-macau": [
   629,
@@ -1499,6 +1509,11 @@
   750,
   "Genta seated by the window above the Han River at SIGNIEL Seoul"
  ],
+ "seoul-sofitel-ambassador-seoul": [
+  1440,
+  1920,
+  "Warm evening light in a curved sitting room at Sofitel Ambassador Seoul"
+ ],
  "shanghai-j-hotel-shanghai-tower": [
   629,
   750,
@@ -1538,6 +1553,11 @@
   629,
   750,
   "Tiered chandelier over the seating area at The St. Regis on the Bund, Shanghai"
+ ],
+ "shanghai-w-shanghai-the-bund": [
+  1440,
+  1920,
+  "The Pudong skyline across the Huangpu from the pool at W Shanghai, The Bund"
  ],
  "shanghai-waldorf-astoria-shanghai-on-the-bund": [
   629,
@@ -1650,9 +1670,9 @@
   "Glazed chops with diced garnish on a white plate at 85TD in Taipei"
  ],
  "taipei-capella-taipei": [
-  629,
-  750,
-  "The curved staircase and wooden sculpture at Capella Taipei"
+  1440,
+  1919,
+  "Genta with a birthday cake and fruit at a table in his room at Capella Taipei"
  ],
  "taipei-chuan-ya": [
   629,

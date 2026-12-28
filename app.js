@@ -16,7 +16,7 @@ const stories=[
  ["louvre","Hotels","Paris","visits/paris-grand-hotel-du-louvre","A corner suite at Grand Hôtel du Louvre","Grand Hôtel du Louvre","","louvre"],
  ["monceau","Hotels","Paris","visits/paris-raffles-le-royal-monceau-paris","A balcony at Le Royal Monceau","Raffles Le Royal Monceau Paris","","raffles-20"],
  ["clarence","Dining","Paris","visits/paris-le-clarence","A table at Le Clarence","Le Clarence","","lcroom-0"],
- ["plaza","Dining","Paris","dining","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
+ ["plaza","Dining","Paris","visits/paris-la-grande-table-plaza-athenee","Lunch at Hôtel Plaza Athénée","La Grande Table - Plaza Athénée","Hotel_Plaza"],
  ["royal","Hotels","London","visits/london-hotel-cafe-royal","Inside Hotel Café Royal","Hotel Café Royal","","visits/london-hotel-cafe-royal-salon"],
  ["milestone","Hotels","London","visits/london-the-milestone-hotel","The Milestone in Kensington","The Milestone Hotel"],
  ["hyde","Hotels","London","visits/london-mandarin-oriental-hyde-park-london","A Knightsbridge landmark","Mandarin Oriental Hyde Park, London"],
