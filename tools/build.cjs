@@ -17,11 +17,16 @@ async function build(){
  })
  await p.goto(url+'/');await p.waitForSelector('.hero',{state:'attached',timeout:6000})
  const media=JSON.parse(read('tools/story-images.json'))
+ const films=JSON.parse(read('tools/story-videos.json'))
  for(const [key,[w,h]] of Object.entries(media)){
   assert(/^[a-z0-9-]+$/.test(key)&&w>0&&h>0,'Invalid story image '+key)
   assert(fs.statSync('img/visits/'+key+'.webp').size>0,'Missing original '+key)
  }
- await p.evaluate(items=>{for(const [key,meta] of Object.entries(items))storyPhotos.set(key,meta)},media)
+ for(const [key,[w,h,alt]] of Object.entries(films)){
+  assert(/^[a-z0-9-]+$/.test(key)&&w>0&&h>0&&alt&&!media[key],'Invalid or conflicting story film '+key)
+  assert(fs.statSync('img/visits/'+key+'.mp4').size>0,'Missing original film '+key)
+ }
+ await p.evaluate(({images,videos})=>{for(const [key,meta] of Object.entries(images))storyPhotos.set(key,meta);for(const [key,meta] of Object.entries(videos))storyVideos.set(key,meta)},{images:media,videos:films})
  const {rows,places,books,edits}=await p.evaluate(()=>({rows:[...byStory].map(([key,a])=>[storyURL(a).slice(1),key,displayName(a),a.city,a.category]),places:cities(),books:regions(),edits:guides}))
  const routes={},pages=[]
  function def(route,pathname,title,info,group,kind='WebPage'){
@@ -73,28 +78,30 @@ async function build(){
  }
  }
  if(main.querySelectorAll('h1').length!==1||main.querySelector('[role="alert"]'))throw Error('Invalid '+route)
- result.push({body:main.innerHTML,first:main.querySelector('.prose p')?.textContent,photo:kind==='Article'?(main.querySelector('.story .plate img')?.getAttribute('src')||main.querySelector('.story video')?.getAttribute('poster')):main.querySelector('.guide-kv')?.getAttribute('poster')||main.querySelector('img')?.getAttribute('src')?.replace(/^\//,'').replace(/-thumb\.webp$/,'.webp'),alt:kind==='Article'?(main.querySelector('.story .plate img')?.alt||main.querySelector('.story video')?.getAttribute('aria-label')):main.querySelector('.guide-kv')?.getAttribute('aria-label')||main.querySelector('img')?.alt})
+ result.push({body:main.innerHTML,video:kind==='Article'?main.querySelector('.story video')?.getAttribute('src'):null,first:main.querySelector('.prose p')?.textContent,photo:kind==='Article'?(main.querySelector('.story .plate img')?.getAttribute('src')||main.querySelector('.story video')?.getAttribute('poster')):main.querySelector('.guide-kv')?.getAttribute('poster')||main.querySelector('img')?.getAttribute('src')?.replace(/^\//,'').replace(/-thumb\.webp$/,'.webp'),alt:kind==='Article'?(main.querySelector('.story .plate img')?.alt||main.querySelector('.story video')?.getAttribute('aria-label')):main.querySelector('.guide-kv')?.getAttribute('aria-label')||main.querySelector('img')?.alt})
  }return result
  },block)
  for(const [i,{route,pathname,title,info,group,kind}] of block.entries()){
- const {body,first,photo,alt}=content[i],canonical=url+pathname
+ const {body,first,photo,alt,video}=content[i],canonical=url+pathname
  let description=info||first
  if(description.length>180)description=description.slice(0,173).replace(/\s+\S*$/,'')+'…'
  if(desc.has(description))description=title+'. '+description
  desc.add(description)
  const headline=title+(titles.has(title)?' | '+group:'');titles.add(headline)
  const fullTitle=headline+(route==='home'?'':' | Sourmimosa')
- if(kind==='Article'&&!photo)withoutMedia.push(pathname)
+ if(kind==='Article'&&!photo&&!video)withoutMedia.push(pathname)
  const pic=photo&&!photo.startsWith('partners/')?photo:'img/share.jpg'
  const schema={'@context':'https://schema.org','@type':kind,url:canonical,name:headline,description,inLanguage:'en',publisher:{'@type':'Organization',name:'Sourmimosa',url:url+'/'}}
  const person={'@type':'Person',name:'Genta Mansyur',url:url+'/about/'}
  if(kind==='ProfilePage')schema.mainEntity=person
  if(kind==='Article')Object.assign(schema,{headline,author:person,mainEntityOfPage:canonical,...(photo?{image:url+'/'+photo}:{})})
+ if(kind==='Article'&&video&&!photo)schema.video={'@type':'VideoObject',name:alt||headline,contentUrl:url+'/'+video,encodingFormat:'video/mp4'}
  const tags={'description':description,'og:type':kind==='Article'?'article':'website','og:title':fullTitle,'og:description':description,'og:image':url+'/'+pic,'og:image:alt':photo===pic?alt:'Sourmimosa by Genta Mansyur'}
  let html=layout.replace(/<meta property="og:image:(width|height)"[^>]*>\s*/g,'').replace(/<title>.*?<\/title>/,()=>'<title>'+escape(fullTitle)+'</title>')
  for(const [k,v] of Object.entries(tags))html=html.replace(new RegExp('("'+k+'" content=")[^"]*'),(_,a)=>a+escape(v))
  html=html.replace('</head>',()=>'<link rel="canonical" href="'+canonical+'"><meta property="og:url" content="'+canonical+'"><meta name="robots" content="max-image-preview:large"><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script></head>')
  html=html.replace('<body>','<body data-route="'+escape(route)+'" data-group="'+escape(group)+'"'+(route==='home'?' class="home"':'')+'>').replace(/<main id="main">[\s\S]*?<\/main>/,()=>'<main id="main">'+body+'</main>')
+ if(kind==='Article'&&video&&!photo)html=html.replace('</head>',()=>'<meta property="og:video" content="'+escape(url+'/'+video)+'"><meta property="og:video:type" content="video/mp4"></head>')
  html=fix(html).replaceAll('v=film-2026-1','v=seo1')
  if(route==='home')html=html.replace('app.js?v=seo1','app.js?v=story-art1')
  if(route!=='home')html=html.replace('<nav id="nav">','<nav id="nav">').replace('<a href="/'+route.split('/')[0].toLowerCase()+'/">','<a aria-current="page" href="/'+route.split('/')[0].toLowerCase()+'/">')

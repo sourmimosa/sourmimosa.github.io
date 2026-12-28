@@ -393,17 +393,24 @@ function readBook(category){
 }
 // The static renderer supplies only checked local media. Existing feature films keep their players.
 const storyPhotos = new Map()
+const storyVideos = new Map()
 function storyImage(key, name) {
  const meta=storyPhotos.get(key)
  if(!meta)return ''
  const [width,height,alt]=meta
  return `<img src="img/visits/${key}.webp" width="${width}" height="${height}" fetchpriority="high" decoding="async" alt="${esc(alt||name)}">`
 }
+function storyVideo(key, name){
+ const meta=storyVideos.get(key)
+ if(!meta)return ''
+ const [width,height,alt]=meta
+ return `<video src="img/visits/${key}.mp4" width="${width}" height="${height}" controls muted playsinline preload="auto" aria-label="${esc(alt||name)}"></video>`
+}
 async function story(entry,feature){
  const {city,name,category:type}=entry
  const [id,,,image,title=displayName(entry),,film,second]=feature||[]
  const key=storyKey(entry),here=location.hash
- const original=storyImage(key,name)
+ const original=storyImage(key,name)||storyVideo(key,name)
  const photo=original?`<div class="plate">${original}</div>`:image?`<div class="plate">${film?`<video src="${film}.mp4" poster="img/${image}.webp" controls muted playsinline preload="none" aria-label="${esc(name)} short film"></video>`:img(image,name)}</div>`:''
  const related=stories.filter(s=>s[2]===city&&s[0]!==id)
  const companionsHere=companions(entry)
