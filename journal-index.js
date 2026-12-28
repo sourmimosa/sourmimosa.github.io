@@ -19,6 +19,21 @@
     terms: fold(link.dataset.search), title: link.querySelector('h2')
   }))
 
+  // Keep the first 22 editor-selected stories visible, including the four featured ones.
+  const initialCount = 22
+  const remaining = Math.max(0, articles.length - initialCount)
+  let expanded = false
+  const more = document.createElement('div')
+  more.className = 'j-more'
+  more.hidden = true
+  const toggle = document.createElement('button')
+  toggle.type = 'button'
+  toggle.className = 'btn'
+  list.id = 'journal-archive'
+  toggle.setAttribute('aria-controls', list.id)
+  more.append(toggle)
+  list.after(more)
+
   function show() {
     const term = fold(query.value)
     const words = term.split(' ').filter(Boolean)
@@ -27,9 +42,12 @@
     heading.querySelector('h2').hidden = active
     reset.hidden = !active
     edition.hidden = active
+    more.hidden = active || remaining === 0
+    toggle.setAttribute('aria-expanded', String(expanded))
+    toggle.textContent = expanded ? 'Show fewer articles' : 'See more articles (' + remaining + ')'
     if (!active) {
       status.textContent = ''
-      articles.forEach(a => { a.link.hidden = false })
+      articles.forEach((a, i) => { a.link.hidden = !expanded && i >= initialCount })
       edition.prepend(articles[0].link)
       grid.replaceChildren(...articles.slice(1,4).map(a => a.link))
       list.replaceChildren(...articles.slice(4).map(a => a.link))
@@ -70,17 +88,30 @@
     else url.searchParams.delete('tag')
     if (sort.value !== 'editorial') url.searchParams.set('sort', sort.value)
     else url.searchParams.delete('sort')
-    try { history.replaceState({...history.state, journalQuery:query.value}, '', url) } catch {}
+    try { history.replaceState({...history.state, journalQuery:query.value, journalExpanded:expanded}, '', url) } catch {}
   }
   function restore() {
     const params = new URLSearchParams(location.search)
     query.value = history.state?.journalQuery || ''
+    expanded = Boolean(history.state?.journalExpanded)
     const category = fold(params.get('tag') || '')
     tag.value = [...tag.options].find(o => fold(o.value) === category)?.value || ''
     sort.value = params.get('sort') || 'editorial'
     if (sort.selectedIndex < 0) sort.value = 'editorial'
     show()
   }
+  toggle.addEventListener('click', () => {
+    expanded = !expanded
+    change()
+    if (expanded) {
+      // Keep the reader at the start of the newly visible archive.
+      articles[initialCount]?.link.focus({preventScroll:true})
+      articles[initialCount]?.link.scrollIntoView({block:'nearest'})
+    } else {
+      toggle.focus({preventScroll:true})
+      toggle.scrollIntoView({block:'nearest'})
+    }
+  })
   query.addEventListener('input',change)
   tag.addEventListener('change',change)
   sort.addEventListener('change',change)

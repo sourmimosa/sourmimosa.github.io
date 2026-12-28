@@ -54,3 +54,9 @@
  .j-find select{font-size:13px}
  .j-index .j-list a{gap:12px}
 }
+
+/* The rest of the editorial archive is available in one click. */
+.j-index .j-more{display:flex;justify-content:center;padding-block:clamp(26px,3.8vw,54px) 0;border-top:1px solid var(--rule)}
+.j-index .j-more .btn{min-height:48px;padding:14px 30px;transition:background-color .2s,color .2s}
+.j-index .j-more .btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.j-index .j-more .btn{transition:none}}
