@@ -1,35 +1,43 @@
 [
   {
     "title": "Bali",
-    "url": "https://www.instagram.com/p/DZux9NlH7tJ/"
+    "url": "https://www.instagram.com/p/DZux9NlH7tJ/",
+    "intro": "My Bali shortlist pairs slow mornings by a jungle pool in Ubud with cliffside sunsets and restaurants worth crossing the island for."
   },
   {
     "title": "Bangkok Part I",
-    "url": "https://www.instagram.com/p/DWuejZiE2y8/"
+    "url": "https://www.instagram.com/p/DWuejZiE2y8/",
+    "intro": "Part I opens on the Chao Phraya, with my picks for where to stay and eat in Bangkok over Songkran 2026."
   },
   {
     "title": "Bangkok Part II",
-    "url": "https://www.instagram.com/p/DeQyb53CPSj/"
+    "url": "https://www.instagram.com/p/DeQyb53CPSj/",
+    "intro": "In Part II, I take you from a window seat by the river to dinner under the stars, rooftop cocktails and live music."
   },
   {
     "title": "Hong Kong",
-    "url": "https://www.instagram.com/p/DfzU6NtCHab/"
+    "url": "https://www.instagram.com/p/DfzU6NtCHab/",
+    "intro": "I’d start with a room overlooking Victoria Harbour. My Hong Kong shortlist covers MICHELIN-starred restaurants and where to go for a drink afterwards."
   },
   {
     "title": "Jakarta",
-    "url": "https://www.instagram.com/p/DeOkCEpiCNq/"
+    "url": "https://www.instagram.com/p/DeOkCEpiCNq/",
+    "intro": "I called Jakarta home for a few years. Here’s where I’d take you for Indonesian cooking, rooftop cocktails and a late night out."
   },
   {
     "title": "Kansai",
-    "url": "https://www.instagram.com/p/DdmA7ewn-Mh/"
+    "url": "https://www.instagram.com/p/DdmA7ewn-Mh/",
+    "intro": "I take you from Kyoto’s temples to the deer of Nara and a night out in Osaka, with my picks for where to stay along the way."
   },
   {
     "title": "London",
-    "url": "https://www.instagram.com/p/DgYKeveiBn7/"
+    "url": "https://www.instagram.com/p/DgYKeveiBn7/",
+    "intro": "Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home."
   },
   {
     "title": "Macau",
-    "url": "https://www.instagram.com/p/DYMUhbdCU7C/"
+    "url": "https://www.instagram.com/p/DYMUhbdCU7C/",
+    "intro": "Macau is my favourite place to go all out. I’d start with a swim high above the city and save the evening for a MICHELIN-starred dinner."
   },
   {
     "title": "Paris",
@@ -37,30 +45,37 @@
     "recap": {
       "title": "Paris in December",
       "url": "https://www.instagram.com/reel/DhU1QsVS00r/"
-    }
+    },
+    "intro": "In Volume 01, I take you from breakfast overlooking the Eiffel Tower at La Demeure Montaigne to dinner on the Seine aboard Don Juan II."
   },
   {
     "title": "Shanghai Part I",
-    "url": "https://www.instagram.com/p/DXrnS-rCdm1/"
+    "url": "https://www.instagram.com/p/DXrnS-rCdm1/",
+    "intro": "Part I starts with breakfast overlooking the Oriental Pearl Tower. These are the hotel rooms and restaurant tables I’d book in Shanghai."
   },
   {
     "title": "Shanghai Part II",
-    "url": "https://www.instagram.com/p/DczlNLbHw-0/"
+    "url": "https://www.instagram.com/p/DczlNLbHw-0/",
+    "intro": "In Part II, I return to Shanghai for contemporary Chinese cooking, quiet garden retreats and afternoon tea overlooking the Huangpu River."
   },
   {
     "title": "Sichuan",
-    "url": "https://www.instagram.com/p/DaC_zWtH3pv/"
+    "url": "https://www.instagram.com/p/DaC_zWtH3pv/",
+    "intro": "My Sichuan guide takes you from lunch beneath the red lanterns of Chengdu to a room overlooking the forested slopes of Jiuzhaigou."
   },
   {
     "title": "Singapore",
-    "url": "https://www.instagram.com/p/DaR7Zgln-Bu/"
+    "url": "https://www.instagram.com/p/DaR7Zgln-Bu/",
+    "intro": "I’ve paired rooms overlooking Marina Bay with pools tucked among the trees and dinners where the chef finishes your dish at the table."
   },
   {
     "title": "Taipei",
-    "url": "https://www.instagram.com/p/DbwCyZ3E_F-/"
+    "url": "https://www.instagram.com/p/DbwCyZ3E_F-/",
+    "intro": "I take you from a pool overlooking Taipei 101 to a seat at the chef’s counter, with time for a soak in the hot springs."
   },
   {
     "title": "Tokyo",
-    "url": "https://www.instagram.com/p/DdMPIQvn8Q0/"
+    "url": "https://www.instagram.com/p/DdMPIQvn8Q0/",
+    "intro": "My Tokyo guide takes you from the quiet of a sushi counter to the crowds at Shibuya Crossing, with a view of Tokyo Tower in between."
   }
 ]

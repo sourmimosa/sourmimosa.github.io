@@ -102,7 +102,7 @@ function guideImage(e,thumb=false){
 function guideVisual(e){
  const slug=guideMedia[e.title],poster=guidePoster(e)
  if(!slug)return guideImage(e)
- return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster.slice(1)}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video></div>`
+ return `<div class="guide-visual" data-edition="${esc(e.title)}"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster.slice(1)}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video></div>`
 }
 const allGuideTitles=()=>[...new Set([...highlights,...editions.map(e=>e.title)])]
 function covers(titles){
@@ -119,6 +119,18 @@ function bindGuideMotion(root=document){
    if(label)label.textContent=label.textContent.replace(' Part I cover',' Part II cover')
    book.dataset.volumeSelected='1'
   }
+ }
+ // Match the introduction to the open cover, even when autoplay is disabled.
+ const volume=book?.querySelector('.guide-volume')
+ if(volume && !volume.dataset.introBound){
+  const intros=book.closest('.edition').querySelectorAll('.edition-intro')
+  const syncIntro=()=>{
+   const title=(volume.open?volume:book).querySelector(':scope > .guide-visual')?.dataset.edition
+   if(title)for(const intro of intros)intro.hidden=intro.dataset.edition!==title
+  }
+  volume.dataset.introBound='1'
+  volume.addEventListener('toggle',syncIntro)
+  syncIntro()
  }
  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||''))return
  for(const video of root.querySelectorAll('video.guide-kv:not([data-motion-bound])')){
@@ -304,11 +316,12 @@ function elite(city){
  const featured=city==='London'?['Hotel Café Royal','Mandarin Oriental Hyde Park, London','Alex Dilling - Hotel Café Royal','The Berkeley'].map(n=>local.find(a=>a.name===n)).filter(Boolean):locations.flatMap(place=>['Hotels','Dining'].flatMap(type=>local.filter(r=>r.city===place&&r.category===type).slice(0,locations.length>1?1:2)))
  const primary=issue.find(i=>i.title.endsWith('Part II'))||issue[0]
  const original=guidePoster(primary)
- const artwork=original?guideVisual(primary)+issue.filter(i=>i!==primary&&guideMedia[i.title]).map(i=>`<details class="guide-volume"><summary>View ${esc(i.title)} cover</summary>${guideVisual(i)}</details>`).join(''):img(photo,city+' by Genta Mansyur')
+ const alternate=issue.filter(i=>i!==primary&&guideMedia[i.title])
+ const intros=[primary,...alternate].map(i=>i.intro?`<p class="edition-intro" data-edition="${esc(i.title)}"${i===primary?'':' hidden'}>${esc(i.intro)}</p>`:'').join('')
+ const artwork=original?guideVisual(primary)+alternate.map(i=>`<details class="guide-volume"><summary>View ${esc(i.title)} cover</summary>${guideVisual(i)}</details>`).join(''):img(photo,city+' by Genta Mansyur')
  main.innerHTML=`<section class="edition"><div class="book">${artwork}</div><div>
  <a href="#elite" class="tag link">The Elite Luxury Guide</a><h1>${city}</h1>
- ${city==='London'?'<p>Volume 01 brings together 46 experiences in 20 slides, from afternoon tea and hotel suites to the bars and shops of my new home.</p>':''}
- ${city==='Paris'?'<p>In Volume 01, I take you from breakfast overlooking the Eiffel Tower at La Demeure Montaigne to dinner on the Seine aboard Don Juan II.</p>':''}
+ ${intros}
  <div class="row">${issue.map(i=>external(i.url,issue.length>1?i.title+' on Instagram':'Read the guide on Instagram')).join('')}${recapLink(city)}</div>
  <aside><h3>More from my portfolio</h3>${featured.map(listing).join('')}</aside>
  <aside class="row">${locations.map(explore).join('')}${recapFor(city)?`<a class="link" href="${cityURL(city)}">The ${esc(city)} Edit</a>`:''}</aside>
@@ -628,7 +641,7 @@ async function startSite(){
  const observer=new MutationObserver(records=>{if(records.some(r=>r.addedNodes.length))upgradeLinks(main)})
  observer.observe(main,{childList:true,subtree:true})
  }
- const [rows,issues]=await Promise.all(['portfolio','editions'].map(id=>fetch('/'+id+'.json'+(id==='editions'?'?v=paris-vol1':'?v=paris-reviews-1')).then(r=>r.json())))
+ const [rows,issues]=await Promise.all(['portfolio','editions'].map(id=>fetch('/'+id+'.json'+(id==='editions'?'?v=elite-intros1':'?v=paris-reviews-1')).then(r=>r.json())))
  data=[...stories.filter(s=>!rows.some(r=>r.name===s[5]&&r.city===s[2])).map(s=>({name:s[5],city:s[2],category:s[1],local:s[0],links:[]})),...rows]
  for(const entry of data)if(entry.category==='Hotels'||entry.category==='Dining')byStory.set(storyKey(entry),entry)
  editions=issues
