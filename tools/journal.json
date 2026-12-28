@@ -5853,5 +5853,110 @@
         "url": "https://www.le-train-bleu.com/en/practical-information/"
       }
     ]
+  },
+  {
+    "slug": "christmas-at-four-hotels-paris-london-edinburgh",
+    "title": "Christmas at Four Hotels, from a Paris Lobby to an Edinburgh Suite",
+    "city": "Paris · London · Edinburgh",
+    "category": "Hotels",
+    "date": "2026-12-28",
+    "description": "Red cushions in a Paris lobby, two bears at lunch, a miniature London scene and our own Christmas tree beside the window in Edinburgh.",
+    "intro": [
+      "How close do you have to get to a Christmas tree to see what’s hanging on it? At Le Royal Monceau in Paris, I have two photographs from two spots just a short walk apart. In one, the tree is a little red triangle at the end of a carpet. In the other, you can practically feel the cushions.",
+      "Looking back through my pictures from November and December, I found four hotels where I’d want to show you a particular detail. In London, you’ll have to look right down at the floor."
+    ],
+    "sections": [
+      {
+        "keys": [
+          "paris-raffles-le-royal-monceau-paris"
+        ],
+        "heading": "Follow the carpet at Le Royal Monceau, Paris",
+        "photo": {
+          "image": "/img/journal/le-royal-monceau-christmas-tree.webp",
+          "width": 1720,
+          "height": 2150,
+          "alt": "The tree at Le Royal Monceau in Paris, hung with red cushions, baubles and a crown of lights"
+        },
+        "paragraphs": [
+          "The first photograph gives you the view through the doors. A pair of little trees flank the red runner, and the lamps on either side carry the colour all the way down the hall.",
+          "Up close, those great red shapes on the branches turn out to be cushions, some tucked in on the diagonal with a corner sticking out. There are so many of them that it takes a moment to find a conventional round bauble."
+        ]
+      },
+      {
+        "keys": [
+          "paris-plaza-athenee"
+        ],
+        "heading": "Two seats taken at Hôtel Plaza Athénée, Paris",
+        "photo": {
+          "image": "/img/visits/paris-plaza-athenee.webp",
+          "width": 1080,
+          "height": 1440,
+          "alt": "Two red teddy bears occupy chairs beside a small table under the Christmas tree at Hôtel Plaza Athénée, Paris"
+        },
+        "paragraphs": [
+          "My favourite red at the Plaza Athénée is still the red of the awnings on Avenue Montaigne. In December, I found two very small guests wearing it indoors.",
+          "Someone had given the teddy bears a chair each and put a table between them. The chairs even have proper upholstered backs and curved wooden arms. I was there for lunch at La Grande Table, and the bears had an excellent table of their own."
+        ]
+      },
+      {
+        "keys": [
+          "london-hotel-cafe-royal"
+        ],
+        "heading": "Under the chandelier at Hotel Café Royal, London",
+        "photo": {
+          "image": "/img/journal/cafe-royal-christmas.webp",
+          "width": 1589,
+          "height": 2150,
+          "alt": "Genta beneath the chandelier at London’s Hotel Café Royal, with parcels and toy vehicles arranged around miniature trees"
+        },
+        "paragraphs": [
+          "You can see how far down the strands of crystal fall when there’s someone standing beside them. That’s me in the gap between the chandelier and the desk.",
+          "Now follow the crystals down to the little snow-covered trees. There’s an open book, a drum and a red car with a parcel tied to its roof. From above, you can make out the whole scene at once, right down to the bows on the packages."
+        ]
+      },
+      {
+        "keys": [
+          "edinburgh-the-caledonian-edinburgh"
+        ],
+        "heading": "Behind the suite door at The Caledonian, Edinburgh",
+        "photo": {
+          "image": "/img/journal/caledonian-christmas-tree.webp",
+          "width": 1553,
+          "height": 2150,
+          "alt": "Genta beside the Christmas tree in the sitting room of the Robert Louis Stevenson Suite at The Caledonian, Edinburgh"
+        },
+        "paragraphs": [
+          "At The Caledonian, we had our own Christmas tree in the sitting room of the Robert Louis Stevenson Suite. It stood by the window, just beyond the blue sofa, with long lengths of gold ribbon running down through the branches.",
+          "We had dinner in that room. In another photograph, taken by daylight, you can just make out Edinburgh Castle through the window above the table. The tree and the castle fit neatly into one frame."
+        ]
+      }
+    ],
+    "closing": "There’s a small luxury in having a Christmas tree in your suite. Long after the last photograph, when everyone else has gone upstairs and left the lobby behind, yours is still there beside the sofa.",
+    "sources": [
+      {
+        "title": "Raffles Le Royal Monceau Paris · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DhGnsgepZ1X/"
+      },
+      {
+        "title": "Plaza Athénée · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/reel/DhIIWOVyN9z/"
+      },
+      {
+        "title": "Hotel Café Royal · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgLy6ybiLSe/"
+      },
+      {
+        "title": "The Caledonian Edinburgh · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DgyE4jXH1sX/"
+      },
+      {
+        "title": "Robert Louis Stevenson Suite · Original Sourmimosa film",
+        "url": "https://www.instagram.com/reel/DgyDfxOSgeQ/"
+      }
+    ],
+    "image": "/img/journal/le-royal-monceau-christmas-hall.webp",
+    "width": 1720,
+    "height": 2150,
+    "alt": "A red carpet leads past two smaller Christmas trees to a tree in the distance at Le Royal Monceau, Paris"
   }
 ]
