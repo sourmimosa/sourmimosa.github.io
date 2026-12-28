@@ -3493,7 +3493,13 @@
             "url": "https://www.instagram.com/reel/CpWr9mABc44/",
             "title": "Watch the original film · The Tokyo EDITION, Toranomon"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
+          "width": 1400,
+          "height": 1867,
+          "alt": "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon"
+        }
       }
     ],
     "closing": "Choose the breakfast for the place and view as much as the food, and leave time to enjoy it.",
@@ -3524,10 +3530,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/tokyo-the-tokyo-edition-toranomon.webp",
-    "width": 1400,
-    "height": 1867,
-    "alt": "Breakfast with a view of Tokyo Tower at The Tokyo EDITION, Toranomon",
+    "image": "/img/journal/paris-demeure-montaigne-breakfast-wide-original.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "Genta seated at the breakfast table in La Demeure Montaigne, with Paris rooftops and the Eiffel Tower framed by the window",
     "date": "2026-12-27"
   },
   {
@@ -5058,7 +5064,13 @@
         ],
         "keys": [
           "hong-kong-the-upper-house-hong-kong"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/salisterra-omni-vitality-breakfast.webp",
+          "width": 1152,
+          "height": 1536,
+          "alt": "Breakfast at Salisterra, Upper House Hong Kong: poached eggs in chicken broth, kimchi, seed crackers, chia pudding and coffee"
+        }
       }
     ],
     "closing": "For a morning in Admiralty, either restaurant offers a reason to spend time over breakfast rather than rush straight into the city. Confirm current service and table availability before booking.",
