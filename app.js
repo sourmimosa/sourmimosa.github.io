@@ -88,27 +88,48 @@ function drawPicks(){
 
 }
 // High-resolution cover artwork and silent motion from Genta's original guide exports.
-const guideMedia={"Bali":"bali","Bangkok Part I":"bangkok-part-i","Bangkok Part II":"bangkok-part-ii","Hong Kong":"hong-kong","Jakarta":"jakarta","Kansai":"kansai","London":"london","Macau":"macau","Shanghai Part I":"shanghai-part-i","Shanghai Part II":"shanghai-part-ii","Sichuan":"sichuan","Singapore":"singapore","Taipei":"taipei","Tokyo":"tokyo"}
-const guidePoster=(e,thumb=false)=>e.title==='Paris'?'img/breakfast.webp':guideMedia[e.title]?'img/elite-hd/'+guideMedia[e.title]+(thumb?'-thumb':'')+'.webp':null
-const guideImage=(e,thumb=false)=>e.title==='Paris'?'<img loading="lazy" decoding="async" src="img/breakfast.webp" width="1100" height="1375" alt="Genta at breakfast overlooking the Eiffel Tower">':guidePoster(e,thumb)?`<img loading="lazy" decoding="async" src="${guidePoster(e,thumb)}" width="${thumb?720:1440}" height="${thumb?900:1800}" alt="${esc(e.title)}: The Elite Luxury Guide by Genta Mansyur">`:img(postImage(e),e.title+' by Genta Mansyur')
+const guideMedia={"Bali":"bali","Bangkok Part I":"bangkok-part-i","Bangkok Part II":"bangkok-part-ii","Hong Kong":"hong-kong","Jakarta":"jakarta","Kansai":"kansai","London":"london","Macau":"macau","Shanghai Part I":"shanghai-part-i","Shanghai Part II":"shanghai-part-ii","Sichuan":"sichuan","Singapore":"singapore","Taipei":"taipei","Tokyo":"tokyo","Paris":"paris"}
+const guidePoster=(e,thumb=false)=>{
+ const slug=guideMedia[e.title]
+ return slug?'/img/elite-hd/'+slug+(thumb?'-thumb':'')+'.webp'+(['london','taipei'].includes(slug)?'?v=cover2':''):null
+}
+function guideImage(e,thumb=false){
+ const url=guidePoster(e,thumb),width=e.title==='Paris'?1080:1440
+ if(!url)return img(postImage(e),e.title+' by Genta Mansyur')
+ const sources=thumb?' srcset="'+url+' 720w, '+guidePoster(e)+' '+width+'w" sizes="auto, (max-width: 700px) 43vw, 29vw"':''
+ return `<img loading="lazy" decoding="async" src="${url}"${sources} width="${thumb?720:width}" height="${thumb?900:width*1.25}" alt="${esc(e.title)}: The Elite Luxury Guide by Genta Mansyur">`
+}
 function guideVisual(e){
  const slug=guideMedia[e.title],poster=guidePoster(e)
- if(!slug)return `<div class="guide-visual">${guideImage(e)}<a class="guide-cover-link" href="${poster}" target="_blank" rel="noopener">View cover in HD</a></div>`
- return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video><a class="guide-cover-link" href="${poster}" target="_blank" rel="noopener">View cover in HD</a></div>`
+ if(!slug)return guideImage(e)
+ return `<div class="guide-visual"><video class="guide-kv" src="img/elite-hd/${slug}.mp4" poster="${poster.slice(1)}" muted loop playsinline controls preload="none" width="864" height="1080" aria-label="${esc(e.title)}: original Elite Luxury Guide cover film"></video><div class="guide-actions"><a class="guide-cover-link" href="img/elite-hd/${slug}-full.mp4" target="_blank" rel="noopener">Watch full video in HD</a><a class="guide-cover-link" href="${poster.slice(1)}" target="_blank" rel="noopener">View HD cover</a></div></div>`
 }
 const allGuideTitles=()=>[...new Set([...highlights,...editions.map(e=>e.title)])]
 function covers(titles){
- return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>`<a class="issue" href="${editionURL(editionCity(e))}"><figure>${guideImage(e,true)}</figure><h3>${esc(e.title)}</h3></a>`).join('')
+ return titles.map(title=>editions.find(i=>i.title===title)).filter(Boolean).map(e=>`<a class="issue" href="${e.title.endsWith(' Part I')?'/elite/'+routeSlug(editionCity(e))+'/?part=1':editionURL(editionCity(e))}"><figure>${guideImage(e,true)}</figure><h3>${esc(e.title)}</h3></a>`).join('')
 }
 function bindGuideMotion(root=document){
+ const book=root.querySelector('.edition .book')
+ if(book && !book.dataset.volumeSelected && new URLSearchParams(location.search).get('part')==='1'){
+  const volume=book.querySelector('.guide-volume'),primary=book.querySelector(':scope > .guide-visual'),first=volume?.querySelector('.guide-visual')
+  if(first && primary){
+   book.insertBefore(first,primary)
+   volume.appendChild(primary)
+   const label=volume.querySelector('summary')
+   if(label)label.textContent=label.textContent.replace(' Part I cover',' Part II cover')
+   book.dataset.volumeSelected='1'
+  }
+ }
  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||''))return
  for(const video of root.querySelectorAll('video.guide-kv:not([data-motion-bound])')){
   video.dataset.motionBound='1'
-  let started=false
+  let wasVisible=false,resume=true
   const observer=new IntersectionObserver(entries=>{
-   const visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=.35
-   if(visible&&!started){started=true;video.muted=true;video.play().catch(()=>{})}
-   else if(!visible&&started){video.pause();observer.disconnect()}
+   const entry=entries[entries.length-1],visible=entry.isIntersecting&&entry.intersectionRatio>=.35
+   if(visible===wasVisible)return
+   wasVisible=visible
+   if(visible){if(resume){video.muted=true;video.play().catch(()=>{})}}
+   else{resume=!video.paused;video.pause()}
   },{threshold:[.35]})
   observer.observe(video)
  }

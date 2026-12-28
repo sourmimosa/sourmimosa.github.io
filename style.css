@@ -520,3 +520,8 @@ a.issue:hover figure img,a.issue:focus-visible figure img{transform:none}
 .issues .issue h3{line-height:1.12;overflow-wrap:anywhere}
 @media(min-width:1360px){.intro .issues{grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 1.6vw}}
 @media(max-width:700px){.issues{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
+
+/* Keep the full film opt-in, separate from the short muted preview. */
+.edition .guide-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;margin-top:13px}
+.edition .book .guide-actions .guide-cover-link{display:inline-block;margin:0;padding:3px 0 6px;line-height:1.45}
+.edition .guide-actions a:hover,.edition .guide-actions a:focus-visible{color:#77502f}
