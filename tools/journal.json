@@ -150,23 +150,23 @@
     "title": "Three MICHELIN-Starred Tables in Paris",
     "description": "A grand mansion, a contemporary neighbourhood restaurant and Italian cooking in an elegant hotel conservatory.",
     "intro": [
-      "Paris is a city where the setting of a dinner can be almost as distinctive as the cooking. These three restaurants from the archive offer different ways to dedicate a whole evening to the table."
+      "At Le Clarence I sat down for lunch in a richly decorated town house. At Comice, the pleasure of a long dinner was how easily I could talk across the table. And at Il Carpaccio the journey to the table took me through a passage lined with shells. Here’s how I’d choose between the three."
     ],
     "sections": [
       {
-        "heading": "Le Clarence: dinner in a private mansion",
+        "heading": "Le Clarence, lunch in a private mansion",
         "paragraphs": [
           "Richly decorated salons create a very different sense of occasion from a modern open-plan restaurant. The sequence of dishes changes according to the kitchen and the season, so allow time for the complete experience and consider the wine list alongside your reservation."
         ],
         "keys": [
           "paris-le-clarence"
         ],
-        "photo": {
-          "image": "/img/visits/paris-le-clarence.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris"
-        }
+        "coverage": [
+          {
+            "title": "Watch my lunch at Le Clarence",
+            "url": "https://www.instagram.com/reel/DhKcAfZSx1P/"
+          }
+        ]
       },
       {
         "heading": "Comice: an intimate dinner in the 16th",
@@ -194,10 +194,10 @@
           "paris-il-carpaccio-raffles-le-royal-monceau-paris"
         ],
         "photo": {
-          "image": "/img/visits/paris-il-carpaccio-raffles-le-royal-monceau-paris.webp",
-          "width": 1200,
-          "height": 1500,
-          "alt": "A plate of carpaccio with shaved truffles at Il Carpaccio, Le Royal Monceau, Paris"
+          "image": "/img/journal/paris-il-carpaccio-rice.webp",
+          "width": 1720,
+          "height": 2150,
+          "alt": "An orange risotto with small white garnishes in a scalloped dish at Il Carpaccio, Le Royal Monceau, Paris"
         }
       }
     ],
@@ -217,10 +217,10 @@
       }
     ],
     "category": "Dining",
-    "image": "/img/visits/paris-comice.webp",
-    "width": 1613,
+    "image": "/img/journal/paris-il-carpaccio-autumn-leaves.webp",
+    "width": 1720,
     "height": 2150,
-    "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris",
+    "alt": "A single bite served on a bed of autumn leaves at Il Carpaccio, Le Royal Monceau, Paris",
     "date": "2026-12-27"
   },
   {
@@ -240,7 +240,13 @@
         ],
         "keys": [
           "bali-the-apurva-kempinski"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/apurva-kempinski-nusa-dua.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta looking across the terraces and roofs of The Apurva Kempinski Bali towards Nusa Dua Beach"
+        }
       },
       {
         "heading": "Bvlgari Resort: the cliff and ocean",
@@ -276,10 +282,10 @@
           "bali-jimbaran-puri-a-belmond-hotel"
         ],
         "photo": {
-          "image": "/img/visits/bali-jimbaran-puri-a-belmond-hotel.webp",
-          "width": 720,
-          "height": 900,
-          "alt": "A bath beside the garden at Jimbaran Puri, A Belmond Hotel"
+          "image": "/img/journal/jimbaran-puri-shoreline.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A row of wooden sun loungers beneath thatched parasols on the sand at Jimbaran Puri, Bali"
         }
       }
     ],
@@ -351,10 +357,10 @@
           "tokyo-the-tokyo-edition-toranomon"
         ],
         "photo": {
-          "image": "/img/journal/tokyo-edition-toranomon.webp",
-          "alt": "Breakfast overlooking Tokyo Tower at The Tokyo EDITION, Toranomon",
-          "width": 1400,
-          "height": 1867
+          "image": "/img/journal/tokyo-edition-toranomon-tower-view.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Tokyo Tower above the neighbourhood rooftops as seen from The Tokyo EDITION, Toranomon"
         }
       },
       {
@@ -385,10 +391,10 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/journal/tokyo-edition-ginza.webp",
-    "alt": "Genta in the walnut-panelled lobby of The Tokyo EDITION, Ginza, beside its white sculptural staircase",
-    "width": 1400,
-    "height": 1884,
+    "image": "/img/journal/tokyo-edition-ginza-penthouse.webp",
+    "alt": "The Penthouse living room at The Tokyo EDITION, Ginza, with cream sofas, orchids and a wood-panelled wall",
+    "width": 1440,
+    "height": 1800,
     "date": "2026-12-27"
   },
   {
@@ -412,10 +418,10 @@
           "edinburgh-the-balmoral"
         ],
         "photo": {
-          "image": "/img/visits/edinburgh-the-balmoral.webp",
-          "width": 1571,
+          "image": "/img/journal/edinburgh-balmoral-clock-tower.webp",
+          "width": 1612,
           "height": 2150,
-          "alt": "Genta looking out towards Edinburgh Castle from a window seat at The Balmoral"
+          "alt": "The Balmoral’s stone façade and clock tower above Princes Street in Edinburgh"
         }
       },
       {
@@ -545,10 +551,10 @@
           "kyoto-sowaka-ryokan-kyoto"
         ],
         "photo": {
-          "image": "/img/visits/kyoto-sowaka-ryokan-kyoto.webp",
-          "alt": "A leather chair framed by shoji screens overlooking the garden at Sowaka in Kyoto",
-          "width": 1800,
-          "height": 1013
+          "image": "/img/journal/sowaka-stone-garden-bath.webp",
+          "width": 2150,
+          "height": 1209,
+          "alt": "A freestanding bath beside a small stone garden at Sowaka in Kyoto"
         }
       },
       {
@@ -558,7 +564,13 @@
         ],
         "keys": [
           "kyoto-the-hotel-seiryu-kyoto-kiyomizu"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/seiryu-kyoto-pagoda-window.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Yasaka Pagoda seen through branches beyond a broad window at The Hotel Seiryu Kyoto Kiyomizu"
+        }
       },
       {
         "heading": "Capella: new construction in dialogue with old streets",
@@ -568,7 +580,13 @@
         ],
         "keys": [
           "kyoto-capella-kyoto"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/capella-kyoto-suite-tea.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Genta pouring tea beside the wide windows of a room at Capella Kyoto"
+        }
       }
     ],
     "closing": "Choose the architecture that interests you, then allow enough time to experience the neighbourhood that shaped it.",
@@ -655,10 +673,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/london-mandarin-oriental-hyde-park-london.webp",
-    "width": 1080,
-    "height": 1000,
-    "alt": "Red brick façade of Mandarin Oriental Hyde Park, London",
+    "image": "/img/journal/london-connaught-dining-table.webp",
+    "width": 1613,
+    "height": 2150,
+    "alt": "A curved stone table beneath a blue ceiling illustrated with kitchen utensils at Hélène Darroze at The Connaught, London",
     "date": "2026-12-27"
   },
   {
@@ -768,7 +786,13 @@
         ],
         "keys": [
           "singapore-21-carpenter-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/carpenter-singapore-rooftop.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta looking across the rooftops towards Marina Bay Sands from 21 Carpenter in Singapore"
+        }
       },
       {
         "heading": "Mondrian Singapore Duxton for a night out",
@@ -778,7 +802,13 @@
         ],
         "keys": [
           "singapore-mondrian-singapore-duxton"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/mondrian-duxton-singapore-rooftops.webp",
+          "width": 1440,
+          "height": 1795,
+          "alt": "Looking across the red roofs of Chinatown from Mondrian Singapore Duxton"
+        }
       },
       {
         "heading": "COMO Metropolitan Singapore for a shopping trip",
@@ -788,7 +818,13 @@
         ],
         "keys": [
           "singapore-como-metropolitan-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/como-metropolitan-singapore-window.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta beside a cream sofa at the corner windows of COMO Metropolitan Singapore"
+        }
       },
       {
         "heading": "Shangri-La Singapore with small children",
@@ -798,7 +834,13 @@
         ],
         "keys": [
           "singapore-shangri-la-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/shangri-la-singapore-valley-wing-lounge.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "A crystal chandelier above upholstered chairs in a Valley Wing suite at Shangri-La Singapore"
+        }
       },
       {
         "heading": "Mandai Rainforest Resort by Banyan Tree for wildlife days",
@@ -808,7 +850,13 @@
         ],
         "keys": [
           "singapore-mandai-rainforest-resort-by-banyan-tree"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/mandai-rainforest-terrace-trees.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta stretched out on a terrace overlooking trees at Mandai Rainforest Resort by Banyan Tree"
+        }
       },
       {
         "heading": "Raffles Singapore for heritage and city stays",
@@ -818,7 +866,13 @@
         ],
         "keys": [
           "singapore-raffles-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/raffles-singapore-palm-court-suite.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "A navy sofa sits below an abstract print in a Palm Court Suite at Raffles Singapore"
+        }
       },
       {
         "heading": "Raffles Sentosa Singapore for private villa stays",
@@ -828,7 +882,13 @@
         ],
         "keys": [
           "singapore-raffles-sentosa-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/raffles-sentosa-private-pool.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Genta in a private pool facing a shaded daybed at Raffles Sentosa Singapore"
+        }
       },
       {
         "heading": "Crowne Plaza Changi Airport for a long connection",
@@ -838,7 +898,13 @@
         ],
         "keys": [
           "singapore-crowne-plaza-changi-airport-singapore"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/crowne-plaza-changi-pool-courtyard.webp",
+          "width": 1440,
+          "height": 1795,
+          "alt": "Palms surrounding the pool courtyard at Crowne Plaza Changi Airport in Singapore"
+        }
       }
     ],
     "closing": "The most useful way to choose among these hotels is to decide which aspect of Singapore matters most for your trip: neighbourhood access, heritage, skyline views, resort facilities or onward travel. Each property offers a different starting point.",
@@ -889,10 +955,10 @@
       }
     ],
     "category": "City guide",
-    "image": "/img/visits/singapore-raffles-singapore.webp",
-    "alt": "Genta on the palm-lined verandah at Raffles Singapore",
-    "width": 1200,
-    "height": 1500,
+    "image": "/img/journal/millenia-singapore-marina-bay-sands.webp",
+    "alt": "Marina Bay Sands and the white petals of the ArtScience Museum as seen from The Ritz-Carlton, Millenia Singapore",
+    "width": 1440,
+    "height": 1800,
     "date": "2026-12-26"
   },
   {
@@ -944,10 +1010,10 @@
           "bali-buahan-a-banyan-tree-escape-bali"
         ],
         "photo": {
-          "image": "/img/visits/bali-buahan-a-banyan-tree-escape-bali.webp",
-          "alt": "Open-air bath looking into the forest at Buahan, a Banyan Tree Escape, Bali",
-          "width": 629,
-          "height": 750
+          "image": "/img/journal/buahan-bali-forest-outlook.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "A low table and daybed face the forest and mountains from an open-sided balé at Buahan, a Banyan Tree Escape"
         }
       }
     ],
@@ -979,10 +1045,10 @@
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/visits/bali-mandapa-a-ritz-carlton-reserve.webp",
-    "alt": "Breakfast overlooking the valley at Mandapa, a Ritz-Carlton Reserve, near Ubud",
-    "width": 1200,
-    "height": 1600,
+    "image": "/img/journal/mandapa-ubud-painted-bedroom.webp",
+    "alt": "A woven pendant and painted wall panels frame a window seat beside the bed at Mandapa, a Ritz-Carlton Reserve",
+    "width": 1440,
+    "height": 1920,
     "date": "2026-12-26"
   },
   {
@@ -1020,7 +1086,13 @@
         "keys": [
           "bangkok-park-hyatt-bangkok",
           "bangkok-penthouse-grill-bar-park-hyatt-bangkok"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/park-hyatt-bangkok-lounge-window.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Two curved armchairs and a sofa beside an angular window above Phloen Chit at Park Hyatt Bangkok"
+        }
       },
       {
         "heading": "Lumphini Park, for a morning walk and two train lines",
@@ -1033,10 +1105,10 @@
           "bangkok-spire-rooftop-bar-dusit-thani-bangkok"
         ],
         "photo": {
-          "image": "/img/visits/bangkok-dusit-thani-bangkok.webp",
-          "alt": "A window seat overlooking Lumphini Park at Dusit Thani Bangkok",
-          "width": 720,
-          "height": 900
+          "image": "/img/journal/dusit-thani-bangkok-window-tables.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A curved sofa and two chairs facing the windows above Lumphini Park at Dusit Thani Bangkok"
         },
         "extraPhotos": [
           {
@@ -1058,10 +1130,10 @@
           "bangkok-the-siam"
         ],
         "photo": {
-          "image": "/img/visits/bangkok-the-siam.webp",
-          "alt": "The pool at The Siam framed by a leafy arch in Bangkok",
-          "width": 960,
-          "height": 1200
+          "image": "/img/journal/the-siam-bangkok-riverboat.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Cane chairs and polished timber under the canopy of The Siam’s boat on the Chao Phraya"
         },
         "extraPhotos": [
           {
@@ -1121,10 +1193,10 @@
           "bali-sangkar-bvlgari-resorts-bali"
         ],
         "photo": {
-          "image": "/img/visits/bali-bvlgari-resort-bali.webp",
-          "alt": "Clifftop beach terrace and Indian Ocean at Bvlgari Resort Bali",
-          "width": 865,
-          "height": 580
+          "image": "/img/journal/bvlgari-resort-bali-villa-pool.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "The Indian Ocean beyond a private pool and thatched roofs at Bvlgari Resort Bali"
         }
       },
       {
@@ -1233,10 +1305,10 @@
           "bangkok-capella-bangkok"
         ],
         "photo": {
-          "image": "/img/visits/bangkok-capella-bangkok.webp",
-          "alt": "Chandeliers and cream sofas in the light-filled lobby at Capella Bangkok",
-          "width": 1613,
-          "height": 2150
+          "image": "/img/journal/capella-bangkok-river-window.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "A lamp and writing desk beside rain-streaked windows overlooking the Chao Phraya at Capella Bangkok"
         }
       },
       {
@@ -1250,10 +1322,10 @@
           "bangkok-mandarin-oriental-bangkok"
         ],
         "photo": {
-          "image": "/img/visits/bangkok-mandarin-oriental-bangkok.webp",
-          "alt": "White orchids between the twin staircases of the Authors’ Lounge at Mandarin Oriental, Bangkok",
-          "width": 720,
-          "height": 900
+          "image": "/img/journal/mandarin-oriental-bangkok-authors-wing.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "The white façade of the Authors’ Wing framed by palms at Mandarin Oriental, Bangkok"
         }
       },
       {
@@ -1294,10 +1366,10 @@
       }
     ],
     "category": "Itinerary",
-    "image": "/img/visits/bangkok-four-seasons-bangkok.webp",
-    "alt": "The sculptural ceiling above reception at Four Seasons Bangkok",
-    "width": 1200,
-    "height": 1600,
+    "image": "/img/journal/four-seasons-bangkok-water-court.webp",
+    "alt": "Genta crossing a planted water courtyard at Four Seasons Hotel Bangkok at Chao Phraya River",
+    "width": 1440,
+    "height": 1920,
     "date": "2026-12-26"
   },
   {
@@ -1318,7 +1390,13 @@
         ],
         "keys": [
           "tokyo-the-aoyama-grand-hotel"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/aoyama-grand-hotel-entrance.webp",
+          "width": 1440,
+          "height": 1919,
+          "alt": "Genta with a suitcase below the entrance sign at The Aoyama Grand Hotel in Tokyo"
+        }
       },
       {
         "heading": "Roppongi for a particular exhibition",
@@ -1330,7 +1408,13 @@
         "keys": [
           "tokyo-grand-hyatt-tokyo",
           "tokyo-the-ritz-carlton-tokyo"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/ritz-carlton-tokyo-city-dusk.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "A chair by the windows as the city lights come on at The Ritz-Carlton, Tokyo"
+        }
       },
       {
         "heading": "Ginza for the hour before dinner",
@@ -1396,7 +1480,13 @@
           "tokyo-ana-intercontinental-tokyo",
           "tokyo-the-prince-gallery-tokyo-kioicho",
           "tokyo-new-otani-tokyo-executive-house-zen"
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/one-hotel-tokyo-stone-sign.webp",
+          "width": 3276,
+          "height": 4096,
+          "alt": "Illuminated signage set into a wall of stone at 1 Hotel Tokyo"
+        }
       },
       {
         "heading": "Shibuya with friends or for a fortnight",
@@ -1508,10 +1598,10 @@
       }
     ],
     "category": "City guide",
-    "image": "/img/visits/tokyo-palace-hotel-tokyo.webp",
-    "alt": "Tokyo’s skyline above the palace gardens seen from Palace Hotel Tokyo",
-    "width": 1200,
-    "height": 1600,
+    "image": "/img/journal/palace-hotel-tokyo-balconies.webp",
+    "alt": "The curved rows of balconies at Palace Hotel Tokyo rising above the treetops in Marunouchi",
+    "width": 3072,
+    "height": 4096,
     "date": "2026-12-26"
   },
   {
@@ -1714,7 +1804,7 @@
         }
       },
       {
-        "heading": "Sunday lunch at Conrad London St James",
+        "heading": "The Blue Boar at Conrad London St. James",
         "paragraphs": [
           "For anyone meeting friends from across London, the most useful detail about the Conrad is the position of St James’s Park Underground station, directly opposite. The second is that the hotel has a pub.",
           "At the Blue Boar, Yorkshire pudding comes with every Sunday roast. Book a late lunch, walk down towards Westminster Abbey beforehand and come back through the park. If the conversation is likely to run on, ask when the live music starts and time your booking accordingly."
@@ -1723,10 +1813,10 @@
           "london-conrad-london-st-james"
         ],
         "photo": {
-          "image": "/img/visits/london-conrad-london-st-james.webp",
-          "alt": "Genta by the marble coffee table and fireplace in the Conrad Suite at Conrad London St. James",
-          "width": 1533,
-          "height": 2150
+          "image": "/img/journal/london-conrad-blue-boar-table.webp",
+          "width": 1575,
+          "height": 2150,
+          "alt": "Genta at a table with fish and chips and a burger at the Blue Boar Pub, Conrad London St. James"
         }
       }
     ],
@@ -1774,10 +1864,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/covers/london.jpg",
-    "alt": "Genta at a window table looking out across the City of London",
-    "width": 1468,
-    "height": 2048,
+    "image": "/img/journal/london-cafe-royal-grill.webp",
+    "alt": "Gilded mirrors, painted ceilings and white tablecloths at the Café Royal Grill in London",
+    "width": 1613,
+    "height": 2150,
     "date": "2026-12-26"
   },
   {
@@ -1800,12 +1890,12 @@
         "keys": [
           "paris-comice"
         ],
-        "photo": {
-          "image": "/img/visits/paris-comice.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "Slices of meat with vegetables and sauces arranged across a white plate at Comice, Paris"
-        }
+        "coverage": [
+          {
+            "title": "Watch my dinner at Comice",
+            "url": "https://www.instagram.com/reel/DhM6o3ASvW_/"
+          }
+        ]
       },
       {
         "heading": "Saturday morning in a dressing gown",
@@ -1819,10 +1909,10 @@
           "paris-plaza-athenee"
         ],
         "photo": {
-          "image": "/img/visits/paris-plaza-athenee.webp",
-          "alt": "Two red bears in miniature chairs beside a Christmas tree at Hôtel Plaza Athénée in Paris",
-          "width": 1080,
-          "height": 1440
+          "image": "/img/journal/paris-plaza-athenee-lunch-menu.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "An illustrated menu held at a table in La Grande Table du Plaza Athénée on Avenue Montaigne"
         }
       },
       {
@@ -1836,10 +1926,10 @@
           "paris-don-juan-ii"
         ],
         "photo": {
-          "image": "/img/visits/paris-don-juan-ii.webp",
-          "alt": "A Christmas tree and the illuminated Eiffel Tower through the window of Don Juan II in Paris",
-          "width": 1080,
-          "height": 1440
+          "image": "/img/journal/paris-don-juan-ravioli.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A single raviolo surrounded by foam at dinner aboard Don Juan II in Paris"
         }
       },
       {
@@ -1853,17 +1943,17 @@
           "paris-anne-le-pavillon-de-la-reine"
         ],
         "photo": {
-          "image": "/img/visits/paris-pavillon-de-la-reine.webp",
-          "alt": "The vine-covered courtyard entrance to Le Pavillon de la Reine in Paris",
-          "width": 1200,
-          "height": 1600
+          "image": "/img/journal/pavillon-de-la-reine-arched-passage.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Lanterns above the stone passage leading from Place des Vosges to the courtyard of Le Pavillon de la Reine"
         },
         "extraPhotos": [
           {
-            "image": "/img/visits/paris-anne-le-pavillon-de-la-reine.webp",
-            "width": 1080,
-            "height": 1440,
-            "alt": "Sauce poured beside a dome-shaped dessert at Anne, Le Pavillon de la Reine, Paris"
+            "image": "/img/journal/anne-place-des-vosges-pour.webp",
+            "width": 1613,
+            "height": 2150,
+            "alt": "A bottle of Charles Heidsieck tilted over a glass at lunch at Anne in Le Pavillon de la Reine"
           }
         ]
       }
@@ -2005,7 +2095,13 @@
             "url": "https://www.instagram.com/reel/CzwV6G4hheF/",
             "title": "Watch the original film · Raffles Bali"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/raffles-bali-villa-pool.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta in the villa pool at Raffles Bali, looking beyond flowering shrubs towards the sea"
+        }
       }
     ],
     "closing": "Both reward a slower itinerary. Decide whether the beach or the privacy of your own villa will be at the heart of it.",
@@ -2109,7 +2205,13 @@
             "url": "https://www.instagram.com/reel/DLUKPA-JzXz/",
             "title": "Watch the original film · The Ritz-Carlton, Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/ritz-carlton-bangkok-club-park-view.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A table for two overlooking the trees of Lumphini Park from The Ritz-Carlton Club in Bangkok"
+        }
       },
       {
         "heading": "Dusit Thani: views and a familiar Bangkok address",
@@ -2140,7 +2242,13 @@
             "url": "https://www.instagram.com/reel/Dd_4YKoo-4N/",
             "title": "Watch the original film · Andaz One Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/andaz-one-bangkok-park-view.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Genta at the corner windows above Lumphini Park and the lake at Andaz One Bangkok"
+        }
       }
     ],
     "closing": "Whichever you choose, reserve a confirmed park-facing category if the view is central to your plans.",
@@ -2155,14 +2263,14 @@
       },
       {
         "title": "Andaz One Bangkok · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DeBzBJlCJ3Z/"
+        "url": "https://www.instagram.com/p/Dd_4Gf2CCXA/"
       }
     ],
     "category": "Hotel comparison",
-    "image": "/img/covers/bangkok.jpg",
-    "width": 1536,
-    "height": 2048,
-    "alt": "Genta in a bathtub overlooking Lumphini Park and Bangkok skyline at The Ritz-Carlton, Bangkok",
+    "image": "/img/journal/dusit-thani-bangkok-park-terrace.webp",
+    "width": 1440,
+    "height": 1920,
+    "alt": "Genta on a terrace above the trees of Lumphini Park at Dusit Thani Bangkok",
     "date": "2026-12-27"
   },
   {
@@ -2298,13 +2406,13 @@
     "title": "The Dining Edit: A Year at the Table",
     "description": "Three moments from the 2026 MICHELIN Stars film, from precision in the kitchen to the atmosphere around the table.",
     "intro": [
-      "A restaurant film cannot reproduce the taste of a meal, but it can record the gestures that make dinner memorable: the last spoonful of sauce, a dish carried from the kitchen, a particular change of light. Three addresses in the 2026 Dining Edit illustrate what those moments can communicate."
+      "What stays with me when I look back at a restaurant film is often a gesture. A hand adds a final spoonful of sauce. Someone carries a dish through a doorway and the light on it changes. I picked three moments from the 2026 Dining Edit that reward a second look."
     ],
     "sections": [
       {
         "heading": "London: the people behind the plate",
         "paragraphs": [
-          "The archive traces the experience from the intimate dining room to meeting the kitchen team. The photographs serve as a reminder that fine dining is also a collaboration between the chefs, the people who serve the courses, and the guests who set a whole evening aside for them."
+          "The archive traces the experience from the intimate dining room to meeting the kitchen team. The photographs serve as a reminder that fine dining is also a collaboration between the chefs, the people who serve the courses, and the guests who set an afternoon aside for them."
         ],
         "keys": [
           "london-helene-darroze-at-the-connaught"
@@ -2341,18 +2449,12 @@
       {
         "heading": "Paris: an elaborate setting, exacting food",
         "paragraphs": [
-          "A grand town house provides a striking contrast to the intricate scale of individual courses. The ritual of presentation at Le Clarence makes the route from salon to table part of dinner.",
+          "A grand town house provides a striking contrast to the intricate scale of individual courses. The ritual of presentation at Le Clarence makes the route from salon to table part of lunch.",
           "The camera can record the interplay between elaborate architecture and the delicacy of a single plate."
         ],
         "keys": [
           "paris-le-clarence"
         ],
-        "photo": {
-          "image": "/img/journal/paris-le-clarence-chef-visit.webp",
-          "width": 1613,
-          "height": 2150,
-          "alt": "Genta with the chef and dining companion in the kitchen at Le Clarence, Paris"
-        },
         "coverage": [
           {
             "url": "https://www.instagram.com/reel/DhKcAfZSx1P/",
@@ -2385,10 +2487,10 @@
       }
     ],
     "category": "Films",
-    "image": "/img/visits/paris-le-clarence.webp",
+    "image": "/img/journal/london-darroze-glazed-carrots.webp",
     "width": 1613,
     "height": 2150,
-    "alt": "Genta and a guest with the chef in the kitchen at Le Clarence, Paris",
+    "alt": "A course with orange and purple carrots and a dark sauce at Hélène Darroze at The Connaught, London",
     "date": "2026-12-27"
   },
   {
@@ -2430,7 +2532,13 @@
             "url": "https://www.instagram.com/reel/DdVWV-ky7T5/",
             "title": "Watch the original film · Banyan Tree Higashiyama Kyoto"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/banyan-tree-higashiyama-kyoto-city-view.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Genta at a broad window overlooking the Kyoto rooftops from Banyan Tree Higashiyama Kyoto"
+        }
       },
       {
         "heading": "The Ritz-Carlton: a life beside the Kamo River",
@@ -2446,7 +2554,13 @@
             "url": "https://www.instagram.com/reel/DHHDdvXTBrU/",
             "title": "Watch the original film · The Ritz-Carlton, Kyoto"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/ritz-carlton-kyoto-kamo-river.webp",
+          "width": 1440,
+          "height": 1799,
+          "alt": "Genta overlooking the Kamo River and the opposite bank from The Ritz-Carlton, Kyoto"
+        }
       }
     ],
     "closing": "Choose a hotel according to the part of Kyoto you want to return to, and check the current guide and room details before booking.",
@@ -2863,10 +2977,10 @@
           "macau-grand-lisboa-palace-resort"
         ],
         "photo": {
-          "image": "/img/journal/glp-garden-view-from-room.webp",
-          "width": 1593,
+          "image": "/img/journal/grand-lisboa-palace-sitting-area.webp",
+          "width": 1576,
           "height": 2150,
-          "alt": "View over the formal gardens and palace-inspired resort buildings from a guest room at Grand Lisboa Palace, Macau"
+          "alt": "Genta on a sofa beside the window overlooking Jardim Secreto at Grand Lisboa Palace in Macau"
         }
       },
       {
@@ -2901,10 +3015,10 @@
       }
     ],
     "category": "City guide",
-    "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
-    "width": 1573,
+    "image": "/img/journal/grand-lisboa-palace-bedroom.webp",
+    "width": 1613,
     "height": 2150,
-    "alt": "Formal gardens and the palace-inspired buildings at Grand Lisboa Palace, Macau",
+    "alt": "Coral cushions and matching pendant lamps against a dark green wall at Grand Lisboa Palace in Macau",
     "date": "2026-12-27"
   },
   {
@@ -2929,7 +3043,13 @@
             "url": "https://www.instagram.com/reel/C_LmElfyII6/",
             "title": "Watch the original film · 21 Carpenter Singapore"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/carpenter-singapore-panelled-lounge.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "A curved sofa with peach cushions and an ochre chair against timber panelling at 21 Carpenter in Singapore"
+        }
       },
       {
         "heading": "Mandai: a quieter morning among trees",
@@ -2945,7 +3065,13 @@
             "url": "https://www.instagram.com/reel/DLC0J8xJbGq/",
             "title": "Watch the original film · Mandai Rainforest Resort by Banyan Tree"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/mandai-rainforest-resort-deck.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta sitting on a timber terrace outside a room at Mandai Rainforest Resort by Banyan Tree"
+        }
       },
       {
         "heading": "W Singapore: the energy of Sentosa Cove",
@@ -2961,7 +3087,13 @@
             "url": "https://www.instagram.com/reel/Co094HmOMB_/",
             "title": "Watch the original film · W Singapore - Sentosa Cove"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/w-sentosa-cove-marina-balcony.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta on a balcony above the marina at W Singapore, Sentosa Cove"
+        }
       }
     ],
     "closing": "Return to Marina Bay when you want to see the skyline, but do not let it determine every hotel decision.",
@@ -3012,7 +3144,13 @@
             "url": "https://www.instagram.com/reel/DT8U7TlAWuS/",
             "title": "Watch the original film · The Siam"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/the-siam-riverside-breakfast.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A table set with fruit and breakfast dishes beside the Chao Phraya at The Siam in Bangkok"
+        }
       },
       {
         "heading": "Spend an afternoon on the southern riverfront",
@@ -3028,7 +3166,13 @@
             "url": "https://www.instagram.com/reel/DTz3fF4gYs-/",
             "title": "Watch the original film · Four Seasons Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/four-seasons-bangkok-afternoon-pastries.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Small cakes, scones and tea on the table at Four Seasons Hotel Bangkok at Chao Phraya River"
+        }
       },
       {
         "heading": "Reserve time for the view itself",
@@ -3062,10 +3206,10 @@
       }
     ],
     "category": "Itinerary",
-    "image": "/img/visits/bangkok-capella-bangkok.webp",
-    "width": 1613,
-    "height": 2150,
-    "alt": "The high-ceilinged lounge at Capella Bangkok with tall windows and chandeliers",
+    "image": "/img/journal/the-siam-river-at-sunset.webp",
+    "width": 1440,
+    "height": 1920,
+    "alt": "Striped sun loungers along the Chao Phraya at The Siam as the sky turns pink",
     "date": "2026-12-27"
   },
   {
@@ -3160,10 +3304,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
-    "width": 629,
-    "height": 750,
-    "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur",
+    "image": "/img/journal/grand-hyatt-kuala-lumpur-twin-towers.webp",
+    "width": 1440,
+    "height": 1800,
+    "alt": "The Petronas Twin Towers and the fountains of KLCC Park from Grand Hyatt Kuala Lumpur",
     "date": "2026-12-27"
   },
   {
@@ -3441,10 +3585,10 @@
           "paris-hotel-demeure-montaigne"
         ],
         "photo": {
-          "image": "/img/visits/paris-hotel-demeure-montaigne.webp",
-          "width": 1200,
-          "height": 1500,
-          "alt": "Genta at breakfast with a view across the rooftops to the Eiffel Tower at La Demeure Montaigne"
+          "image": "/img/journal/demeure-montaigne-breakfast-window.webp",
+          "width": 1720,
+          "height": 2150,
+          "alt": "Breakfast on a round table beside the balcony doors with the Eiffel Tower beyond the rooftops at La Demeure Montaigne"
         }
       },
       {
@@ -3652,7 +3796,13 @@
             "url": "https://www.instagram.com/reel/C_cKq7ySAGP/",
             "title": "Watch the original film · The Singapore EDITION"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/singapore-edition-blue-bar.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta on a deep blue banquette beside a low drinks table at The Singapore EDITION"
+        }
       },
       {
         "heading": "Capella Hanoi: a day in the world of opera",
@@ -3750,10 +3900,10 @@
           "kuala-lumpur-grand-hyatt-kuala-lumpur"
         ],
         "photo": {
-          "image": "/img/visits/kuala-lumpur-grand-hyatt-kuala-lumpur.webp",
-          "width": 629,
-          "height": 750,
-          "alt": "Genta seated beside a window overlooking the Petronas Twin Towers at Grand Hyatt Kuala Lumpur"
+          "image": "/img/journal/grand-hyatt-kuala-lumpur-tower-bath.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Petronas Twin Towers above the white bath in a suite at Grand Hyatt Kuala Lumpur"
         }
       }
     ],
@@ -3798,10 +3948,10 @@
           "paris-la-grande-table-plaza-athenee"
         ],
         "photo": {
-          "image": "/img/journal/paris-la-grande-table-room.webp",
+          "image": "/img/journal/plaza-athenee-lunch-service.webp",
           "width": 1613,
           "height": 2150,
-          "alt": "The gilded dining room and chandeliers at La Grande Table, Hôtel Plaza Athénée"
+          "alt": "A silver serving dish and two plated courses on patterned china at La Grande Table du Plaza Athénée"
         }
       },
       {
@@ -3829,10 +3979,10 @@
           "paris-il-carpaccio-raffles-le-royal-monceau-paris"
         ],
         "photo": {
-          "image": "/img/visits/paris-il-carpaccio-raffles-le-royal-monceau-paris.webp",
-          "width": 1200,
-          "height": 1500,
-          "alt": "A plate of carpaccio with shaved truffles at Il Carpaccio, Le Royal Monceau, Paris"
+          "image": "/img/journal/paris-il-carpaccio-candlelight.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A glass of wine and a small plate framed by ears of wheat at Il Carpaccio in Paris"
         }
       }
     ],
@@ -3877,10 +4027,10 @@
           "singapore-raffles-singapore"
         ],
         "photo": {
-          "image": "/img/visits/singapore-raffles-singapore.webp",
-          "width": 1200,
-          "height": 1500,
-          "alt": "Genta on the palm-lined verandah at Raffles Singapore"
+          "image": "/img/journal/raffles-singapore-suite-reading-chair.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "An armchair beside shutters and shelves displaying an illustration of Raffles Singapore in a Palm Court Suite"
         }
       },
       {
@@ -3930,10 +4080,10 @@
       }
     ],
     "category": "Hotels",
-    "image": "/img/visits/singapore-raffles-sentosa-singapore.webp",
-    "width": 1400,
-    "height": 1867,
-    "alt": "Genta reading beside a garden window at Raffles Sentosa Singapore",
+    "image": "/img/journal/raffles-sentosa-villa-bedroom.webp",
+    "width": 3072,
+    "height": 4096,
+    "alt": "Genta beside a four-poster bed facing greenery through tall glass doors at Raffles Sentosa Singapore",
     "date": "2026-12-27"
   },
   {
@@ -4170,10 +4320,10 @@
           "paris-anne-le-pavillon-de-la-reine"
         ],
         "photo": {
-          "image": "/img/visits/paris-anne-le-pavillon-de-la-reine.webp",
-          "width": 1080,
-          "height": 1440,
-          "alt": "Chocolate sauce poured around a sculptural dessert at Anne, Le Pavillon de la Reine"
+          "image": "/img/journal/paris-anne-table-at-lunch.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "A table set for lunch in the small dining room at Anne, Le Pavillon de la Reine, Paris"
         }
       },
       {
@@ -4247,7 +4397,13 @@
             "url": "https://www.instagram.com/reel/CpWr9mABc44/",
             "title": "Watch the original film · The Tokyo EDITION, Toranomon"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/toranomon-edition-lobby-window.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Palms beside the bar and double-height windows at The Tokyo EDITION, Toranomon"
+        }
       }
     ],
     "closing": "Choose Palace Hotel for a quieter relationship with the historic landscape. Choose Toranomon for the drama of the modern skyline and the rare pleasure of greenery at height.",
@@ -4337,10 +4493,10 @@
           "paris-sofitel-paris-le-faubourg"
         ],
         "photo": {
-          "image": "/img/visits/paris-sofitel-paris-le-faubourg.webp",
-          "width": 1200,
-          "height": 1500,
-          "alt": "White gowns beneath a chandelier in the glass-roofed lobby of Sofitel Paris Le Faubourg"
+          "image": "/img/journal/sofitel-faubourg-paris-bedroom.webp",
+          "width": 1720,
+          "height": 2150,
+          "alt": "A monochrome fashion scene above the bed at Sofitel Paris Le Faubourg"
         }
       }
     ],
@@ -4489,10 +4645,10 @@
           "london-pan-pacific-london"
         ],
         "photo": {
-          "image": "/img/visits/london-pan-pacific-london.webp",
-          "width": 1583,
+          "image": "/img/journal/pan-pacific-london-breakfast.webp",
+          "width": 1554,
           "height": 2150,
-          "alt": "Genta on Pan Pacific London’s curving staircase"
+          "alt": "Genta choosing breakfast beside a tall display of palms at Pan Pacific London"
         }
       }
     ],
@@ -4599,7 +4755,13 @@
             "url": "https://www.instagram.com/reel/DUQaBgIicBi/",
             "title": "Watch the original film · The Okura Prestige Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/okura-prestige-bangkok-skyline.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta in a yukata at the window of The Okura Prestige Bangkok, looking across the skyline"
+        }
       },
       {
         "heading": "Park Hyatt: a design-focused stay at 88 Wireless Road",
@@ -4614,7 +4776,13 @@
             "url": "https://www.instagram.com/reel/DLr4M95peFi/",
             "title": "Watch the original film · Park Hyatt Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/park-hyatt-bangkok-painted-screen.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A writing desk set between finely illustrated screens at Park Hyatt Bangkok"
+        }
       },
       {
         "heading": "Oriental Residence: a longer stay at 110 Wireless Road",
@@ -4630,7 +4798,13 @@
             "url": "https://www.instagram.com/reel/Dd9cVHlosMt/",
             "title": "Watch the original film · Oriental Residence Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/oriental-residence-bangkok-dining-table.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "A round dining table set for four in the living area at Oriental Residence Bangkok"
+        }
       },
       {
         "heading": "The Ritz-Carlton: a park-side perspective at 189 Wireless Road",
@@ -4645,7 +4819,13 @@
             "url": "https://www.instagram.com/reel/DLUKPA-JzXz/",
             "title": "Watch the original film · The Ritz-Carlton, Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/ritz-carlton-bangkok-suite-lounge.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "A lounge with colourful cushions and a dining table by the window in a suite at The Ritz-Carlton, Bangkok"
+        }
       },
       {
         "heading": "Andaz One Bangkok: an expressive neighbourhood stay at 201 Wireless Road",
@@ -4660,7 +4840,13 @@
             "url": "https://www.instagram.com/reel/Dd_4YKoo-4N/",
             "title": "Watch the original film · Andaz One Bangkok"
           }
-        ]
+        ],
+        "photo": {
+          "image": "/img/journal/andaz-one-bangkok-curved-seating.webp",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Genta beside an orange wall and a curved banquette at Andaz One Bangkok"
+        }
       }
     ],
     "closing": "Choose according to the rhythm of the stay: access to Phloen Chit, residential space in the embassy district or proximity to Lumphini Park. SO/ Bangkok is another park-facing option nearby, on North Sathorn Road rather than Wireless Road itself.",
@@ -4683,7 +4869,7 @@
       },
       {
         "title": "Andaz One Bangkok · Original Sourmimosa coverage",
-        "url": "https://www.instagram.com/p/DeBzBJlCJ3Z/"
+        "url": "https://www.instagram.com/p/Dd_4Gf2CCXA/"
       },
       {
         "title": "The Okura Prestige Bangkok · Location",
@@ -4876,7 +5062,7 @@
       {
         "heading": "Palace Garden, Macau",
         "paragraphs": [
-          "Hand-embroidered chrysanthemums provide a remarkable visual focal point in Alan Chan's room design. At dinner, the red prawn dumplings echoed some of that colour on the table.",
+          "Hand-embroidered chrysanthemums provide a remarkable visual focal point in Alan Chan's room design. At lunch, the red prawn dumplings echoed some of that colour on the table.",
           "The recorded menu moved through king crab and fish maw in broth, honey-glazed beef ribs and a fruit dessert with ginger ice cream. The bright finish was singled out in the original visit."
         ],
         "keys": [
@@ -5570,10 +5756,10 @@
           "It’s worth seeing the garden twice. In daylight you can trace the shapes of the clipped hedges. After dark the windows and lit façades give the garden a completely different outline."
         ],
         "photo": {
-          "image": "/img/visits/macau-grand-lisboa-palace-resort.webp",
-          "alt": "Genta walking beside low hedges and a fountain in Jardim Secreto at Grand Lisboa Palace Resort Macau",
-          "width": 1573,
-          "height": 2150
+          "image": "/img/journal/grand-lisboa-palace-garden-arches.webp",
+          "width": 1224,
+          "height": 1530,
+          "alt": "The path through the clipped hedges leads to a vaulted pavilion at Grand Lisboa Palace in Macau"
         },
         "coverage": [
           {
@@ -5610,14 +5796,14 @@
         ],
         "heading": "A courtyard off Place des Vosges, Paris",
         "paragraphs": [
-          "At Le Pavillon de la Reine, the green climbs the walls. It frames the windows, spreads along the stonework and hangs over the awning above the entrance. A few chairs face out into the courtyard.",
+          "At Le Pavillon de la Reine, ivy frames the windows and spreads along the stonework. In December, a Christmas tree stood by the lantern at the entrance. Under the archway you could see the lights before you could see the door.",
           "What I loved here was the tiny distance between the arcades of Place des Vosges and the privacy of that entrance. I remember sitting over breakfast with a porcelain cup before going back out into the neighbourhood. A walk around the square takes you past the opening all over again."
         ],
         "photo": {
-          "image": "/img/visits/paris-pavillon-de-la-reine.webp",
-          "alt": "Climbing greenery and chairs at the courtyard entrance to Le Pavillon de la Reine in Paris",
-          "width": 1200,
-          "height": 1600
+          "image": "/img/journal/pavillon-de-la-reine-winter-courtyard.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Genta beside a lantern and a Christmas tree in the ivy-covered courtyard of Le Pavillon de la Reine"
         },
         "coverage": [
           {
@@ -7590,5 +7776,253 @@
     "height": 1920,
     "alt": "Genta by the indoor pool beneath tall windows at Conrad Tokyo",
     "date": "2026-12-28"
+  },
+  {
+    "slug": "the-st-regis-collection-in-my-travel-archive",
+    "city": "Asia",
+    "category": "Hotels",
+    "title": "A Bronze Horse, a Spring and Seven More Reasons to Visit St. Regis",
+    "description": "Nine St. Regis hotels in Asia, from the Drawing Room in Kuala Lumpur to the waters of Langkawi and the garden above Honmachi in Osaka.",
+    "intro": [
+      "At my ninth St. Regis, the guest who made the biggest impression was a horse. Fernando Botero’s enormous bronze in Kuala Lumpur gives the Drawing Room a wonderfully playful air, and the hotel became one of my favourites.",
+      "I’d arrived in Malaysia with quite a collection of St. Regis memories already. Here’s one place to look a little closer at each of the nine addresses in my Asian portfolio."
+    ],
+    "sections": [
+      {
+        "keys": [
+          "beijing-the-st-regis-beijing"
+        ],
+        "heading": "Beijing, the spring below the garden",
+        "paragraphs": [
+          "One of the most interesting things about this address in the diplomatic quarter lies deep underground. A natural hot spring supplies water for a long soak, particularly appealing after a day out in the cold. Above ground, the landscaped garden gives the rooms a patch of green in the middle of the capital."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-beijing-junior-suite.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta reflected in a mirror in the Junior Suite at The St. Regis Beijing"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Beijing",
+            "url": "https://www.instagram.com/p/DGoxUYIThk3/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "chengdu-the-st-regis-chengdu"
+        ],
+        "heading": "Chengdu, looking onto Tianfu Square",
+        "paragraphs": [
+          "Tianfu Square makes an excellent landmark when you’re learning the streets of central Chengdu. The lanes around Chunxi Road invite a closer look on foot. Back at the hotel, I’d save time for Yan Ting, where Sichuan and Cantonese cooking meet, and a Chuan Mary at the St. Regis Bar."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-chengdu-skyline.webp",
+          "width": 1290,
+          "height": 1612,
+          "alt": "The curved glass façade and upper floors of The St. Regis Chengdu"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Chengdu",
+            "url": "https://www.instagram.com/p/DFc9xowSrvv/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "jakarta-the-st-regis-jakarta"
+        ],
+        "heading": "Jakarta, a lobby with a musical ear",
+        "paragraphs": [
+          "Watch the light move across the brass installation as people pass beneath it. Bronze accents turn up again against the ivory colours upstairs. The best continuation of that introduction is an evening at the bar, with a drinks trolley drawn up to the table and jazz in the room."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-jakarta-light-installation.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Glass tubes and looping metalwork suspended above a bottle display at The St. Regis Jakarta"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Jakarta",
+            "url": "https://www.instagram.com/p/Cl2SMigKxg5/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "kuala-lumpur-the-st-regis-kuala-lumpur"
+        ],
+        "heading": "Kuala Lumpur, tea with Botero",
+        "paragraphs": [
+          "There’s a delicious disproportion between a delicate cup of tea and the great bronze horse beside it. Upstairs the sense of scale comes from the windows. Some rooms look across the city, others over the green expanse of the Perdana Botanical Garden. KL Sentral is remarkably close for a hotel with so much greenery in sight.",
+          "In my Caroline Astor Suite, it was a much simpler cup that stayed with me. My butler brought me warm lemon, honey and ginger tea."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-kuala-lumpur-pool.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta at the edge of the pool overlooking treetops and the skyline at The St. Regis Kuala Lumpur"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Kuala Lumpur",
+            "url": "https://www.instagram.com/p/DRpEZ5jCTD1/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "langkawi-the-st-regis-langkawi"
+        ],
+        "heading": "Langkawi, a terrace over the water",
+        "paragraphs": [
+          "My eighth St. Regis was also my first trip to Langkawi. The hills run close behind the beach and the villas stretch into the Andaman Sea. One way to enjoy the view from out on the water is to walk to Kayuputi for a drink. Arrive while you can still see the islands in silhouette."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-langkawi-beachfront.webp",
+          "width": 1440,
+          "height": 1801,
+          "alt": "Genta on a blue daybed beneath the palms at The St. Regis Langkawi"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Langkawi",
+            "url": "https://www.instagram.com/p/DRbsl86CY2e/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "shanghai-the-st-regis-on-the-bund-shanghai"
+        ],
+        "heading": "Shanghai, an evening on the Bund",
+        "paragraphs": [
+          "In my suite there was an excellent place to watch the illuminated boats pass on the Huangpu. A circular bath faced the river. The blue curtains and tiered chandelier in the room gave the approach of evening the air of a performance. Save a walk along this southern stretch of the Bund for the following morning."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-shanghai-caroline-astor.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta seated beneath the chandelier in the Caroline Astor Suite at The St. Regis on the Bund, Shanghai"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Shanghai",
+            "url": "https://www.instagram.com/p/DQeAjtTCeWZ/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "osaka-the-st-regis-osaka"
+        ],
+        "heading": "Osaka, the long line of Midosuji",
+        "paragraphs": [
+          "The ginkgo trees along Midosuji pick out the straight line of the boulevard, particularly when the leaves turn gold. From a high room the effect is almost graphic. The Japanese garden upstairs brings the greenery much closer, a pleasant pause after an afternoon exploring the side streets of Honmachi."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-osaka-bar.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Blue wall panels and a glowing lamp above a pair of armchairs at The St. Regis Osaka"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Osaka",
+            "url": "https://www.instagram.com/p/CzfYTzprEjw/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "singapore-the-st-regis-singapore"
+        ],
+        "heading": "Singapore, an early walk through the gardens",
+        "paragraphs": [
+          "At the quieter end of Orchard Road, I’d start with the lawns and orchids of the Botanic Gardens. Look for their colours and shapes again in the bedrooms. The hotel’s art collection rewards a little time before tea, and the evening Champagne ritual gives you a reason to linger afterwards."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-singapore-birthday.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta with a laptop beneath a panel of birds and flowering branches at The St. Regis Singapore"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Singapore",
+            "url": "https://www.instagram.com/p/C_VhGh8y-Pg/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "zhuhai-the-st-regis-zhuhai"
+        ],
+        "heading": "Zhuhai, a view across two cities",
+        "paragraphs": [
+          "From the upper floors of Zhuhai Tower the waterways of Wanzai are crossed by a fine network of bridges. With Macau in the same frame, it can take a moment to understand the distances involved. A walk along Wanzai Seafood Street brings everything back within arm’s reach.",
+          "There’s a second view I’d make a point of seeing. The pool on the 69th floor brings the water right up to the windows."
+        ],
+        "photo": {
+          "image": "/img/journal/st-regis-zhuhai-suite.webp",
+          "width": 1440,
+          "height": 1800,
+          "alt": "Genta beneath the bedroom chandelier in the St. Regis Suite at The St. Regis Zhuhai"
+        },
+        "coverage": [
+          {
+            "title": "My photographs from Zhuhai",
+            "url": "https://www.instagram.com/p/DFNHe-HJ7M6/"
+          }
+        ]
+      }
+    ],
+    "closing": "For two very different views of Malaysia, I’d happily repeat the order of those last two stays. Sunset from a terrace in Langkawi first, then a table in the company of Botero in Kuala Lumpur.",
+    "sources": [
+      {
+        "title": "The St. Regis Beijing · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DGoxUYIThk3/"
+      },
+      {
+        "title": "The St. Regis Chengdu · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DFc9xowSrvv/"
+      },
+      {
+        "title": "The St. Regis Jakarta · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Cl2SMigKxg5/"
+      },
+      {
+        "title": "The St. Regis Kuala Lumpur · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DRpEZ5jCTD1/"
+      },
+      {
+        "title": "The St. Regis Langkawi · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DRbsl86CY2e/"
+      },
+      {
+        "title": "The St. Regis on the Bund, Shanghai · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DQeAjtTCeWZ/"
+      },
+      {
+        "title": "The St. Regis Osaka · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/CzfYTzprEjw/"
+      },
+      {
+        "title": "The St. Regis Singapore · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/C_VhGh8y-Pg/"
+      },
+      {
+        "title": "The St. Regis Zhuhai · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DFNHe-HJ7M6/"
+      }
+    ],
+    "date": "2026-12-28",
+    "image": "/img/journal/st-regis-zhuhai-pool.webp",
+    "width": 1440,
+    "height": 1800,
+    "alt": "Genta at the edge of the indoor pool beside the tall windows at The St. Regis Zhuhai"
   }
 ]
