@@ -49,7 +49,7 @@ section{padding:clamp(44px,4vw,84px) var(--pad) 70px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 1.8vw}
 figure{margin:0;overflow:hidden;background:#e7e2da}
 img,video{display:block;width:100%;object-fit:cover}
-figure img{aspect-ratio:1.13;transition:transform .6s}a:hover figure img{transform:scale(1.04)}
+figure img{height:auto;aspect-ratio:1.13;transition:transform .6s}a:hover figure img{transform:scale(1.04)}
 .grid .tag{display:block;margin:20px 0 8px;color:#756146}
 .dark,footer{background:#24271f;color:var(--paper)}
 footer{height:auto;padding-block:48px;flex-wrap:wrap;gap:22px}
@@ -172,6 +172,16 @@ select{appearance:none;padding-right:24px;background:no-repeat right 7px center/
 .prose p{max-width:none;margin-block:1.1em;text-wrap:pretty}
 .prose p:first-child{font:400 clamp(26px,2.25vw,36px)/1.23 Book,Georgia,serif;letter-spacing:-.02em;margin-top:0}
 .story-links:not(:empty),.also{border-top:1px solid var(--rule);padding-top:24px;margin-top:32px}
+.story-features{margin-block:36px 0}
+.story-features h2{font-size:clamp(30px,2.6vw,42px);line-height:1.1;margin:0 0 16px}
+.story-features ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.story-features li{border-bottom:1px solid var(--rule)}
+.story-features a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 2px 14px 0;min-height:48px;font-size:16px;line-height:1.5;text-wrap:pretty}
+.story-features a::after{content:'';width:8px;height:8px;margin-inline-end:4px;flex:none;border-block-start:1px solid;border-inline-end:1px solid;transform:rotate(45deg);color:#735b37}
+[dir=rtl] .story-features a::after{transform:rotate(-45deg)}
+.story-features a:is(:hover,:focus-visible){color:#80522c;text-decoration:underline;text-underline-offset:.24em}
+.story-features a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.story-features+.also{margin-top:0;border-top:0}
 .also{display:grid;justify-items:start;gap:16px}
 .also .tag{color:#735b37}
 .story article,.journal article{min-width:0;overflow-wrap:anywhere}

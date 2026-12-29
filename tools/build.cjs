@@ -113,6 +113,8 @@ async function build(){
  }
  for(const l of links)assert(l==='/#films'||seen.has(l),l)
  const journalRoutes=require('./journal.cjs')({read,write,out,url,rows,escape})
+ const featured=require('./story-features.cjs')(out,JSON.parse(read('tools/journal.json')))
+ console.log({propertiesInJournal:featured})
  for(const u of journalRoutes){
   seen.add(u)
   const body=read(path.join(out,u.slice(1),'index.html'))

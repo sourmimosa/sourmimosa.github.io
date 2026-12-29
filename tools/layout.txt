@@ -20,7 +20,7 @@
 <link rel="preload" href="CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="CormorantGaramond_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css?v=elite-frame4">
+<link rel="stylesheet" href="style.css?v=story-journal1">
 <script defer src="site-metrics.js?v=2"></script>
 <script defer src="app.js?v=elite-intros1"></script>
 <script type="module" src="/reading-languages.js?v=2"></script></head>
