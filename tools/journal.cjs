@@ -57,12 +57,14 @@ module.exports=({read,write,out,url,rows,escape})=>{
      ? alternatives.find(m=>!usedImages.has(m.image)&&m.width>=560&&m.height>=700)||p
      : p
    usedImages.add(photo.image)
+   // Keep in-house photo credits on the article, outside compact index thumbnails.
+   const thumbnail=photo.credit?.endsWith(' · Sourmimosa')?{...photo,credit:null}:photo
    const places=new Set(p.sections.flatMap(s=>s.keys.map(k=>names.get(k))))
    for(const film of p.films||[])places.add(names.get(film.key))
    const terms=[p.title,p.city,p.category,...places,...p.sections.map(s=>s.heading),...(p.routes||[]).map(r=>r.line+' '+r.stages.map(s=>s[0]).join(' '))].join(' ')
    const details=i===0?'<p>'+e(p.description)+'</p><span class="link">Read the story</span>':''
    return '<a href="'+path(p)+'" class="'+(i===0?'j-lead':'j-card')+'" data-tag="'+e(p.category)+'" data-date="'+e(p.date)+'" data-search="'+e(terms)+'">'+
-     image(photo,i===0)+'<div>'+label(p)+'<h2>'+e(p.title)+'</h2>'+details+'</div></a>'
+     image(thumbnail,i===0)+'<div>'+label(p)+'<h2>'+e(p.title)+'</h2>'+details+'</div></a>'
  })
  const options=categories.map(t=>'<option value="'+e(t)+'">'+e(t)+'</option>').join('')
  dom(null,`<section class="j-index">
