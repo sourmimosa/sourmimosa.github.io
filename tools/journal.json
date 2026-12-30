@@ -2641,19 +2641,19 @@
   {
     "slug": "where-to-start-with-the-leading-hotels-of-the-world",
     "city": "Europe & Asia",
-    "title": "Where Would I Start with The Leading Hotels of the World?",
+    "title": "Nine Leading Hotels of the World I’ve Experienced",
     "category": "Hotel Collections",
     "date": "2026-12-30",
-    "description": "A London townhouse, a balcony in Tokyo and a table above Shanghai. How I’d choose between five members of The Leading Hotels of the World.",
+    "description": "An hour before dinner in nine of The Leading Hotels of the World, from a tent in Ubud to a former school in Kyoto. Here’s where I’d spend it.",
     "image": "/img/visits/london-the-adria.webp",
     "width": 1586,
     "height": 2150,
     "alt": "Genta reading on the sofa at the foot of a four-poster bed beneath a chandelier at The Adria in South Kensington",
     "credit": "The Adria, London · Sourmimosa",
     "intro": [
-      "I’d start on the little sofa at the foot of the bed at The Adria in London. In the photograph, I’ve taken up one corner of it with a book. There’s a chandelier overhead and a four-poster behind me, and I seem to have found the smallest place in the room to settle down.",
+      "At The Adria in London, I had a four-poster bed, a chandelier and a little sofa at the foot of the bed. Looking back at my photographs, I’m amused to see how little of the room I actually needed. I’d curled up in one corner of the sofa with a book.",
       "In 1928, 38 hoteliers founded what was then called The Leading Hotels of Europe. Today the directory of The Leading Hotels of the World takes you from a Victorian townhouse in South Kensington to a restaurant on the 120th floor of Shanghai Tower.",
-      "To narrow it down, I went back through my photographs with one question in mind. If I had an hour to myself between the last appointment of the afternoon and dinner, where would I spend it?"
+      "I went back through my photographs from nine of its hotels, looking for somewhere to spend my favourite hour of a trip. You’ve come back from exploring, dinner is booked and, for the moment, nobody needs you anywhere."
     ],
     "contentsLabel": "Jump to a hotel",
     "sections": [
@@ -2670,6 +2670,29 @@
           {
             "title": "My photographs of The Adria",
             "url": "https://www.instagram.com/p/De-aDNViGHj/"
+          }
+        ]
+      },
+      {
+        "heading": "Capella Ubud, Bali",
+        "paragraphs": [
+          "In Ubud, I’d have had a hard time concentrating on the book. Just look at the bed in my tent. There’s a great sweep of cream netting above the pillows, a bold red check across the quilt and a much finer pattern running all the way up to the ceiling.",
+          "My tent had its own pool, but for a late afternoon swim I’d make my way to the Cistern. I remember watching the rain make little circles on the surface beneath the orange parasols. I’d leave just enough time afterwards for a drink and canapés in the Officers’ Tent."
+        ],
+        "keys": [
+          "bali-capella-ubud"
+        ],
+        "photo": {
+          "image": "/img/journal/capella-ubud-keliki-tent.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta beneath draped netting in the red Keliki Valley Tent at Capella Ubud, Bali",
+          "credit": "Capella Ubud, Bali · Sourmimosa"
+        },
+        "coverage": [
+          {
+            "title": "My photographs of Capella Ubud",
+            "url": "https://www.instagram.com/p/DUqn8bRCaQe/?img_index=3"
           }
         ]
       },
@@ -2693,6 +2716,80 @@
           {
             "title": "My photographs of Palace Hotel Tokyo",
             "url": "https://www.instagram.com/p/Dc3hOFyn7sN/"
+          }
+        ]
+      },
+      {
+        "heading": "The Hotel Seiryu Kyoto Kiyomizu",
+        "paragraphs": [
+          "There’s a useful detail I’d want to know before choosing a room at Seiryu. Every overnight guest can use the Guest Lounge, where the windows frame Yasaka Pagoda. I’d happily spend the last of the daylight there, particularly if I’d booked a room looking in another direction.",
+          "Then I’d head for the bookshelves. Seiryu occupies a former elementary school, and in my photograph you can see rows of books behind the counter, with a tray of dishes in front of me. Come evening, the library dining room serves sushi. How often do you get to order a glass of sake in a school library?"
+        ],
+        "keys": [
+          "kyoto-the-hotel-seiryu-kyoto-kiyomizu",
+          "kyoto-sushi-bar-library-the-hotel-seryu-kyot-kiyomizu"
+        ],
+        "photo": {
+          "image": "/img/visits/kyoto-sushi-bar-library-the-hotel-seryu-kyot-kiyomizu.webp",
+          "width": 1200,
+          "height": 1600,
+          "alt": "A Japanese meal by the bookshelves and softly lit counter at The Hotel Seiryu Kyoto Kiyomizu",
+          "credit": "The Hotel Seiryu Kyoto Kiyomizu · Sourmimosa"
+        },
+        "coverage": [
+          {
+            "title": "My photographs of The Hotel Seiryu Kyoto Kiyomizu",
+            "url": "https://www.instagram.com/p/DHvZo1Op7Ps/"
+          },
+          {
+            "title": "Watch my visit to the sushi bar at the library",
+            "url": "https://www.instagram.com/reel/DHvZOzkpaia/"
+          }
+        ]
+      },
+      {
+        "keys": [
+          "singapore-the-capitol-kempinski-hotel-singapore"
+        ],
+        "heading": "The Capitol Kempinski Hotel Singapore",
+        "paragraphs": [
+          "I’d start this hour across the street. My photograph catches the hotel’s name curving around a corner, with sunlight picking out the mouldings above almost every window. The fun of walking along Stamford Road is seeing how two quite different buildings, Stamford House and the Capitol Building, came to share a single hotel.",
+          "Up in my Heritage Suite, it was the height of the ceilings that struck me first. The little references to the Merlion took longer to spot. I’d finish downstairs at The Bar at 15 Stamford, where I’d order the house rum cocktail, Plantation 1840."
+        ],
+        "coverage": [
+          {
+            "title": "My photographs from The Capitol Kempinski Hotel Singapore",
+            "url": "https://www.instagram.com/p/DLIa3PuSTkN/?img_index=2"
+          }
+        ],
+        "photo": {
+          "image": "/img/journal/capitol-kempinski-singapore-stamford.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Ornamental arches and gold lettering on The Capitol Kempinski Hotel Singapore in the afternoon light",
+          "credit": "The Capitol Kempinski Hotel Singapore · Sourmimosa"
+        }
+      },
+      {
+        "heading": "Capella Bangkok",
+        "paragraphs": [
+          "At Capella, the best seat in my Riverfront Premier room was outside. There’s a divan on the balcony, deep enough to draw your feet up, and an uninterrupted stretch of the Chao Phraya in front of you. I still remember the curtains going up on a rainy morning and the whole river coming into view.",
+          "For a first evening in Bangkok, I’d take that hour here. Watch one boat until it disappears and by then there’s another coming the other way. If the evening revolves around the kitchen, though, I’d cross town to the next hotel."
+        ],
+        "keys": [
+          "bangkok-capella-bangkok"
+        ],
+        "photo": {
+          "image": "/img/journal/capella-bangkok-river-reflection.webp",
+          "width": 1613,
+          "height": 2150,
+          "alt": "Genta reflected in the glass above the cushioned balcony seat, with the Chao Phraya River behind him at Capella Bangkok",
+          "credit": "Capella Bangkok · Sourmimosa"
+        },
+        "coverage": [
+          {
+            "title": "My photographs of Capella Bangkok",
+            "url": "https://www.instagram.com/p/Dd8c9IwiBoc/?img_index=6"
           }
         ]
       },
@@ -2776,7 +2873,7 @@
         ]
       }
     ],
-    "closing": "For a first booking, I’d still choose The Adria. In a city where I can think of a hundred ways to spend an hour, it takes a very good hotel to keep me indoors with a book.",
+    "closing": "I keep coming back to those two seats, the sofa in South Kensington and the divan beside the Chao Phraya. I’d choose London if I wanted to finish the book. In Bangkok I doubt I’d get past the first page.",
     "sources": [
       {
         "title": "The Leading Hotels of the World · History",
@@ -2819,12 +2916,68 @@
         "url": "https://app.lottehotel.com/seoul-signiel/en/rooms"
       },
       {
+        "title": "Capella Ubud, Bali · The Leading Hotels of the World",
+        "url": "https://www.lhw.com/hotel/Capella-Ubud-Bali-Indonesia"
+      },
+      {
+        "title": "Capella Ubud, Bali · The Cistern and the Officers’ Tent",
+        "url": "https://capellahotels.com/en/capella-ubud/guest-benefits"
+      },
+      {
+        "title": "The Hotel Seiryu Kyoto Kiyomizu · The Leading Hotels of the World",
+        "url": "https://www.lhw.com/hotel/The-Hotel-Seiryu-Kyoto-Kiyomizu-Japan"
+      },
+      {
+        "title": "The Hotel Seiryu Kyoto Kiyomizu · Guest Lounge",
+        "url": "https://www.princehotels.com/seiryu-kiyomizu/facility/guest-lounge/"
+      },
+      {
+        "title": "The Hotel Seiryu Kyoto Kiyomizu · Sushi Bar at the Library",
+        "url": "https://www.princehotels.com/seiryu-kiyomizu/restaurant/sushi-bar/"
+      },
+      {
+        "title": "The Capitol Kempinski Hotel Singapore · The Leading Hotels of the World",
+        "url": "https://www.lhw.com/hotel/Capitol-Kempinski-Singapore"
+      },
+      {
+        "title": "The Capitol Kempinski Hotel Singapore · The Bar at 15 Stamford",
+        "url": "https://www.kempinski.com/en/the-capitol-singapore/restaurants-bars/the-bar-at-15-stamford"
+      },
+      {
+        "title": "Capella Bangkok · The Leading Hotels of the World",
+        "url": "https://www.lhw.com/hotel/Capella-Bangkok-Thailand"
+      },
+      {
+        "title": "Capella Bangkok · Riverfront Premier",
+        "url": "https://capellahotels.com/en/capella-bangkok/accommodation/riverfront-premier"
+      },
+      {
         "title": "My photographs of The Adria · Sourmimosa",
         "url": "https://www.instagram.com/p/De-aDNViGHj/"
       },
       {
+        "title": "My photographs of Capella Ubud · Sourmimosa",
+        "url": "https://www.instagram.com/p/DUqn8bRCaQe/?img_index=3"
+      },
+      {
         "title": "My photographs of Palace Hotel Tokyo · Sourmimosa",
         "url": "https://www.instagram.com/p/Dc3hOFyn7sN/"
+      },
+      {
+        "title": "My photographs of The Hotel Seiryu Kyoto Kiyomizu · Sourmimosa",
+        "url": "https://www.instagram.com/p/DHvZo1Op7Ps/"
+      },
+      {
+        "title": "Watch my visit to the sushi bar at the library · Sourmimosa",
+        "url": "https://www.instagram.com/reel/DHvZOzkpaia/"
+      },
+      {
+        "title": "My photographs from The Capitol Kempinski Hotel Singapore · Sourmimosa",
+        "url": "https://www.instagram.com/p/DLIa3PuSTkN/?img_index=2"
+      },
+      {
+        "title": "My photographs of Capella Bangkok · Sourmimosa",
+        "url": "https://www.instagram.com/p/Dd8c9IwiBoc/?img_index=6"
       },
       {
         "title": "My photographs of The Okura Prestige Bangkok · Sourmimosa",
@@ -2846,7 +2999,8 @@
         "title": "My photographs of SIGNIEL Seoul · Sourmimosa",
         "url": "https://www.instagram.com/p/DUitIZ_iRmN/"
       }
-    ]
+    ],
+    "dateModified": "2026-12-30"
   },
   {
     "slug": "chongqing-first-time-three-day-itinerary",
