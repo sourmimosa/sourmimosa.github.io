@@ -11,6 +11,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
    assert(p.description.length<=165&&p.date&&p.sections.length&&p.intro.length)
    assert(/^\/(img|posts)\/[\w./-]+$/.test(p.image)&&!p.image.includes('..')&&fs.statSync('.'+p.image).size>0)
    for(const s of p.sections){
+     if(s.clip)assert(s.photo&&s.photo.image!==p.image&&/^\/(img|posts)\/[\w./-]+\.mp4$/.test(s.clip)&&!s.clip.includes('..')&&fs.statSync('.'+s.clip).size>0,'Invalid section video')
      for(const k of s.keys) assert(names.has(k),k)
      for(const c of s.coverage||[]) assert(c.title&&new URL(c.url).protocol==='https:'&&new URL(c.url).hostname==='www.instagram.com')
      for(const m of [s.photo,...(s.extraPhotos||[])].filter(Boolean)){assert(/^\/(img|posts)\/[\w./-]+$/.test(m.image)&&!m.image.includes('..')&&fs.statSync('.'+m.image).size>0&&m.alt&&m.width>0&&m.height>0)}
@@ -23,6 +24,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
  }
  const label=p=>'<span class="tag j-kicker">'+e(p.city)+' &nbsp; / &nbsp; '+e(p.category)+'</span>'
  const image=(p,first=false)=>'<figure><img src="'+e(p.image)+'" alt="'+e(p.alt)+'" width="'+p.width+'" height="'+p.height+'" decoding="async" '+(first?'fetchpriority="high"':'loading="lazy"')+'>'+(p.credit?'<figcaption class="tag" style="display:block;margin-top:.6em">'+e(p.credit)+'</figcaption>':'')+'</figure>'
+ const video=(m,src)=>'<figure><video controls playsinline muted preload="none" width="'+m.width+'" height="'+m.height+'" poster="'+e(m.image)+'" aria-label="'+e(m.alt)+'" style="display:block;width:100%;height:auto;max-height:85vh;object-fit:contain"><source src="'+e(src)+'" type="video/mp4"><a href="'+e(src)+'">Watch the video</a></video></figure>'
  const tile=(p,tag='h2')=>'<a class="j-card" href="'+path(p)+'">'+image(p)+label(p)+'<'+tag+'>'+e(p.title)+'</'+tag+'></a>'
  // The Journal lead and initial index follow the handpicked editorial order.
  const latest=[...posts]
@@ -95,7 +97,7 @@ module.exports=({read,write,out,url,rows,escape})=>{
        const nights=t.stages.map(([city,d])=>e(city)+' ('+d+')').join(' · ')
        return '<h2 style="scroll-margin-top:120px" id="days-'+t.days+'">'+t.days+' days<br><i>'+e(t.line)+'</i></h2><div style="border-left:1px solid #988363;padding-left:1.15em;margin:1.6em 0 2em"><span class="tag">'+(t.days-1)+' nights</span><div style="margin-top:5px">'+nights+'</div></div>'+t.paragraphs.map(text=>'<p>'+e(text).replace(/^(Days? [0-9]+(?: to [0-9]+)?\.) /,'<strong>$1</strong> ')+'</p>').join('')+'<p><a class="tag" href="#stays">Where to stay</a></p>'
      }).join('')+'<h2 id="stays" style="scroll-margin-top:120px;border-top:1px solid var(--rule);padding-top:1em"><i>Where to stay</i></h2>':''
-   const body=paras(p.intro)+travel+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+[s.photo,...(s.extraPhotos||[])].filter(uniquePhoto).map(m=>'<div class="j-section-photo" style="margin:1.5em 0">'+image(m)+'</div>').join('')+(s.coverage||[]).map(c=>'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(c.url)+'">'+e(c.title)+'</a></p>').join('')+(s.keys.length?'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>':'')).join('')+'<p class="j-end">'+e(p.closing)+'</p>'
+   const body=paras(p.intro)+travel+p.sections.map(s=>'<h2>'+e(s.heading)+'</h2>'+paras(s.paragraphs)+[s.photo,...(s.extraPhotos||[])].filter(uniquePhoto).map(m=>'<div class="j-section-photo" style="margin:1.5em 0">'+(s.clip&&m===s.photo?video(m,s.clip):image(m))+'</div>').join('')+(s.coverage||[]).map(c=>'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(c.url)+'">'+e(c.title)+'</a></p>').join('')+(s.keys.length?'<div class="j-places"><span class="tag">In the archive</span>'+s.keys.map(link).join('')+'</div>':'')).join('')+'<p class="j-end">'+e(p.closing)+'</p>'
    const films=p.films?.length?'<aside aria-label="On film"><h2>On film</h2>'+p.films.map(f=>(uniquePhoto(f.photo)?'<div class="j-section-photo" style="margin:1.5em 0">'+image(f.photo)+'</div>':'')+'<p class="j-coverage"><a target="_blank" rel="noopener noreferrer" href="'+e(f.url)+'">Watch on Instagram · '+e(f.title)+'</a></p><div class="j-places"><span class="tag">In the archive</span>'+link(f.key)+'</div>').join('')+'</aside>':''
    const refs='<aside class="j-notes"><p>This guide draws on the Sourmimosa archive, which includes hosted stays and meals.</p><details><summary>Sources and booking information</summary><ul>'+p.sources.map(s=>'<li><a rel="noopener" href="'+e(s.url)+'">'+e(s.title)+'</a></li>').join('')+'</ul></details></aside>'
    const next=[...posts.slice(i+1),...posts.slice(0,i)].sort((a,b)=>Number(b.city===p.city)-Number(a.city===p.city)).slice(0,2)
@@ -107,6 +109,10 @@ module.exports=({read,write,out,url,rows,escape})=>{
  const combined='/journal/bangkok-river-weekend-itinerary/'
  assert(pages.includes(combined)&&!pages.includes(legacy))
  write(legacy.slice(1)+'index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><link rel="canonical" href="'+url+combined+'"><meta http-equiv="refresh" content="0;url='+combined+'"><title>A Weekend on Bangkok’s Chao Phraya | Sourmimosa</title></head><body><p><a href="'+combined+'">Read the full Chao Phraya weekend itinerary</a></p></body></html>')
+ // Keep existing links to the former four-hotel feature working.
+ const oldLobbies='/journal/four-hotel-lobbies-paris-tokyo-london-bangkok/', lobbies='/journal/extraordinary-hotel-lobbies-around-the-world/'
+ assert(pages.includes(lobbies)&&!pages.includes(oldLobbies))
+ write(oldLobbies.slice(1)+'index.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><link rel="canonical" href="'+url+lobbies+'"><meta http-equiv="refresh" content="0;url='+lobbies+'"><title>Hotel Lobbies | Sourmimosa</title></head><body><p><a href="'+lobbies+'">Read the full hotel lobby feature</a></p></body></html>')
  return pages
 }
 
