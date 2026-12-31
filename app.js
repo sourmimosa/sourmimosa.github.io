@@ -692,4 +692,9 @@ if (/^\/(?:journal|elite|story)\/[a-z0-9-]+\/$/.test(location.pathname)
       .then(([, layout]) => layout.showHotelLinks())
       .catch(() => console.warn('The original hotel links are available.'))
   }
+  if (location.pathname.startsWith('/journal/') && document.querySelector('main article.j-article .j-body')) {
+    Promise.all([rates, import('/journal-links-20261231.js')])
+      .then(([, journal]) => journal.layoutJournal())
+      .catch(() => console.warn('The original Journal links are available.'))
+  }
 }
