@@ -684,7 +684,12 @@ if (current && !document.getElementById('reading-language') && !location.hostnam
 // Trip.com room offers. Existing editorial links remain available if loading fails.
 if (/^\/(?:journal|elite|story)\/[a-z0-9-]+\/$/.test(location.pathname)
     && location.hostname === 'www.sourmimosa.com' && location.protocol === 'https:') {
-  import('/room-offers-20261231.js').catch(() => {
+  const rates = import('/room-offers-20261231.js').catch(() => {
     console.warn('Room offers could not be loaded.')
   })
+  if (location.pathname.startsWith('/story/') && document.querySelector('main article .tag a[href="/hotels/"]')) {
+    Promise.all([rates, import('/hotel-stories-b-20261231.js')])
+      .then(([, layout]) => layout.showHotelLinks())
+      .catch(() => console.warn('The original hotel links are available.'))
+  }
 }
