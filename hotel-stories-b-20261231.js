@@ -40,29 +40,48 @@ const styles = `
 .sm-hotel .sm-social:first-child { border-top:1px solid var(--rule) }
 .sm-hotel .sm-social h2 { display:flex; align-items:center; gap:10px; font-size:clamp(32px,2.7vw,44px); letter-spacing:-.035em }
 .sm-social h2 svg { width:23px; height:23px; margin-top:3px }
-.sm-gallery,.sm-art { display:grid; grid-template-columns:repeat(var(--columns), minmax(0,1fr)); gap:var(--sm-gap) }
-.sm-gallery { margin:18px 0 10px; position:relative }
-.sm-gallery .sm-art { position:absolute; inset:0 0 auto; pointer-events:none }
-.sm-art::before,.sm-shot { display:block; width:100%; aspect-ratio:3/4 }
-.sm-art::before { content:""; grid-area:1/1 }
-.sm-gallery.sm-single .sm-art::before,.sm-gallery.sm-single .sm-shot { aspect-ratio:2/1 }
-.sm-frame { position:relative; grid-row:1; overflow:hidden; background:#524c3f }
-.sm-gallery .sm-frame img { display:block; position:absolute; inset:0; width:100%; height:100%; max-height:none; object-fit:cover; object-position:50% 44% }
-.sm-gallery .sm-tile { min-width:0; display:flex; align-items:center; flex-direction:column; position:relative; text-align:center; gap:8px; font:400 14px/1.45 DM,Arial,sans-serif; min-height:44px }
-.sm-tile .sm-shot { display:block; position:relative; color:white; background:linear-gradient(215deg,rgba(0,0,0,.31),transparent 34%) }
-.sm-tile+.sm-tile .sm-shot::before { content:""; position:absolute; inset-block:0; inset-inline-end:100%; width:var(--sm-gap); background:var(--paper) }
-.sm-shot svg { position:absolute; width:18px; height:18px; inset-inline-end:8px; top:8px; stroke-width:1.75; filter:drop-shadow(0 1px 2px #0005) }
-.sm-caption { text-wrap:pretty; overflow-wrap:anywhere }
-.sm-gallery.sm-icons { gap:0; padding:6px 0 }
+.sm-gallery { display:grid; grid-template-columns:repeat(var(--columns),minmax(0,1fr)); gap:17px var(--sm-gap); margin:18px 0 10px }
+.sm-gallery .sm-tile { min-width:0; display:flex; align-items:center; flex-direction:column; text-align:center; gap:7px; font:400 14px/1.35 DM,Arial,sans-serif; min-height:44px }
+.sm-shot { display:grid; position:relative; place-items:center; width:100%; aspect-ratio:3/4; background:#ece8df; overflow:hidden; color:white }
+.sm-tile .sm-shot img { display:block; position:absolute; inset:0; width:100%; height:100%; max-height:none; object-fit:cover; object-position:center }
+.sm-shot::after { content:""; position:absolute; inset:0; background:linear-gradient(218deg,#0006,transparent 35%) }
+.sm-shot svg { position:absolute; z-index:1; width:18px; height:18px; inset-inline-end:8px; top:8px; stroke-width:1.75; filter:drop-shadow(0 1px 2px #0005) }
+.sm-caption { text-wrap:balance; overflow-wrap:anywhere }
+.sm-single:not(.sm-icons) { width:min(100%,245px); margin-inline:auto }
+.sm-gallery.sm-icons { gap:0; padding:8px 0; margin-block:14px 9px }
 .sm-icons .sm-tile+.sm-tile { border-inline-start:1px solid var(--rule) }
-.sm-icons .sm-tile .sm-shot { aspect-ratio:auto; color:var(--sm-bronze); background:transparent }
-.sm-icons .sm-tile+.sm-tile .sm-shot::before { display:none }
-.sm-icons .sm-tile .sm-shot svg { position:static; margin:auto; width:23px; height:23px; stroke-width:1.35; filter:none }
+.sm-shot.sm-icon-only { color:var(--sm-bronze) }
+.sm-icons .sm-shot { aspect-ratio:auto; background:transparent }
+.sm-shot.sm-icon-only::after { display:none }
+.sm-shot.sm-icon-only svg { position:static; width:23px; height:23px; stroke-width:1.35; filter:none }
 .sm-gallery.sm-single.sm-icons .sm-tile { flex-direction:row; gap:12px }
 .sm-gallery.sm-single.sm-icons .sm-shot { width:auto }
-.sm-more { margin-top:17px; padding-top:4px; border-top:1px solid var(--rule) }
-.sm-more a { min-height:44px; font-size:15px; line-height:1.42; padding:7px 0 }
-.sm-more svg { width:15px; height:15px; color:var(--sm-bronze); margin-inline-end:2px }
+.sm-more { margin-top:16px; padding-top:4px; border-top:1px solid #e7e2d8 }
+.sm-more a { min-height:46px; gap:12px; font-size:15px; line-height:1.42; padding:8px 0 }
+.sm-more .sm-name { flex:1 }
+.sm-more svg { width:16px; height:16px; color:var(--sm-bronze); margin-inline-end:2px }
+.sm-more .sm-round { display:grid; place-items:center; flex:none; position:relative; width:22px; height:22px }
+.sm-more .sm-round svg { width:19px; height:19px; margin:0 }
+.sm-more .sm-highlights .sm-round:has(img) { width:39px; height:39px; border-radius:50%; border:1px solid #c0b69c; padding:2px }
+.sm-more .sm-round img { display:block; width:100%; height:100%; border-radius:50%; object-fit:cover }
+.sm-more .sm-round img+svg { display:none }
+.sm-hotel .sm-destination { margin-top:28px; border-block:1px solid var(--rule) }
+.sm-guide,.sm-all { display:flex; align-items:center; gap:clamp(13px,3vw,20px); line-height:1.35 }
+.sm-guide { padding:17px 0 }
+.sm-book { width:clamp(70px,21%,104px); flex:none; aspect-ratio:4/5 }
+.sm-book.sm-icon-only { display:none }
+.sm-hotel .sm-book img { width:100%; height:100%; max-height:none; object-fit:cover }
+.sm-book-text { display:block; min-width:0; flex:1 }
+.sm-book-title { display:block; font:400 clamp(25px,2.2vw,33px)/1.08 Book,Georgia,serif; letter-spacing:-.03em; margin-top:6px }
+.sm-book-title i { display:block }
+.sm-guide .sm-kicker { display:block; font-size:10.5px }
+.sm-guide>svg,.sm-all>svg { width:17px; height:17px; stroke-width:1.35; color:var(--sm-bronze) }
+.sm-all { justify-content:space-between; padding:13px 0; min-height:49px; font-size:16px }
+.sm-guide+.sm-all { border-top:1px solid #e7e2d8 }
+[dir=rtl] .sm-destination svg { transform:rotate(180deg) }
+.sm-hotel .sm-guide:hover { text-decoration:none }
+.sm-guide:hover .sm-book-title { color:var(--sm-bronze) }
+@media(max-width:390px){.sm-gallery .sm-tile{font-size:clamp(12px,3.55vw,13.5px)}.sm-book-title{font-size:clamp(22px,6.45vw,25px)}}
 .sm-plan { border-top:1px solid var(--rule); padding-top:22px }
 .sm-plan-title { flex-wrap:wrap; gap:4px 8px; margin-bottom:13px }
 .sm-map { color:#624d31; display:inline-flex; align-items:center; gap:5px; font-size:14px; line-height:1.3; min-height:42px; padding-top:3px }
@@ -86,105 +105,146 @@ const styles = `
   .sm-hotel .sm-map { font-size:13px }
 }
 
-.sm-hotel .sm-no-frame { background:var(--ink) }
+
 @media (max-width:340px) { .sm-hotel .sm-tile { font-size:13px } }
 
 `
-// The gallery uses the hotel archive. A shared photo spans adjacent tiles when
-// fewer distinct images are available. No Instagram embeds or external images.
-function illustrate(gallery, sources, tiles) {
-  const images = [...new Set(sources.filter(Boolean))]
-  const backgrounds = tiles.map(tile => tile.asset?.[0])
-  const pool = images.filter(path => !backgrounds.includes(path))
-  // Keep post-specific pictures on their own link. A wider shared hotel
-  // image only spans adjacent slots that have no post-specific source.
-  for (let i=0; i < tiles.length; i++) {
-    if (backgrounds[i]) continue
-    backgrounds[i] = pool.shift() || (i && !tiles[i-1].asset ? backgrounds[i-1] : null)
-  }
-  const visible = backgrounds.some(Boolean)
-  gallery.classList.toggle('sm-icons', !visible)
-  gallery.querySelector('.sm-art')?.remove()
-  if (!visible) return
-  const art = el('div','sm-art')
-  art.setAttribute('aria-hidden','true')
-  for (let i=0; i < backgrounds.length;) {
-    const src = backgrounds[i]
-    const start = i
-    do { i++ } while (i < backgrounds.length && backgrounds[i] === src)
-    const frame = el('span','sm-frame')
-    frame.style.gridColumn = (start + 1) + ' / span ' + (i - start)
-    art.append(frame)
-    if (!src) {
-      frame.classList.add('sm-no-frame')
-      continue
-    }
-    const image = el('img')
-    image.alt = ''
-    image.loading = 'lazy'
-    image.decoding = 'async'
-    image.fetchPriority = 'low'
-    image.addEventListener('error', () => {
-      if (art.parentNode !== gallery) return
-      for (const item of tiles) if (item.asset?.[0] === src) item.asset = null
-      illustrate(gallery, images.filter(item => item !== src), tiles)
-    }, {once:true})
-    image.src = src
-    frame.append(image)
-  }
-  gallery.prepend(art)
+// Verified Instagram covers, indexed by the original permalink ID.
+const hd = new Set(["18016015526438125","DDkufnzzPTQ","DEHLpNdpbfW","DJxejNozdPK","DK3ySV_p1Kb","DK4Zh-wJ0TM","DK4aE_xplJ0","DK4aNjzJBvG","DLLKgCezd91","DXoBETgiVvI","DYKZKB8JinY","DZux9NlH7tJ","DczlNLbHw-0","DdmA7ewn-Mh","DeQyb53CPSj","DeXgZh0Ie40","DenXiaAiO3a","Df2BXkzCNao","Df9sC9MCDre","DfXcqsvI54r","DfzU6NtCHab","DgR_aw-CJKE","DgYKeveiBn7","DgiydqoCGCR","DgyE4jXH1sX","DhGnsgepZ1X","DhH6DdNn--S","DhLjpWVn-DN","DhU1QsVS00r","DhU2PP5Jbhj","DhX23oXSqdy","DhX2YeUyv-e","DhX3e6KyoGu"])
+const tiles = new Set(["17852165706509962","17853660672693841","17854599555412268","17856681819644643","17857911738547904","17861367708584541","17865306270454813","17876809086474127","17877755211641229","17877926634473074","17878260369449974","17880095001360751","17896135188466825","17896933458388517","17902552287421346","17903741457168510","17905646033798293","17906969598553871","17909462154162861","17910986124564860","17916236229489273","17917350864597440","17934264669125874","17935020711275774","17935128564392153","17936796152776189","17938453572353909","17939926491040930","17940157551406498","17940748916897923","17946019670738560","17955063366068162","17955373353163540","17959417593191232","17962204218122769","17963178519295201","17964165993181301","17964990860660521","17971882193843095","17974875647888635","17978396378825205","17978551716156333","17979163442714222","17982807566419631","17982811268839688","17984018292095376","17990623878031921","17992485563910877","17999692823337479","18000325934927264","18003938504223841","18005138744699970","18019539395719706","18026591447925917","18029809967735818","18029884262552005","18031839785892194","18035724332451086","18036583820441654","18036785549845991","18040858121723837","18042454808301184","18043576949434129","18049843598610058","18050046767217825","18051951140552720","18054914234608846","18055168595604243","18063123830440958","18068508980210843","18068621863869436","18069480629454842","18072437249420365","18072532262768401","18072818975299613","18074092765694721","18075669901425852","18077121538797225","18078097235211473","18078715835360573","18079301773794297","18081675074620729","18081959933184250","18083909923918257","18083916533188268","18089057362982373","18089492653708909","18090941693182679","18090986210069034","18091290707214300","18091554659458614","18093079367296216","18095759996173538","18096475312561421","18097278040918498","18098782612620176","18102474725407118","18103309742363783","18106855477910763","18106964227818076","18108001640332202","18109562236350157","18111948128137198","18112742897573182","18114923923974451","18114964118088183","18115271329721696","18116289371129774","18118467520670163","18118843378987866","18119771903066852","18121069810324485","18121147402466412","18121871987294095","18122996875909232","18124916701717490","18127997512835896","18130070521687664","18135796876783569","18138320230705022","18138843898637522","18141713425467081","18142036783657150","18142272085653165","18152125042479240","18174547093424540","18177355525400009","18182690191447352","18200109067361374","18230847007288811","18280341421277555","18281372926251133","18303070846177764","18316662508186547","18347919217281770","18351093466246947","18376384591242246","18398495470189022","18403256719151667","18421219411145208","18443807548131371","18520954879009460","18566311714057165","Das7ntpH9NP","Das9NToSgJm","Dbiyg3JSZ0d","Dc-6Pfvy_jH","Dc3f1q1SzaN","Dc3geF9SW9I","Dc3hOFyn7sN","Dc8qHFPyPPW","Dc8qnAYn-uS","DcbeBrySUNq","DcbeWU5SvYs","DcbfODjH9Fv","Dcbfpewylmj","Dcf4SQ6H9J0","Dcf4ja8yiUp","DchR9y-nxOU","DchSGZUSlr8","DclMy-8CV2S","DclNGSNpvEl","DclYg_rp3x3","Dcp7-mlibgZ","Dcp8GSrpQou","Dcp8fLcpcFA","Dctq5kdH-Lo","DctrLnnSzUW","Dcx2c1_Ad2Q","Dcx4lvAhEss","Dcx5d80BQaD","Dd8c9IwiBoc","Dd8e8qGICHs","Dd9b7MzCM4c","Dd9cVHlosMt","DdGTV-QHyNR","DdGTdPlywoo","DdGTvucyQht","DdGU8CqH-kH","DdGVPmiSTOp","DdJq4JSSNA7","DdJqk9EH6mi","DdSqQNuHw9x","DdSrPWQSVo1","DdSrrbKykEo","DdURioVH7Tj","DdVWV-ky7T5","DdWNO0dn2Le","DdWOE6pSQcU","DdWOXLQSktQ","DdZFzJyn9Ua","DdZGaGyytWt","Dd_4Gf2CCXA","Dd_4YKoo-4N","DdhP3ICSjX_","DdhPfofy1yY","DdhQ_Frn-54","DdhRutaScJ9","Ddmbk7Wn9_Z","DdmcTp_STvv","DdrAMa0HyC6","DdrBJ_ly_cQ","DdtwO4zH1wr","Ddtwn2Gy3-F","De-aDNViGHj","De-aVZ_I8iA","DeBzBJlCJ3Z","DeBzRSPIk3R","DeFMeIYiNVM","DeFMszxoRi1","DeFNGMWoqqf","DeR9tbTiJYB","DeU2oIfiHAt","DeU35wGoThw","DeU4RYooiOk","Deeh-RptQwx","DeehHaNDeT-","Deeid1cNy6b","DeiQxPyCMe0","DeiREW5IGgJ","DeiRQSDIzDU","DenWudvIEbT","DenYGGpINR6","Deuo4Puosyw","Deurx_vtfBv","DeusR4Cjazy","Df2BqWioYq9","Df9q6RXo0uj","Df9qFXkohqd","DfGkO8un5wP","DfGldQHyXBv","DfXb73Uo2_9","DfXdgDhDSCS","DfXeZ0soNFX","DfcmtS8ImrY","DfcnXa4o0Lb","DfcoBM1iKYi","DfcoLpJo0kK","DffmsaYiKz8","DffnNhKI0HJ","Dfjv_lwoWOI","DfnQLpQyg6M","DfnRdK5H9t5","DfnRn_HSq9y","DfqW_gDIV0z","DfqXepIoXTn","DfqYiyBCPgQ","DfvwJ5GiB66","DfvwZOYIDUb","DgLx0IHo8RX","DgLy6ybiLSe","DgLzL96I4XI","DgN3icvoSN8","DgR-YLoI3kT","DgR-v-Co4ht","DgizHtKIpmP","DgqNMgqiMw-","DgqNg5mI6u9","DgyDfxOSgeQ","DgyF2d7yoo-","DhGn1XRyYmo","DhGnEf-ST8F","DhH-E6fyK7e","DhH6NT-S8rf","DhIIWOVyN9z","DhJJFpCyPJe","DhKcAfZSx1P","DhLi2PAyOJL","DhLjP_uy4xM","DhM6o3ASvW_","DhOdZ1un6IG","DhOdjkLSqXp","DhOdyFgym09","DhOeBntSXxn","DhS9VN8oFOL","DhSOqh3SK0m","DhSQO6OJRM8","DhSQikUygTn","DhTCZa-oHl3"])
+function postCover(id) {
+  if (hd.has(id)) return '/posts/' + id + '.webp'
+  if (tiles.has(id)) return '/posts/thumbs/' + id + '.svg'
 }
-function arrangePhotos(article, slug, tiles) {
-  const lead = article.parentNode.querySelector(':scope > .plate')
-  const original = lead?.querySelector('img')?.getAttribute('src') || lead?.querySelector('video')?.getAttribute('poster')
-  const pool = [...(photos[slug]?.[0] || [])]
-  if (original && original.startsWith('/img/') && !pool.includes(original)) pool.push(original)
-  if (tiles.length === 3 && pool.length === 1 && tiles[1].asset && !tiles[0].asset && !tiles[2].asset) {
-    tiles.push(tiles.splice(1,1)[0])
-  }
+const matchedPhotos = {"C084imLLFcP":"/img/journal/raffles-makati-writers-bar.webp","C0tUL4SL61b":"/img/journal/raffles-jakarta-lounge.webp","C1Ok9wHLgi5":"/img/journal/sheraton-manila-bay-bath.webp","C2_7lJmL6Lq":"/img/journal/westin-jakarta-indoor-swim.webp","C2hA4APrQn6":"/img/journal/jw-marriott-harbin-winter.webp","C42gOEIL7jG":"/img/journal/sheraton-kuta-terraces.webp","C6XrX1QLGIv":"/img/journal/jw-marriott-jakarta-kuningan-window.webp","C8Oy-ljSCmP":"/img/journal/sari-pacific-jakarta-delicatessen.webp","C_VhGh8y-Pg":"/img/journal/st-regis-singapore-birthday.webp","C_c5SVbyJLp":"/img/journal/vinpearl-landmark-81-river.webp","C_raPseyFk8":"/img/journal/artyzen-singapore-room.webp","CaY1M3aLjlC":"/img/journal/banyan-tree-bangkok-window-seat.webp","Ch1qDqFrMhS":"/img/journal/jw-marriott-singapore-bay.webp","Ci1Wd9gr1mG":"/img/journal/westin-surabaya-vanity.webp","CkxCyWMLbb5":"/img/journal/pullman-legian-driveway-ocean.webp","ClbdF7yBbiY":"/img/journal/jw-marriott-hanoi-roofline.webp","CmBdfN6r3ue":"/img/journal/swissotel-pik-window-table.webp","CnO252HrLTy":"/img/journal/pullman-bangkok-hotel-g-city-view.webp","CoFgSO-BZIE":"/img/journal/westin-miyako-kyoto-snow.webp","CquojdWrgCA":"/img/journal/pullman-mandalika-pool-sunset.webp","Cw7CSbKL0IH":"/img/journal/pullman-bandung-grand-central-batik.webp","Cw_4EglL7vy":"/img/journal/sheraton-bandung-garden.webp","Cx4y3mxrndv":"/img/journal/grand-hyatt-jakarta-bundaran.webp","CxPEOEzBWak":"/img/journal/royal-orchid-sheraton-river.webp","CyIT7_br9E-":"/img/journal/pullman-jakarta-central-park-garden.webp","CyU_ExEAvLO":"/img/journal/w-seminyak-courtyard.webp","CzFvCl0rAls":"/img/journal/prince-gallery-kioicho-breakfast.webp","CzaiXC8rq_S":"/img/journal/w-osaka-light.webp","CzfYTzprEjw":"/img/journal/st-regis-osaka-bar.webp","CzullQBh4N0":"/img/journal/ritz-jakarta-mega-kuningan-tea.webp","DA_d4eQSOfc":"/img/journal/conrad-bangkok-premier-work.webp","DAmbjByBKxb":"/img/journal/grand-hyatt-erawan-suite.webp","DCCEgNRxUtM":"/img/journal/shangri-la-taipei-evening.webp","DDYEJMyT67z":"/img/journal/sheraton-jakarta-airport-morning.webp","DDp5z5HTapM":"/img/journal/shangri-la-singapore-reading-chair.webp","DEaSRvCSeXa":"/img/journal/intercontinental-bali-duplex-suite.webp","DF-ysDcyKZx":"/img/journal/grand-hyatt-xian-view.webp","DFG1AnQTZJw":"/img/journal/mandarin-taipei-vaulted-arches.webp","DFNHe-HJ7M6":"/img/journal/st-regis-zhuhai-suite.webp","DFc9xowSrvv":"/img/journal/st-regis-chengdu-skyline.webp","DFf-ANuzjh7":"/img/journal/w-chengdu-panda.webp","DFqPPgXyyB1":"/img/journal/intercontinental-chengdu-executive-suite.webp","DGYQlmrp-pS":"/img/journal/westin-xian-pagoda-window.webp","DGivqZbpj3_":"/img/journal/grand-hyatt-beijing-tea.webp","DGyrnubTZCD":"/img/journal/ayana-komodo-suite-balcony.webp","DH4_MnDpCk5":"/img/journal/ritz-tokyo-bedside.webp","DHKwbB6pJFz":"/img/journal/ritz-osaka-chandelier.webp","DHTzJbyzAF5":"/img/journal/intercontinental-osaka-sofa-lamps.webp","DHZPWb3zd2U":"/img/journal/shisui-nara-entrance.webp","DHvZo1Op7Ps":"/img/journal/seiryu-kyoto-pagoda-window.webp","DI6XSHMJcox":"/img/journal/swissotel-mega-kuningan-apartment.webp","DI83bVkpT2t":"/img/journal/kowloon-shangri-la-harbour.webp","DIwYQFjSZBq":"/img/journal/pullman-kuala-lumpur-garden-pool.webp","DJ-0qEDpFjI":"/img/journal/ritz-macau-suite.webp","DJ-Vlm_z5Bl":"/img/journal/andaz-macau-mosaic-pool.webp","DJHkY0DTH_-":"/img/journal/grand-hyatt-hong-kong-palms.webp","DJgNJMWpZEc":"/img/journal/raffles-shenzhen-pool.webp","DJirz34pLVx":"/img/journal/jw-marriott-shenzhen-wheel.webp","DJvEmVYSMwd":"/img/journal/w-xiamen-pool.webp","DKFdns_zrDa":"/img/journal/banyan-tree-macau-pool-light.webp","DKUqFOOJI5W":"/img/journal/w-macau-cotai.webp","DKXPif4JVQB":"/img/journal/mandarin-macau-water.webp","DKfEdLHp1_Y":"/img/journal/ayana-midplaza-atrium-counter.webp","DKmRpc2JWqx":"/img/journal/rimba-ayana-bali-gardens.webp","DKpV71gpO09":"/img/journal/ayana-segara-sunset-terrace.webp","DKuAnz-JUfp":"/img/journal/ayana-villas-river-pool-swim.webp","DKwziR1p6Iw":"/img/journal/ayana-bali-rock-bar-afternoon.webp","DL2rz3rJjx4":"/img/journal/intercontinental-bangkok-sukhumvit-pool.webp","DLIa3PuSTkN":"/img/journal/capitol-kempinski-singapore-stamford.webp","DLxUgCspdyb":"/img/journal/intercontinental-khao-yai-railway-interior.webp","DM-dMGqJe4O":"/img/journal/conrad-los-angeles-breakfast.webp","DM2qNjBpVV7":"/img/journal/andaz-west-hollywood-guitar.webp","DMtu0ftpkPl":"/img/journal/mark-hopkins-san-francisco-chandelier.webp","DN0qEuaUlr-":"/img/journal/intercontinental-pondok-indah-desk.webp","DNDjlnYJf4L":"/img/journal/episode-daan-red-table.webp","DNQbshdpr39":"/img/journal/capella-taipei-birthday.webp","DOa_m-micIC":"/img/journal/ritz-fukuoka-bath.webp","DQMNFUaiYfi":"/img/journal/ritz-suzhou-tea.webp","DQeAjtTCeWZ":"/img/journal/st-regis-shanghai-caroline-astor.webp","DQjiNYRCWrt":"/img/journal/portman-shanghai-suite.webp","DQvtUn8ibeK":"/img/journal/osaka-station-hotel-golden-hour.webp","DRBEhjaEkLD":"/img/journal/westin-tokyo-breakfast-window.webp","DRHyUPOCUtp":"/img/journal/ana-intercontinental-tokyo-facade.webp","DRbsl86CY2e":"/img/journal/st-regis-langkawi-beachfront.webp","DRpEZ5jCTD1":"/img/journal/st-regis-kuala-lumpur-pool.webp","DSWaPkYibkJ":"/img/journal/grand-hyatt-bali-drinks.webp","DSoyYuBic9p":"/img/journal/andaz-bali-stone-fountain.webp","DSqMtnFk6r6":"/img/journal/sira-lombok-horse-beach.webp","DSu4zaliT_r":"/img/journal/oberoi-lombok-villa-pool.webp","DT2zOwdiZcB":"/img/journal/sheraton-grande-sukhumvit-pavilion.webp","DT65nzWiYKs":"/img/journal/hotel-muse-bangkok-pool-deck.webp","DUA7csWiXWn":"/img/journal/sindhorn-kempinski-bangkok-lobby.webp","DUQZQ-mic72":"/img/journal/okura-prestige-bangkok-skyline.webp","DUTBJTniTPQ":"/img/journal/edsa-shangri-la-window-bath.webp","DUgJWH5CSLT":"/img/journal/sofitel-ambassador-seoul-dusk.webp","DUitIZ_iRmN":"/img/journal/signiel-seoul-winter.webp","DUlRSxnCaNY":"/img/journal/hotel-naru-seoul-han-river.webp","DUn8lMOiX-T":"/img/journal/mondrian-seoul-itaewon-lounge.webp","DUqn8bRCaQe":"/img/journal/capella-ubud-keliki-tent.webp","DUtTXoKEkXN":"/img/journal/alila-seminyak-ocean-balcony.webp","DVl_Gt0k5ZV":"/img/journal/ritz-langkawi-umbrella.webp","DVob1zpiarL":"/img/journal/park-hyatt-kuala-lumpur-city.webp","DXXGE-qiSz-":"/img/journal/w-shanghai-north-bund-pool.webp","DXdXar9iSrD":"/img/journal/grand-hyatt-shanghai-tower.webp","DXttpG4CZtH":"/img/journal/conrad-beijing-orchids.webp","DYCYMkwiZVp":"/img/journal/capella-macau-skyline.webp","DYFEk0Uibqe":"/img/journal/raffles-galaxy-macau-piano.webp","DYKWblsCWZI":"/img/journal/morpheus-macau-atrium.webp","DZ2SH01H7d2":"/img/journal/grand-hyatt-chengdu-window.webp","DZ5TZnXn0o3":"/img/journal/six-senses-qing-cheng-garden.webp","DZ9R2YDn33p":"/img/journal/conrad-jiuzhaigou-mountain-view.webp","DZzOdrZn6HL":"/img/journal/upper-house-chengdu-suite.webp"}
+const venueNames = {"Dfjv_lwoWOI":"China House by Chef Fei","DhGnEf-ST8F":"Il Carpaccio","DgLx0IHo8RX":"Alex Dilling","DenYGGpINR6":"Dinner by Heston Blumenthal","CzlvvoarZk8":"Secret Cave Dinner","CzwV6G4hheF":"Purnama Honeymoon Bale","DJLIu6ThMVA":"Amber","DfXcqsvI54r":"Amber","DeXgZh0Ie40":"Hélène Darroze at The Connaught","DJef1ljpIj5":"Yun Jing","DJcBRCuJv5h":"Long Bar","DKJ8YHUJj4A":"8 1/2 Otto e Mezzo Bombana Macau","DKKBjMzJn3E":"The Apron","DKPIzjBpZx0":"Blossom Palace","DKMY543J6Qy":"Cha Bei","DLSUu8eJNge":"Duet by David Tautain","DLNV4I2pImo":"Caleō","DLNWoGIJ-mo":"Lily's","DLSTOzxpeEH":"Ritz-Carlton Club","DUQbEMSibk3":"Elements, Inspired by Ciel Bleu","DH8uL8NSbWb":"Héritage by Kei Kobayashi","DJxejNozdPK":"Hokklo","DJzLndbpkGb":"Brasserie One","DJ4MUm6JgTd":"Peacock Alley","DHL-WsOSZKY":"La Baie","DHKwbB6pJFz":"Ritz-Carlton Club","DJ_uOsFJMGi":"Lai Heen","DYdkcewJPjl":"Man Ho","DfnQLpQyg6M":"Man Wah","DZzPm_XShsZ":"Mi Xun Teahouse","DYHusLKzm7D":"Palace Garden","DfcoLpJo0kK":"Petrus","DfcnXa4o0Lb":"Summer Palace Island Shangri-La, Hong Kong","DI-O0jcy6I2":"Shang Palace","DI_qwpUJqDa":"Nadaman","DI_rMkQJ0cq":"Tapas Bar","DJA1pyLJqtf":"Club Horizon","DYFI9Ihp6Wj":"Sushi Kissho","DKB_QFOpsd5":"Teppanyaki Shou","DKCAiBQJc0g":"Long Bar","DKCAFNkpcb7":"Raffles Lounge","DB1a9g-yENV":"Ya Ge","DXwlBUXJb6N":"Zijin Mansion","C-LOGQzSVNQ":"1945","C_XEkiaybdt":"Spectrum","DEfhYd0S3le":"Apéritif Restaurant","DKyG33zphUR":"CasCades","DKy2xADJu4h":"Pinstripe Bar","C-rdC7byi-b":"Astor Grill","DC6WZzLp9vi":"Bel Étage","C7uL_PSByAL":"JJA","C8AHzG-yBh6":"St. Regis Bar","DGoyJBZTLZd":"Celestial Court","DGqjxokSn3V":"Lobby Lounge","DgN3icvoSN8":"Canton Blue","C_cKq7ySAGP":"FYSH","C2yoiubLqCm":"Punchroom","DHrClICTR9v":"Gion Loka","DJHjtDAJiPx":"Grissini","DXitUBQiVy-":"Heavenly Jin","DHyES_BJnwJ":"Hoshinoya Tokyo","DFNi89pS3Zc":"La Brezza","DFSy83vykHb":"The St. Regis Bar","DHHDdvXTBrU":"La Locanda","DHHKqQbTzjH":"Pierre Hermé Paris","DcbeWU5SvYs":"Lazhu","DDkufnzzPTQ":"MO Bar","DK4Zh-wJ0TM":"EMBU","DVbLE92CZ7i":"Nadodi","DIRhonXzEDJ":"Bar Trigona","DIL781bJibj":"Pool Bar & Grill","DIQqsz_peoR":"The Lounge at FS","DIPA_x6Tuwv":"Yun House","DMaT8DRRSYy":"Navio","DMaWdz3xfSi":"Ritz-Carlton Club","DAarE4GSoiq":"PAII","DBJdejQSB-V":"W Lounge","C_GgP6IS5s-":"Quenino by Victor Long","DNVKleeJjOY":"Rong Ju","DNI2p6dpoRZ":"Seasons by Olivier E.","DNLQvcKJ_Y8":"WOOBAR","DNdqdg3J06i":"SKIRT","DdSrrbKykEo":"SoNoMa by SingleThreads","DHbSNZrpDDi":"Suiyō","DHZN94dzYhs":"Saryo Zeze","DHjQIYjTFMo":"The Oak Door","C-GCxXFys8B":"TOKI","DKW_lMrJ_T2":"Vida Rica Restaurant","DKXDKqjpFk5":"Lobby Lounge","DKXD4IqJDK5":"Vida Rica Bar","CzFvCl0rAls":"Washoku Souten","DHguK7ZzQ1n":"Oasis Garden","DHguzKzTo0-":"Sky Gallery Lounge Levita","DalElwvSXnd":"Akasa","DF_j8OkBtIy":"Allegro","DGCotqZpv5_":"Grand Club","C6_paFbSQyj":"Artesian Bar","Cz7Q5yTBJ0C":"Langham Club","C9BtEBcSNZj":"Asia Restaurant","CzullQBh4N0":"Ritz-Carlton Club","DKUg92yJsF9":"Blind Tiger","DKUcQPAps3k":"DIVA","DKQruJppet-":"Hawker Hawker","DKSDJjIJM4A":"Living Room","DNxZHWMUtBT":"CÉ LA VI","DACZ5XyhXGu":"Celadon","DA2pI5XyZtf":"La Scala","DLr2a1EJIP6":"Embassy Room La Marina","DLqrRzDy-Zj":"Penthouse Grill & Bar","DBNQLQLScRx":"Erawan Tea Room","DIhB16ppdpf":"FLOCK","DDH-GC1SCh4":"Hachi","DJtQgfhJ8sH":"HEAT","DJqmiK-p3Vo":"NINE","DJvFeGNyTRw":"SoundScape","DAVqli8Sxrh":"KiSara","C_gTZARSKcv":"Le 17 Bistro","DGiuslqJTtK":"Made in China","DGiuUAFpvWt":"Grand Club","C7kI6R6BRT2":"Nautilus Bar","CzaiXC8rq_S":"Oh La La","DMUf_saOJrB":"Orafo","C-0c600yEvK":"Oriental Pearl","C_ecW0pStMp":"Cloud Lounge","C_c5SVbyJLp":"Club Lounge","DCsfFEXy3tl":"PA.SO.LA","CduN68UhtLh":"Pala","DIcCXoJz3SD":"POOLHOUSE","DIcBDLNzjFd":"THIRTY8","C2WBR7HBfkB":"Ritz-Carlton Club","DMj6hO4OhRl":"Ritz-Carlton Club","DMhZ5S6OL5T":"The Lounge","C0al6XAr3bZ":"Ritz-Carlton Club","C1tnOkOre9T":"ROOF","Dcp8fLcpcFA":"ROOF, YONE, Punch Room","C9VMx6SSs_C":"Sailendra","DLU9RJAJLE5":"Salathip","DGbNEcczOeT":"San Wu Tang","DJnSiqazta3":"Shenzhen Kitchen","DJiyHQfJQAT":"The Lounge","DFfJO7kpR5I":"Social","DFdHxQ7yFy1":"The St. Regis Bar","DFbsF27y5Q5":"Yan Ting","DFc9xowSrvv":"Yun Fu","DFiadF2SBth":"SPARK","DFf_B_6TJO8":"ZING","DBKhjN2hFJ_":"Spectrum","CzfYTzprEjw":"St. Regis Bar","DahQR1fSy5c":"Sundara","DHvZOzkpaia":"Sushi Bar @ Library","Cyz2PKuLsko":"The Blue Room","CzENY2srsGs":"The Lobby Bar","DMxqJfbpItX":"The BLVD","DKzkfCPpv2q":"The Courtyard","DK2SEf_pk1L":"Town Restaurant","C1gphMMLDKI":"The Kitchen Table","C13TmNvrcIS":"WET Deck","DDuox4qTTuH":"The Summit","DBh5EZpyUIa":"Tian Jing Lou","DBosV_mSO49":"Damai","DMpAhTapsku":"Top of The Mark","DMtwGqspnTN":"Nob HIll Club","Dc-6Pfvy_jH":"Unkai","DGUj1EspXM6":"WEI","DGV3h2zS_7E":"WooBar","DGTYdH0SDEw":"YEN","C084imLLFcP":"Writers Bar","DKsAHlSJInt":"After Rock","DKr66B1pogf":"Rock Bar","DKmWV3fJfoE":"Sami","DEU76ezS656":"Allora","DJ-Vu7CzN_5":"Andaz Bar","DJ-UmrdTfct":"Andaz Kitchen","DL2qD1JpvOg":"AVA Brasserie","DL2q9DIJods":"ROGUES","DJMnNLrSZ0S":"AVOCA","DIlxyBDJyp-":"Bara on Six","DIlyLhHpkVA":"Sky Bar","C-87whwyLjT":"BARSON","DEc2vf5y3fn":"Bella Cucina","DEaSeBeSup4":"KO Teppanyaki","DDSI2yfyqYi":"Blue Terrace","DKcIcmAJ1-L":"JimBARan","DCfK6mMShDZ":"Liu Li","DKbil-mJ24s":"RASA Restaurant","DEGpsN0Sy6h":"Bottega di Carna","DD7ac5NyzxF":"Café Standard","DD4SSpFpIxu":"Kaya at The Standard","DNn2s4opUpc":"Cedric Grolet","DNk6IlLpUF0":"COTE","C8hzxc3SKKa":"Chao Chao","DCzWhpIyF9e":"Chi","DIwYQFjSZBq":"Club","DIwXmiGyZ9H":"Red Chinese Cuisine","DDY0fWvpMHr":"Daily Social","DDfGtCdyAbv":"Eden","DK74HHvTg_K":"Estate","DK8AEFXTZ5U":"Ginger.lily","DCwptVqSi2s":"FiveFive Rooftop Restaurant & Bar","DLCzGz5J3iw":"Forage","DK_8UTQJtCi":"Planter's Shed","DEpuHS9SFbi":"Habitat Restaurant","DC8usu1pH4q":"Handi by Brasserie","C97wfNPyxh9":"NO NA MA","CyaKl9SL74Z":"Henshin","C9fb5mKSwyU":"Seasonal Taste","C3GBD4nBTek":"The Westin Club","DCCEgNRxUtM":"Horizon Club","C-uAichSjh9":"Il Cielo","DE3YMAozf9S":"In-Villa BBQ","DE5bZYbTqNN":"Kopi Zop Riverside Tea Time","DE05msBTdKx":"Refresh","DCUFRl6yQ50":"INGE'S","C_NBpnKS2mu":"Kee's","DDJyNCIJ5UI":"KOKO Steakbouse","DBZDAQaSC6d":"La Floriane","DFy9e_bp9M_":"Li Jing Shuen","DF19Mg_JzAg":"River Deck","DLFpjCNpHpf":"Lobby Lounge","DLjp8sUpkXm":"Ms. Jigger","DHTzfZzzhX4":"NOKA","DLeeQe5Jrqt":"OXBO","C1Qsw2_LCYA":"Pacific Lounge","DLYAtXpTbui":"Pavilion","DLYBEOkTZMr":"Spire Rooftop Bar","DLvFqZKTH0e":"Poirot","DM2lsBwpN-1":"Riot House","CaPUiX6hEgV":"Saffron","C0Ljky-LRPv":"SKAI","DJTnFSIpU5D":"Tangram","DJVe1dOSzsW":"Uncle Ming's Whiskey Bar","DB0pjw_yRZg":"The Restaurant","DhSOqh3SK0m":"Anne"}
+// Each tile owns its image. Never spread a property photograph across unrelated links.
+const onPage = {"bali-buahan-a-banyan-tree-escape-bali":"bali","bali-mandapa-a-ritz-carlton-reserve":"bali","bangkok-banyan-tree-bangkok":"bangkok","bangkok-the-siam":"bangkok","chengdu-the-upper-house-chengdu":"sichuan","hong-kong-mandarin-oriental-hong-kong":"hong-kong","hong-kong-the-upper-house-hong-kong":"hong-kong","jakarta-four-seasons-jakarta":"jakarta","jakarta-mandarin-oriental-jakarta":"jakarta","jiuzhaigou-rissai-valley-a-ritz-carlton-reserve":"sichuan","kyoto-banyan-tree-higashiyama-kyoto":"kansai","london-hotel-cafe-royal":"london","london-mandarin-oriental-hyde-park-london":"london","london-the-berkeley":"london","macau-banyan-tree-macau":"macau","macau-capella-at-galaxy-macau":"macau","nara-shisui":"kansai","osaka-the-ritz-carlton-osaka":"kansai","paris-hotel-demeure-montaigne":"paris","paris-plaza-athenee":"paris","paris-raffles-le-royal-monceau-paris":"paris","shanghai-amanyangyun":"shanghai","shanghai-the-upper-house-shanghai":"shanghai","singapore-mandai-rainforest-resort-by-banyan-tree":"singapore","singapore-mandarin-oriental-singapore":"singapore","taipei-capella-taipei":"taipei","taipei-mandarin-oriental-taipei":"taipei","tokyo-palace-hotel-tokyo":"tokyo","tokyo-the-ritz-carlton-tokyo":"tokyo","bali-home-by-chef-wayan":"bali","bali-syrco-base":"bali","bangkok-gaa":"bangkok","bangkok-inddee":"bangkok","hong-kong-amber-the-landmark-mandarin-oriental":"hong-kong","hong-kong-cristal-room-by-anne-sophie-pic":"hong-kong","jakarta-amuz-gourmet":"jakarta","jakarta-ante":"jakarta","kyoto-gion-loka-sowaka-gion-kyoto":"kansai","osaka-la-baie-the-ritz-carlton-osaka":"kansai","nara-suiyo-shisui-a-luxury-collection-hotel-nara":"kansai","london-alex-dilling-hotel-cafe-royal":"london","macau-jade-dragon-morpheus-city-of-dreams":"macau","macau-8-1-2-otto-e-mezzo-bombana-macau-galaxy-macau":"macau","paris-le-clarence":"paris","paris-comice":"paris","shanghai-8-1-2-otto-e-mezzo-bombana-shanghai":"shanghai","shanghai-da-vittorio":"shanghai","chengdu-mi-xun-teahouse-the-upper-house-chengdu":"sichuan","singapore-odette":"singapore","singapore-born":"singapore","taipei-chuan-ya":"taipei","taipei-circum":"taipei","tokyo-heritage-by-kei-kobayashi-the-ritz-carlton-tokyo":"tokyo","tokyo-tanimoto":"tokyo"}
+const guides = {"bali":["Bali","/img/elite-hd/bali-thumb.webp"],"bangkok":["Bangkok","/img/elite-hd/bangkok-part-ii-thumb.webp"],"hong-kong":["Hong Kong","/img/elite-hd/hong-kong-thumb.webp"],"jakarta":["Jakarta","/img/elite-hd/jakarta-thumb.webp"],"kansai":["Kansai","/img/elite-hd/kansai-thumb.webp"],"london":["London","/img/elite-hd/london-thumb.webp?v=cover2"],"macau":["Macau","/img/elite-hd/macau-thumb.webp"],"paris":["Paris","/img/elite-hd/paris-thumb.webp"],"shanghai":["Shanghai","/img/elite-hd/shanghai-part-ii-thumb.webp"],"sichuan":["Sichuan","/img/elite-hd/sichuan-thumb.webp"],"singapore":["Singapore","/img/elite-hd/singapore-thumb.webp"],"taipei":["Taipei","/img/elite-hd/taipei-thumb.webp?v=cover2"],"tokyo":["Tokyo","/img/elite-hd/tokyo-thumb.webp"]}
+const editions = {"/portfolio/bali/":"bali","/portfolio/bangkok/":"bangkok","/portfolio/hong-kong/":"hong-kong","/portfolio/jakarta/":"jakarta","/portfolio/kyoto/":"kansai","/portfolio/osaka/":"kansai","/portfolio/nara/":"kansai","/portfolio/london/":"london","/portfolio/macau/":"macau","/portfolio/paris/":"paris","/portfolio/shanghai/":"shanghai","/portfolio/chengdu/":"sichuan","/portfolio/jiuzhaigou/":"sichuan","/portfolio/singapore/":"singapore","/portfolio/taipei/":"taipei","/portfolio/tokyo/":"tokyo"}
+const singapore = {
+  DK4aNjzJBvG: [1,'Hotel Reel'], DK4aE_xplJ0:[2,'Hotel photos'], DK3ySV_p1Kb:[3,'Room photos'],
+  'DK4Zh-wJ0TM':[4,'EMBU Reel'], DDkufnzzPTQ:[5,'MO Bar Reel'], DEHLpNdpbfW:[6,'MO Bar photos']
+}
+function coverPhoto(path, frame) {
+  const image = el('img')
+  image.alt = ''
+  image.loading = 'lazy'
+  image.decoding = 'async'
+  image.fetchPriority = 'low'
+  image.addEventListener('error', () => {
+    image.remove()
+    frame.classList.add('sm-icon-only')
+  },{once:true})
+  image.src = path
+  frame.prepend(image)
+}
+function gallery(tiles) {
   const grid = el('div','sm-gallery')
-  grid.classList.toggle('sm-single', tiles.length === 1)
-  grid.style.setProperty('--columns',tiles.length)
-  for (const {node,kind,label} of tiles) {
+  const count = tiles.length
+  grid.style.setProperty('--columns',count===4?2:Math.min(3,count))
+  if (count===1) grid.classList.add('sm-single')
+  if (tiles.every(t=>!t.src)) grid.classList.add('sm-icons')
+  for (const {node,kind,label,src} of tiles) {
     node.className = 'sm-tile'
     const frame = el('span','sm-shot', icon(kind))
-    node.replaceChildren(frame, el('span','sm-caption',label))
+    if (src) coverPhoto(src,frame)
+    else frame.classList.add('sm-icon-only')
+    node.replaceChildren(frame,el('span','sm-caption',label))
     grid.append(node)
   }
-  illustrate(grid,pool,tiles)
   return grid
 }
 function socialLinks(article, slug, links) {
   const instagram = el('div','sm-social')
   instagram.append(el('h2','',icon('instagram'),el('span','','On ',el('i','notranslate','@sourmimosa'))))
-  const labels = {'Reel':'Hotel Reel','Instagram post':'Photo post','Story highlight':'Highlights'}
-  const choices = links.map(node => {
+  const isHotel = !!article.querySelector('.tag a[href="/hotels/"]')
+  const names = {'Instagram post':'Photo post','Story highlight':'Story Highlights'}
+  const isSingapore = slug === 'singapore-mandarin-oriental-singapore'
+  const choices = links.map((node,i) => {
+    const code = node.pathname.split('/').filter(Boolean).pop()
+    const custom = isSingapore && singapore[code]
     const text = node.textContent.trim()
-    const kind = node.pathname.split('/')[1]
-    const asset = photos[slug]?.[1]?.[node.pathname]
-    const priority = asset?.[1] ? 0 : /^(Reel|Instagram post|Hotel Reel|Hotel carousel|Story highlight)$/.test(text) ? 3 : /^(Reel|Instagram post) [0-9]+$/.test(text) ? 2 : 1
-    const label = asset?.[1] && text === 'Reel' ? 'Reel' : labels[text] || text.replace(/^Instagram post (\d+)$/, 'Photo post $1')
-    return {node,kind,label,asset,priority}
+    const kind = node.pathname.startsWith('/p/') ? 'post' : node.pathname.split('/')[1]
+    const match = photos[slug]?.[1]?.[node.pathname]
+    const exact = postCover(code)
+    const venue = isHotel && match?.[1] && venueNames[code]
+    const subject = venue && /^(Reel|Instagram post)( [0-9]+)?$/.test(text)
+      ? venue + (kind==='reel'?' Reel':' photos') : ''
+    const label = custom?.[1] || subject || names[text] || text.replace(/^Instagram post (\d+)$/, 'Photo post $1')
+    const src = exact || matchedPhotos[code] || match?.[0]
+    const order = custom?.[0] || (match?.[1] ? 100 : kind==='reel' ? 20 : 30) + i
+    return {node,kind,label,src,order,exact}
   })
-  const tiles = []
-  for (const type of ['reel','p','stories']) {
-    const candidate = choices.filter(c => c.kind === type).sort((a,b) => b.priority - a.priority)[0]
-    if (candidate) tiles.push(candidate)
+  const labels = new Map()
+  for (const item of choices) {
+    const n = (labels.get(item.label) || 0)+1
+    labels.set(item.label,n)
+    if (n>1) item.label += ' '+n
   }
-  for (const item of choices) if (tiles.length < 3 && !tiles.includes(item)) tiles.push(item)
-  for (const item of tiles) if (item.kind === 'p') item.kind = 'post'
-  instagram.append(arrangePhotos(article,slug,tiles))
+  const posts = choices.filter(c=>c.kind!=='stories').sort((a,b)=>a.order-b.order)
+  const highlights = choices.filter(c=>c.kind==='stories')
+  // Keep the selected hotel photographs where the corresponding social
+  // cover was not archived. Never reuse one picture on multiple links.
+  const taken = new Set(choices.map(c=>c.src).filter(Boolean))
+  const approved = (photos[slug]?.[0] || []).filter(p=>!taken.has(p))
+  const withArt = posts.filter(c=>c.src)
+  const unmatched = posts.filter(c=>!c.src)
+  if (isHotel && withArt.length < 3) {
+    for (const item of unmatched) {
+      if (!approved.length || withArt.length>=3) break
+      item.src = approved.shift()
+      withArt.push(item)
+    }
+  }
+  let tiles = posts.filter(c=>c.src)
+  if (!tiles.length) {
+    tiles = posts.slice(0,3)
+    if (tiles.length<3 && highlights.length && !highlights[0].src) {
+      if (highlights[0].label==='Story Highlights') highlights[0].label='Highlights'
+      tiles.push(highlights[0])
+    }
+  }
+  if (tiles.length) instagram.append(gallery(tiles))
   const extra = el('div','sm-more')
-  const remaining = choices.filter(item => !tiles.includes(item))
-  remaining.sort((a,b) => Number(/roundup/i.test(a.label)) - Number(/roundup/i.test(b.label)))
-  for (const item of remaining) {
-    const anchor = item.node
-    anchor.className = ''
-    anchor.replaceChildren(el('span','',item.label),icon('arrow'))
-    extra.append(anchor)
+  const rest = [...posts,...highlights].filter(c=>!tiles.includes(c))
+  for (const item of rest) {
+    const {node,kind,label,src} = item
+    node.className = kind==='stories' ? 'sm-highlights' : 'sm-follow'
+    const mark = el('span','sm-round',icon(kind))
+    if (src) coverPhoto(src,mark)
+    node.replaceChildren(mark,el('span','sm-name',label),icon('arrow'))
+    extra.append(node)
   }
   if (extra.childElementCount) instagram.append(extra)
   return instagram
+}
+function destination(article, slug) {
+  const row = article.querySelector(':scope > aside.row')
+  const all = row?.querySelector('a[href^="/portfolio/"]')
+  if (!all) return
+  const group = el('div','sm-destination')
+  const existing = row.querySelector('a[href^="/elite/"]')
+  const where = existing?.getAttribute('href')?.split('/')[2] || editions[all.getAttribute('href')]
+  const guide = guides[where]
+  if (guide) {
+    const [city,cover] = guide
+    const label = onPage[slug]===where ? 'As seen on' : 'Explore'
+    const heading = el('span','sm-book-title',city+' ',el('i','','Elite Luxury Guide'))
+    const text = el('span','sm-book-text',el('span','sm-kicker',label),heading)
+    const link = existing || el('a')
+    if (!existing) link.href = '/elite/' + where + '/'
+    link.className = 'sm-guide'
+    const art = el('span','sm-book')
+    coverPhoto(cover,art)
+    link.replaceChildren(art,text,icon('next'))
+    group.append(link)
+  }
+  all.className = 'sm-all'
+  all.replaceChildren(el('span','',all.textContent.trim()),icon('next'))
+  group.append(all)
+  if (!row.querySelector('a')) row.remove()
+  return group
 }
 function sameHotel(article, slug) {
   const list = article.querySelector(':scope > .also')
@@ -234,19 +294,31 @@ export function showHotelLinks() {
   const slug = /^\/story\/([a-z0-9-]+)\/$/.exec(location.pathname)?.[1]
   const article = document.querySelector('main article')
   const old = article?.querySelector(':scope > .story-links')
-  if (!slug || !old || !article.querySelector('.tag a[href="/hotels/"]') || article.querySelector('.sm-hotel')) return
+  if (!slug || !old || article.querySelector('.sm-hotel')) return
   const links = Array.from(old.querySelectorAll('a'))
   const social = links.filter(a => /^(?:www\.)?instagram\.com$/.test(a.hostname) && /^\/(reel|p|stories)\//.test(a.pathname))
+  const isHotel = article.querySelector('.tag a[href="/hotels/"]')
+  const hasImages = social.some(a=>postCover(a.pathname.split('/').filter(Boolean).pop()))
   if (!social.length) return
   const maps = links.filter(a => a.hostname === 'maps.app.goo.gl' || (a.hostname === 'www.google.com' && a.pathname.startsWith('/maps/')))
   const offers = Array.from(article.querySelectorAll(':scope > .sm-stay'))
   if (offers.some(o => !o.querySelector('.sm-rate') || !o.querySelector('.sm-disclosure'))) return
   const group = el('div','sm-hotel')
+  if (!isHotel && !hasImages && !onPage[slug]) {
+    const area = destination(article,slug)
+    if (!area) return
+    group.append(area)
+    document.head.append(el('style','',styles))
+    old.after(group)
+    return
+  }
   const relatedLinks = sameHotel(article,slug)
   if (relatedLinks) group.append(relatedLinks)
   group.append(socialLinks(article,slug,social))
   const plan = stay(offers,maps)
   if (plan) group.append(plan)
+  const area = destination(article,slug)
+  if (area) group.append(area)
   const style = el('style','',styles)
   style.id = 'sm-hotel-styles'
   document.head.append(style)

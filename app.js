@@ -687,13 +687,13 @@ if (/^\/(?:journal|elite|story)\/[a-z0-9-]+\/$/.test(location.pathname)
   const rates = import('/room-offers-20261231.js').catch(() => {
     console.warn('Room offers could not be loaded.')
   })
-  if (location.pathname.startsWith('/story/') && document.querySelector('main article .tag a[href="/hotels/"]')) {
-    Promise.all([rates, import('/hotel-stories-b-20261231.js')])
+  if (location.pathname.startsWith('/story/') && document.querySelector('main article .story-links')) {
+    Promise.all([rates, import('/hotel-stories-b-20261231.js?v=originals4')])
       .then(([, layout]) => layout.showHotelLinks())
       .catch(() => console.warn('The original hotel links are available.'))
   }
   if (location.pathname.startsWith('/journal/') && document.querySelector('main article.j-article .j-body')) {
-    Promise.all([rates, import('/journal-links-20261231.js?v=dining6')])
+    Promise.all([rates, import('/journal-links-20261231.js?v=originals4')])
       .then(([, journal]) => journal.layoutJournal())
       .catch(() => console.warn('The original Journal links are available.'))
   }
