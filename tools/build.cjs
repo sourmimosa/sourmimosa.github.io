@@ -107,7 +107,15 @@ async function build(){
  html=fix(html).replaceAll('v=film-2026-1','v=seo1')
  if(route==='home')html=html.replace('app.js?v=seo1','app.js?v=story-art1')
  if(route!=='home')html=html.replace('<nav id="nav">','<nav id="nav">').replace('<a href="/'+route.split('/')[0].toLowerCase()+'/">','<a aria-current="page" href="/'+route.split('/')[0].toLowerCase()+'/">')
- write(pathname.slice(1)+'index.html',html)
+ // Work with Genta and the linked brand directories are authored as standalone pages.
+ if(route==='work'){
+   const dir='work/brands'
+   assert(fs.existsSync('work/index.html') && fs.existsSync(dir),'Missing partnership portfolio')
+   if(path.resolve(out)!==path.resolve('.'))fs.cpSync('work',path.join(out,'work'),{recursive:true})
+   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+     if(entry.isDirectory() && fs.existsSync(path.join(dir,entry.name,'index.html')))seen.add('/work/brands/'+entry.name+'/')
+   }
+ }else write(pathname.slice(1)+'index.html',html)
  seen.add(pathname)
  }
  }
