@@ -680,3 +680,11 @@ if (current && !document.getElementById('reading-language') && !location.hostnam
     console.warn('The language menu is temporarily unavailable.')
   })
 }
+
+// Trip.com room offers. Existing editorial links remain available if loading fails.
+if (/^\/(?:journal|elite|story)\/[a-z0-9-]+\/$/.test(location.pathname)
+    && location.hostname === 'www.sourmimosa.com' && location.protocol === 'https:') {
+  import('/room-offers-20261231.js').catch(() => {
+    console.warn('Room offers could not be loaded.')
+  })
+}
