@@ -11376,11 +11376,11 @@
     "slug": "tokyo-palace-gardens-or-tokyo-tower",
     "city": "Tokyo",
     "category": "Hotel comparison",
-    "title": "Palace Gardens or Tokyo Tower? Two Perspectives on Tokyo",
-    "description": "Palace Hotel Tokyo and The Tokyo EDITION, Toranomon offer two striking approaches to stillness and skyline in the centre of the city.",
+    "title": "Palace Gardens or Tokyo Tower? Four Perspectives on Tokyo",
+    "description": "Four Tokyo hotels, two remarkable outlooks: Imperial Palace greenery and the iconic Tokyo Tower, from morning light to sunset.",
     "intro": [
       "A Tokyo hotel view need not be a wall of skyscrapers. The city has broad green spaces and formal gardens which interrupt its dense architecture, as well as extraordinary vantage points over the towers and rails of the metropolis.",
-      "Palace Hotel Tokyo and The Tokyo EDITION, Toranomon show those two sides particularly clearly. Both are central, but the way their rooms relate to the city leads to quite different stays."
+      "Palace Hotel Tokyo and The Prince Gallery, Tokyo Kioicho offer two different perspectives on the Imperial Palace gardens. The Tokyo EDITION, Toranomon and The Prince Park Tower Tokyo frame Tokyo Tower from equally distinctive vantage points."
     ],
     "sections": [
       {
@@ -11404,7 +11404,7 @@
         "heading": "The Tokyo EDITION, Toranomon: a garden in the sky",
         "paragraphs": [
           "The most distinctive contrast at Toranomon is between foliage inside the hotel and the scale of the city below. The lobby bar frames the skyline with planting, making the high floor feel less like a conventional viewing platform.",
-          "Rooms or terraces with the right outlook bring Tokyo Tower into the composition. The breakfast photograph from the archive illustrates why the view works even without a night-time panorama.",
+          "Rooms or terraces with the right outlook bring Tokyo Tower into the composition. Looking out over the city in bright daylight, the red tower rises above the greenery and the surrounding city blocks.",
           "This is a different kind of escape: the city is constantly visible, but at enough distance to make the room itself a place to linger. If outdoor space is important, check the specific terrace room options directly."
         ],
         "keys": [
@@ -11417,14 +11417,58 @@
           }
         ],
         "photo": {
-          "image": "/img/journal/toranomon-edition-lobby-window.webp",
+          "image": "/img/journal/toranomon-edition-tokyo-tower-daylight.webp",
+          "width": 1152,
+          "height": 1536,
+          "alt": "Tokyo Tower against a vivid blue sky, seen through the window of The Tokyo EDITION, Toranomon"
+        }
+      },
+      {
+        "heading": "The Prince Gallery, Tokyo Kioicho: gardens from above",
+        "paragraphs": [
+          "At The Prince Gallery, Tokyo Kioicho, the view stretches across the leafy grounds of the Imperial Palace towards Tokyo Skytree. From the high floors, the contrast between green space and the densely built skyline is particularly striking.",
+          "I would choose a room with this outlook for the quiet spectacle of watching the city unfold, from the canopy below to the distant landmark. It feels more panoramic than the intimate palace-side view at Palace Hotel Tokyo."
+        ],
+        "keys": [
+          "tokyo-the-prince-gallery-tokyo-kioicho"
+        ],
+        "coverage": [
+          {
+            "title": "My photographs from The Prince Gallery, Tokyo Kioicho",
+            "url": "https://www.instagram.com/p/DHfzLf0tWHg/"
+          }
+        ],
+        "photo": {
+          "image": "/img/journal/prince-gallery-imperial-palace-view.webp",
           "width": 1440,
           "height": 1800,
-          "alt": "Palms beside the bar and double-height windows at The Tokyo EDITION, Toranomon"
+          "alt": "Genta looking across the Imperial Palace greenery towards Tokyo Skytree from The Prince Gallery, Tokyo Kioicho"
+        }
+      },
+      {
+        "heading": "The Prince Park Tower Tokyo: champagne with Tokyo Tower",
+        "paragraphs": [
+          "The Prince Park Tower Tokyo brings the landmark into even closer focus. From the Premium Club Lounge on the 32nd floor, Tokyo Tower becomes the centrepiece of the view, especially as the afternoon light turns golden.",
+          "One of my favourite moments was sitting by the window with champagne as sunset approached. The tower is almost at eye level here, a striking contrast with the broader skyline at Toranomon. If the lounge is part of the experience you want, check access when booking."
+        ],
+        "keys": [
+          "tokyo-the-prince-park-tower-tokyo"
+        ],
+        "coverage": [
+          {
+            "title": "My photographs from The Prince Park Tower Tokyo",
+            "url": "https://www.instagram.com/p/Dc8qnAYn-uS/"
+          }
+        ],
+        "photo": {
+          "image": "/img/journal/prince-park-tower-champagne-sunset.webp",
+          "width": 1440,
+          "height": 1920,
+          "alt": "Genta with champagne in the Premium Club Lounge at The Prince Park Tower Tokyo, overlooking Tokyo Tower at sunset"
         }
       }
     ],
-    "closing": "Choose Palace Hotel for a quieter relationship with the historic landscape. Choose Toranomon for the drama of the modern skyline and the rare pleasure of greenery at height.",
+    "closing": "Choose Palace Hotel Tokyo for a close relationship with the historic landscape, or The Prince Gallery for a sweeping view over it. Choose Toranomon for Tokyo Tower framed by the modern skyline, or The Prince Park Tower for a more intimate encounter with the landmark at sunset.",
     "sources": [
       {
         "title": "Palace Hotel Tokyo · Original Sourmimosa coverage",
@@ -11433,13 +11477,22 @@
       {
         "title": "The Tokyo EDITION, Toranomon · Original Sourmimosa coverage",
         "url": "https://www.instagram.com/p/Cyz2PKuLsko/"
+      },
+      {
+        "title": "The Prince Gallery, Tokyo Kioicho · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/DHfzLf0tWHg/"
+      },
+      {
+        "title": "The Prince Park Tower Tokyo · Original Sourmimosa coverage",
+        "url": "https://www.instagram.com/p/Dc8qnAYn-uS/"
       }
     ],
     "date": "2026-12-27",
     "image": "/img/visits/tokyo-palace-hotel-tokyo.webp",
     "width": 1200,
     "height": 1600,
-    "alt": "The green canopy of the Imperial Palace gardens beside the curved terraces of Palace Hotel Tokyo"
+    "alt": "The green canopy of the Imperial Palace gardens beside the curved terraces of Palace Hotel Tokyo",
+    "dateModified": "2027-01-02"
   },
   {
     "slug": "the-sofitel-collection-in-my-travel-archive",
